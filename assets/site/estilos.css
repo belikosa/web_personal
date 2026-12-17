@@ -102,8 +102,9 @@ img, video { display: block; max-width: 100%; }
 .menu > :nth-child(4) { --c-bg: var(--rosa);       --c-ink: var(--negro); }
 .menu > :nth-child(5) { --c-bg: var(--verde);      --c-ink: var(--negro); }
 .menu > :nth-child(6) { --c-bg: var(--rosa-claro); --c-ink: var(--negro); }
-.menu > :nth-child(7) { --c-bg: #bdbdbd;           --c-ink: var(--negro); }
-.menu > :nth-child(8) { --c-bg: var(--azul);       --c-ink: var(--blanco); }
+.menu > :nth-child(7) { --c-bg: var(--amarillo);   --c-ink: var(--negro); }
+.menu > .m-bio         { --c-bg: #bdbdbd;           --c-ink: var(--negro); }
+.menu > .m-cv          { --c-bg: var(--azul);       --c-ink: var(--blanco); }
 .menu a:hover, .menu button:hover, .menu .on { text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
 .menu .on::before { content: '▶'; margin-right: 8px; font-size: 10px; }
 
@@ -305,3 +306,8 @@ img, video { display: block; max-width: 100%; }
 }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* bio: foto pequeña a la derecha con los créditos debajo */
+.foto-bio { margin: 0 0 12px; max-width: 300px; }
+.foto-bio .marco { display: block; border: 0; padding: 0; background: none; cursor: zoom-in; }
+.foto-bio img { width: 100%; height: auto; }

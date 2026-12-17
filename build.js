@@ -51,6 +51,7 @@ const CATEGORIAS = [
   ['video', 'Vídeo'],
   ['interactividad', 'Interactividad'],
   ['contenido-para-terceros', 'Para terceros'],
+  ['diseno-web', 'Diseño web'],   // sale en el menú en cuanto una pieza tenga categoria: "DISEÑO WEB"
 ];
 
 // ---------------------------------------------------------------- utilidades
@@ -340,7 +341,7 @@ function menu(base, lista, { enHome = false } = {}) {
     ? `<button type="button" data-filtro="${k}"${k === 'todos' ? ' class="on"' : ''}>${t}</button>`
     : `<a href="${inicio}${k === 'todos' ? '' : '#' + k}">${t}</a>`;
   return `<nav class="menu" aria-label="Categorías">
-  ${item('todos', 'Todos')}${cats.map(([k, t]) => item(k, t)).join('')}<a href="${base}bio.html">Bio</a><a href="${base}curriculum.html">CV</a>
+  ${item('todos', 'Todos')}${cats.map(([k, t]) => item(k, t)).join('')}<a class="m-bio" href="${base}bio.html">Bio</a><a class="m-cv" href="${base}curriculum.html">CV</a>
 </nav>
 `;
 }
@@ -374,7 +375,7 @@ function mosaico(p, n, base, href) {
 }
 
 // Ficha completa de una pieza: cabecera + todo el texto + galería
-function ficha(p, base, { navSup = '', nivel = 'h1', num = '' } = {}) {
+function ficha(p, base, { navSup = '', nivel = 'h1', num = '', bio = false } = {}) {
   const { media, creditos, etiquetas } = p.datos;
   const nImg = media.filter(x => x.tipo === 'img').length;
   const nVid = media.filter(x => x.tipo === 'video').length;
@@ -410,11 +411,12 @@ function ficha(p, base, { navSup = '', nivel = 'h1', num = '' } = {}) {
     </div>
     <aside class="lado">
       ${p.tecnica ? `<h2>Herramientas</h2><p style="margin-bottom:26px">${esc(p.tecnica)}</p>` : ''}
-      ${creditos.length ? `<h2>Créditos</h2><ol class="creditos">${creditos.map(c => `<li>${sinHtml(c)}</li>`).join('')}</ol>` : ''}
+      ${bio && media[0] && media[0].tipo === 'img' ? `<figure class="foto-bio"><button class="marco" type="button" data-full="${base}${media[0].m.tallas[media[0].m.tallas.length - 1].src}" data-txt="${esc(p.titulo)}" aria-label="Ampliar foto">${imagen(media[0].m, base, { sizes: '(max-width: 700px) 70vw, 24vw', alt: media[0].alt || p.titulo })}</button></figure>` : ''}
+      ${creditos.length ? `<ol class="creditos">${creditos.map(c => `<li>${sinHtml(c)}</li>`).join('')}</ol>` : ''}
       ${etiquetas.map(e => `<span class="etiqueta">${sinHtml(e)}</span>`).join(' ')}
     </aside>
   </section>
-  ${media.length ? `<div class="galeria-cab"><h2>Galería</h2><span>${resumen}</span></div>
+  ${media.length && !bio ? `<div class="galeria-cab"><h2>Galería</h2><span>${resumen}</span></div>
   <section class="galeria" aria-label="Galería de ${esc(p.titulo)}">
     ${figuras}
   </section>` : ''}`;
@@ -451,7 +453,6 @@ function paginaIndice(lista, bios) {
       <h2 class="titular"><a href="${href}">${esc(p.titulo)}</a></h2>
       ${p.subtitulo ? `<p class="meta marca">${esc(p.subtitulo)}</p>` : ''}
       <p class="resumen">${esc(resumir((p.descripciones || [])[0]))}</p>
-      <p class="cats">${esc(catsTexto(p))}</p>
       <a class="ver" href="${href}" aria-label="Ver ${esc(p.titulo)}">→</a>
     </div>
     <div class="mosaico">
@@ -473,7 +474,7 @@ function paginaIndice(lista, bios) {
 function paginaBio(bios, lista) {
   const base = '';
   const bloques = bios.map((p, i) => `<section class="tema bio-bloque" id="${p.slug}" style="${estiloTema(p.tema)}">
-  ${ficha(p, base, { nivel: i === 0 ? 'h1' : 'h2' })}
+  ${ficha(p, base, { nivel: i === 0 ? 'h1' : 'h2', bio: true })}
 </section>`).join('\n');
   return head({ titulo: 'Bio — Sara Alastuey', desc: bios[0] ? resumir(bios[0].descripciones[0], 180) : '', base, og: bios[0] ? ogImagen(portada(bios[0].datos.media)) : '' }) +
     barra(base, 'bio') + menu(base, lista) + `<main>\n${bloques}\n</main>\n` + pie(base);

@@ -19,14 +19,14 @@ const secciones = [
         "A través de ecosistemas especulativos inspirados en la ciencia ficción, Alastuey explora relaciones horizontales entre organismos, máquinas y cuerpos híbridos, trasladando esta sensibilidad adaptativa tanto al ámbito expositivo como al comercial."
     ],
     elementos: [
-        { tipo: "box", texto: "FOTOGRAFÍA DE JULIA G. ARTERO. SOLDANDO CABLES EN EL SALÓN DE CASA.", top: "390px", left: "25vw" },
+        { tipo: "box", texto: "FOTOGRAFÍA POR JULIA G. ARTERO. SOLDANDO CABLES EN EL SALÓN DE CASA.", top: "390px", left: "25vw" },
         { tipo: "img", src: "assets/img/juls/DSC_0355.JPG", top: "10px", left: "7vw", width: "600px" }
     ]
   },
   {
     id: "segunda-seccion",
     slug: "la-jeta",
-    carpetas: ["assets/img/herrando_la_jeta"],
+    carpetas: [],
     categoria: "BIO",
     subhead: "LA JETA<br> COLECTIVO ARTISTICO",
     descripciones: [
@@ -35,13 +35,9 @@ const secciones = [
       'El énfasis en el trabajo colaborativo ha sido una constante en la trayectoria de La Jeta. Sus conexiones con el mundo del techno en Valencia, ha permitido que Alicia y Sara se desarrollen como lightjockeys, colaborando con diversos colectivos de la escena electrónica de la ciudad. De esta actividad, surge un profundo interés por los medios digitales, incentivando así una experimentación que se ha traducido en proyectos escenográficos y propuestas protagonizadas por la tecnología.<br><br>Instagram: <a href="https://www.instagram.com/la.jeta/" target="_blank">@lajeta</a> <br> '
     ],
     elementos: [
-      { tipo: "img", src: "assets/img/herrando_la_jeta/dsc01103.jpg", top: "60px", left: "6vw", width: "150px" },
-      { tipo: "img", src: "assets/img/juls/dsc_0433.jpg", top: "15px", left: "33vw", width: "300px" },
       { tipo: "img", src: "assets/img/herrando_la_jeta/dsc01159.jpg", top: "30px", left: "15vw", width: "300px" },
-      { tipo: "img", src: "assets/img/juls/dsc_0489.jpg", top: "290px", left: "33vw", width: "320px" },
       { tipo: "elipse", texto: "ALI Y SARA.", top: "280px", left: "500px" },
-      { tipo: "box", texto: "FOTOGRAFÍA DE JULIA G. ARTERO DURANTE EL MONTAJE DE <br> LA EXPOSICIÓN DIGITAL ENTITIES EN FANTASTIK LAB.", top: "200px", right: "130px" },
-      { tipo: "box", texto: "FOTOGRAFÍA DE NACHO ERRANDO <br> Y JESUS PONCE.", top: "400px", right: "750px" }
+      { tipo: "box", texto: "FOTOGRAFÍA POR NACHO ERRANDO <br> Y JESUS PONCE.", top: "400px", right: "750px" }
     ]
   },
   {
@@ -86,7 +82,7 @@ const secciones = [
       { tipo: "img", src: "assets/img/veoveo/img_2487.jpg", top: "350px", left: "26vw", width: "220px" },
       { tipo: "img", src: "assets/img/veoveo/img_2444.jpg", top: "320px", left: "0vw", width: "270px" },
       { tipo: "box", texto: "PARTICIPAN ALICIA EZPELETA Y SARA ALASTUEY.", top: "490px", left: "2vw" },
-      { tipo: "box", texto: "FOTOGRAFÍAS DE JULIA G. ARTERO.", top: "336px", left: "28vw" }	
+      { tipo: "box", texto: "FOTOGRAFÍA POR JULIA G. ARTERO.", top: "336px", left: "28vw" }	
     ]
   },
   {
@@ -107,7 +103,7 @@ const secciones = [
       { tipo: "img", src: "assets/img/herrando_pluto/dsc02529.jpg", top: "5px", left: "6vw", width: "290px" },
       { tipo: "video", src: "assets/video/lajeta_espacial_color.mp4", top: "5px", left: "40vw", width: "250px" },
       { tipo: "img", src: "assets/img/herrando_pluto/dsc02382.jpg", top: "28px", left: "24vw", width: "200px" },
-      { tipo: "box", texto: "FOTOGRAFÍA Y VIDEO DE NACHO <br> ERRANDO Y JESUS PONCE.", top: "430px", left: "80px" },
+      { tipo: "box", texto: "FOTOGRAFÍA Y VÍDEO POR NACHO <br> ERRANDO Y JESUS PONCE.", top: "430px", left: "80px" },
       { tipo: "box", texto: "PARTICIPAN ALICIA EZPELETA <br> JAVIER TERRAZAS Y SARA ALASTUEY.", top: "320px", left: "420px" }
     ]
   },
@@ -134,7 +130,7 @@ const secciones = [
       { tipo: "video", src: "assets/video/c0012.mp4", top: "230px", left: "47vw", width: "280px" },
       { tipo: "img", src: "assets/img/tuprimermillon/4.jpg", top: "50px", left: "49vw", width: "220px" },
       { tipo: "box", texto: "PARTICIPAN ALICIA EZPELETA, <br> JAVIER TERRAZAS Y SARA ALASTUEY.", top: "190px", left: "260px" },
-      { tipo: "box", texto: "FOTOGRAFÍA Y VIDEO DE NERE.", top: "180px", left: "747px" }
+      { tipo: "box", texto: "FOTOGRAFÍA Y VÍDEO POR NERE.", top: "180px", left: "747px" }
     ]
   },
   {
@@ -158,7 +154,7 @@ const secciones = [
       { tipo: "img", src: "assets/img/digital_entities/inaguraciontodo.jpg", top: "85px", left: "45vw", width: "300px" },
       { tipo: "img", src: "assets/img/digital_entities/aura1.jpg", top: "265px", left: "18vw", width: "350px" },
       { tipo: "box", texto: "PARTICIPAN ALICIA EZPELETA Y SARA ALASTUEY.", top: "258px", left: "260px" },
-      { tipo: "box", texto: "FOTOGRAFÍA DE NERE.", top: "390px", left: "130px" }
+      { tipo: "box", texto: "FOTOGRAFÍA POR NERE.", top: "390px", left: "130px" }
     ]
   },
   {
