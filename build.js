@@ -236,7 +236,9 @@ async function reunirMedia(p) {
   for (const c of p.carpetas || []) {
     const dir = path.join(RAIZ, c);
     if (!fs.existsSync(dir)) { avisar(`[${p.slug}] no existe la carpeta ${c}`); continue; }
-    fs.readdirSync(dir).filter(n => EXT_IMG.test(n)).sort(natural).forEach(n => {
+    // excluir: patrones con * y ? (sin distinguir mayúsculas), p.ej. "DSC*"
+    const fuera = (p.excluir || []).map(x => new RegExp('^' + x.replace(/[.+^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/\?/g, '.') + '$', 'i'));
+    fs.readdirSync(dir).filter(n => EXT_IMG.test(n) && !fuera.some(r => r.test(n))).sort(natural).forEach(n => {
       const abs = path.join(dir, n);
       if (!vistos.has(norm(abs))) { vistos.add(norm(abs)); brutos.push({ tipo: 'img', abs }); }
     });
@@ -354,20 +356,20 @@ function pie(base) {
 `;
 }
 
-// Colocaciones de hasta 5 fotos en una rejilla de 12 columnas: [columna, ancho, fila, alto]
+// Colocaciones de hasta 5 fotos, de dos en dos por fila, sin recortar:
+// [ancho %, margen izquierdo %, margen superior px]
 const MOSAICOS = [
-  [[1, 5, 1, 6], [8, 4, 2, 5], [3, 3, 9, 6], [7, 5, 10, 5], [1, 3, 17, 4]],
-  [[4, 6, 1, 7], [1, 3, 9, 4], [6, 4, 10, 6], [11, 2, 5, 5], [2, 4, 16, 5]],
-  [[1, 4, 2, 5], [6, 6, 1, 7], [2, 3, 9, 5], [6, 3, 10, 6], [10, 3, 12, 4]],
+  [[46, 0, 0], [30, 14, 48], [28, 8, 36], [38, 14, 0], [26, 24, 30]],
+  [[34, 18, 0], [32, 8, 70], [44, 0, 30], [26, 16, 0], [30, 30, 40]],
+  [[30, 0, 40], [50, 10, 0], [26, 12, 30], [34, 18, 60], [28, 0, 30]],
 ];
 
 function mosaico(p, n, base, href) {
   const fotos = conImagen(p.datos.media).slice(0, 5);
   const plan = MOSAICOS[(n - 1) % MOSAICOS.length];
   return fotos.map((it, k) => {
-    const [c, s, r, h] = plan[k];
-    const izq = c + s - 1 >= 12 ? ' class="izq"' : '';
-    return `<figure${izq} style="grid-column:${c} / span ${s};grid-row:${r} / span ${h}"><a href="${href}" tabindex="-1">${miniatura(it, base, { sizes: '(max-width: 600px) 50vw, 26vw', alt: `${p.titulo}, imagen ${k + 1}` })}</a><figcaption>${n}-${k + 1}</figcaption></figure>`;
+    const [w, ml, mt] = plan[k];
+    return `<figure style="width:${w}%;margin-left:${ml}%;margin-top:${mt}px"><a href="${href}" tabindex="-1">${miniatura(it, base, { sizes: '(max-width: 600px) 50vw, 26vw', alt: `${p.titulo}, imagen ${k + 1}` })}<span class="n">${n}-${k + 1}</span></a></figure>`;
   }).join('\n      ');
 }
 
@@ -407,7 +409,7 @@ function ficha(p, base, { navSup = '', nivel = 'h1', num = '' } = {}) {
       ${resto.map(d => `<p>${d}</p>`).join('\n      ')}
     </div>
     <aside class="lado">
-      ${cats ? `<h2>Categoría</h2><p style="margin-bottom:26px">${esc(cats)}${p.anio ? ' — ' + p.anio : ''}</p>` : ''}
+      ${p.tecnica ? `<h2>Hardware / Software</h2><p style="margin-bottom:26px">${esc(p.tecnica)}</p>` : ''}
       ${creditos.length ? `<h2>Créditos</h2><ol class="creditos">${creditos.map(c => `<li>${sinHtml(c)}</li>`).join('')}</ol>` : ''}
       ${etiquetas.map(e => `<span class="etiqueta">${sinHtml(e)}</span>`).join(' ')}
     </aside>
@@ -450,7 +452,7 @@ function paginaIndice(lista, bios) {
       ${p.subtitulo ? `<p class="meta marca">${esc(p.subtitulo)}</p>` : ''}
       <p class="resumen">${esc(resumir((p.descripciones || [])[0]))}</p>
       <p class="cats">${esc(catsTexto(p))}</p>
-      <a class="ver" href="${href}">Ver pieza completa →</a>
+      <a class="ver" href="${href}" aria-label="Ver ${esc(p.titulo)}">→</a>
     </div>
     <div class="mosaico">
       ${mosaico(p, p.n, base, href)}
@@ -462,13 +464,7 @@ function paginaIndice(lista, bios) {
   return head({ titulo: 'Sara Alastuey', desc: resumir(presentacion, 180), base, og: ogImagen(portada(lista[0].datos.media)) }) +
     barra(base, 'trabajos') + menu(base, lista, { enHome: true }) +
     `<main>
-  <section class="intro tema" style="${estiloTema(TEMAS.blanco)}">
-    <h1 class="oculto">Sara Alastuey — instalación, vídeo e interactividad</h1>
-    <div class="bio">
-      <p class="resalte"><span>${esc(presentacion)}</span></p>
-      <a class="mas" href="bio.html">Un poquito más sobre mí →</a>
-    </div>
-  </section>
+  <h1 class="oculto">Sara Alastuey — instalación, vídeo e interactividad</h1>
   ${piezas}
 </main>
 ` + pie(base);

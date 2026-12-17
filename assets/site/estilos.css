@@ -118,15 +118,6 @@ img, video { display: block; max-width: 100%; }
 }
 .resalte a { color: inherit; }
 
-/* ---------- HOME: PRESENTACIÓN ---------- */
-
-.intro {
-  display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 40px 20px;
-  padding: 64px var(--margen) 72px;
-}
-.intro .bio { grid-column: 1 / span 6; font-size: 15px; }
-.intro .bio .mas { display: inline-block; margin-top: 16px; font-size: 12px; }
-
 /* ---------- HOME: UNA PIEZA POR PLIEGO ---------- */
 
 .pieza {
@@ -142,26 +133,24 @@ img, video { display: block; max-width: 100%; }
 
 .pieza .num { font-size: 13px; margin-bottom: 8px; }
 .pieza .resumen { margin-top: 22px; font-size: 13px; max-width: 46ch; }
-.pieza .ver {
-  display: inline-block; margin-top: 20px;
-  font-size: 12px; text-transform: uppercase; letter-spacing: .06em;
-}
+.pieza .ver { display: inline-block; margin-top: 18px; }
 .pieza .cats { margin-top: 16px; font-size: 11px; text-transform: uppercase; letter-spacing: .1em; opacity: .8; }
 
-/* fotos pequeñas colocadas sobre una rejilla, como en un pliego impreso */
+/* fotos pequeñas sueltas, como en un pliego impreso, con su proporción real (sin recortar) */
 .mosaico {
-  display: grid; grid-template-columns: repeat(12, minmax(0, 1fr));
-  grid-auto-rows: clamp(20px, 2.6vw, 34px); gap: 0 10px;
+  display: flex; flex-wrap: wrap; align-items: flex-start;
+  row-gap: 30px;
 }
-.mosaico figure { position: relative; }
-.mosaico a { display: block; width: 100%; height: 100%; }
-.mosaico img { width: 100%; height: 100%; object-fit: cover; transition: opacity .2s; }
+.mosaico figure { position: relative; flex: none; }
+.mosaico a { display: inline-block; position: relative; vertical-align: top; max-width: 100%; color: inherit; text-decoration: none; }
+.mosaico img { width: auto; max-width: 100%; height: auto; max-height: 420px; transition: opacity .2s; }
 .mosaico a:hover img { opacity: .85; }
-.mosaico figcaption {
+.mosaico .n {
   position: absolute; left: calc(100% + 6px); top: -2px;
   font-size: 10px; font-weight: 700; white-space: nowrap;
 }
-.mosaico figure.izq figcaption { left: auto; right: calc(100% + 6px); }
+.pieza .ver { font-size: 26px; text-decoration: none; line-height: 1; }
+.pieza .ver:hover { opacity: .7; }
 
 /* ---------- PÁGINA DE PIEZA ---------- */
 
@@ -276,7 +265,6 @@ img, video { display: block; max-width: 100%; }
 /* ---------- RESPONSIVE ---------- */
 
 @media (max-width: 900px) {
-  .intro .bio { grid-column: 1 / -1; }
   .pieza .texto, .pieza.der .texto { grid-column: 1 / -1; grid-row: 1; margin-bottom: 30px; }
   .pieza .mosaico, .pieza.der .mosaico { grid-column: 1 / -1; grid-row: 2; }
   .cuerpo .desc, .cuerpo .lado { grid-column: 1 / -1; }
@@ -287,10 +275,10 @@ img, video { display: block; max-width: 100%; }
   .barra .a { width: 100%; }
   .barra .b .mail { display: none; }
   /* en el móvil las fotos pasan a dos columnas sencillas */
-  .mosaico { grid-template-columns: 1fr 1fr; grid-auto-rows: auto; gap: 22px 22px; }
-  .mosaico figure { grid-column: auto !important; grid-row: auto !important; aspect-ratio: 4 / 3; }
-  .mosaico figure:first-child { grid-column: 1 / -1 !important; }
-  .mosaico figcaption, .mosaico figure.izq figcaption { left: 0; right: auto; top: calc(100% + 3px); }
+  .mosaico { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 18px; align-items: start; }
+  .mosaico figure { width: auto !important; margin: 0 !important; }
+  .mosaico figure:first-child { grid-column: 1 / -1; }
+  .mosaico .n { left: 0; top: calc(100% + 3px); }
   .vecinos { grid-template-columns: 1fr; }
   .vecino.sig { text-align: left; align-items: flex-start; }
   .visor-escena { padding: 0 6px; }

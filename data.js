@@ -1,6 +1,6 @@
 // Ajustes generales de la web
 const web = {
-  // Texto de presentación de la portada (va con fondo verde)
+  // Texto de presentación: no se ve en la web, es la descripción que muestran Google y las redes al compartir el enlace
   presentacion: "¡Hola! Soy Sara y soy artista licenciada en Bellas Artes y Artes Multimedia, es decir, que hago escenografía, videoarte y esculturas pero con muchos cables. Me gusta buscar los portales entre el mundo físico y el digital e invitar a reflexionar los límites y tensiones entre la vida cotidiana y la tecnología.",
   // Barra rosa de arriba: lo que tengas en marcha ahora. Bórralo (texto: "") para que no salga.
   ahora: { texto: "Tu primer millón — Fantastik Lab, Valencia", enlace: "proyectos/tu-primer-millon.html" }
@@ -48,6 +48,8 @@ const secciones = [
     id: "tercera-seccion",
     slug: "re-boot",
     carpetas: ["assets/img/reboot"],
+
+    tecnica: "Reproductores de DVD portátiles, consolas, proyección y sonido",   // hardware / software (sale en la página de la pieza)
     categoria: "INSTALACION",
     subhead: "RE-BOOT<br> 2025",
     descripciones:[
@@ -68,6 +70,8 @@ const secciones = [
     id: "cuarta-seccion",
     slug: "veo-veo",
     carpetas: ["assets/img/veoveo"],
+
+    tecnica: "Cámaras de videovigilancia, transmisión de imagen por Internet",   // hardware / software (sale en la página de la pieza)
     categoria: ["INSTALACION", "INTERACTIVIDAD"],
     subhead: "VEO VEO, ¿QUÉ VES?<br> OBRA GANADORA CERTAMEN PAM!26, 2026",
     descripciones: [
@@ -89,6 +93,8 @@ const secciones = [
     id: "quinta-seccion",
     slug: "residencia-pluto",
     carpetas: ["assets/img/herrando_pluto"],
+
+    tecnica: "",   // hardware / software (sale en la página de la pieza)
     categoria: "INSTALACION",
     subhead: "RESIDENCIA ARTÍSTICA ESPACIAL<br> ESPACIO INDEPENDIENTE PLUTO, 2024",
     descripciones: [
@@ -109,6 +115,10 @@ const secciones = [
     id: "sexta-seccion",
     slug: "tu-primer-millon",
     carpetas: ["assets/img/tuprimermillon"],
+
+    excluir: ["DSC*"],   // fotos de la carpeta que NO salen (* = cualquier cosa, ? = un carácter)
+
+    tecnica: "",   // hardware / software (sale en la página de la pieza)
     categoria: "EXPOSICIONES",
     subhead: "TU PRIMER MILLÓN<br> EXPOSICIÓN EN FANTASTIK LAB, 2026",
     descripciones: [
@@ -120,12 +130,9 @@ const secciones = [
     elementos:[
       { tipo: "img", src: "assets/img/tuprimermillon/3.jpg", top: "5px", left: "6vw", width: "300px" },
       { tipo: "img", src: "assets/img/tuprimermillon/13.jpg", top: "5px", left: "30vw", width: "300px" },
-      { tipo: "img", src: "assets/img/tuprimermillon/dsc00050.jpg", top: "200px", left: "10vw", width: "300px" },	
-      { tipo: "img", src: "assets/img/tuprimermillon/dsc00058.jpg", top: "220px", left: "0vw", width: "180px" },
       { tipo: "video", src: "assets/video/c0012.mp4", top: "230px", left: "47vw", width: "280px" },
       { tipo: "img", src: "assets/img/tuprimermillon/4.jpg", top: "50px", left: "49vw", width: "220px" },
       { tipo: "box", texto: "PARTICIPAN ALICIA EZPELETA, <br> JAVIER TERRAZAS Y SARA ALASTUEY.", top: "190px", left: "260px" },
-      { tipo: "box", texto: "FOTOGRAFÍA DURANTE LA INAGURACIÓN <br> DE JULIA G. ARTERO.", top: "470px", left: "130px" },
       { tipo: "box", texto: "FOTOGRAFÍA Y VIDEO DE NERE.", top: "180px", left: "747px" }
     ]
   },
@@ -133,6 +140,10 @@ const secciones = [
     id: "septima-seccion",
     slug: "digital-entities",
     carpetas: ["assets/img/digital_entities"],
+
+    excluir: ["Inaguracion?.jpg"],   // fotos de la carpeta que NO salen (* = cualquier cosa, ? = un carácter)
+
+    tecnica: "",   // hardware / software (sale en la página de la pieza)
     categoria: "EXPOSICIONES",
     subhead: "DIGITAL ENTITIES<br> EXPOSICIÓNN EN FANTASTIK LAB, 2024",
     descripciones: [
@@ -153,6 +164,8 @@ const secciones = [
     id: "octava-seccion",
     slug: "xenogenesis",
     carpetas: ["assets/img/xenogenesis"],
+
+    tecnica: "Blender, TouchDesigner, Midjourney, Magnific, Runway",   // hardware / software (sale en la página de la pieza)
     categoria: "VIDEO", 
     subhead: "XENOGENESIS<br> IMÁGENES GENERATIVAS CON INTELIGENCIA ARTIFICIAL, 2025",
     descripciones: [
@@ -177,6 +190,8 @@ const secciones = [
     id: "decima-seccion",
     slug: "plant-spectra",
     carpetas: ["assets/img/plant_spectra"],
+
+    tecnica: "Sensores, hidroponía automatizada, visualización de datos web",   // hardware / software (sale en la página de la pieza)
     categoria: "INTERACTIVIDAD",
     subhead: "PANT SPECTRA <br> SISTEMA AUTOMATIZADO DE HIDROPONÍA Y VISUALIZACIÓN DE DATOS, 2025",
     descripciones: [
@@ -196,6 +211,8 @@ const secciones = [
     id: "novena-seccion",
     slug: "dosis",
     carpetas: ["assets/img/dosis"],
+
+    tecnica: "Unity, CDJ-200",   // hardware / software (sale en la página de la pieza)
     categoria: "INTERACTIVIDAD",
     subhead: "DOSIS <br> VIDEOJUEGO, 2025",
     descripciones: [
@@ -217,6 +234,8 @@ const secciones = [
     id: "undecima-seccion",
     slug: "live-visuals",
     carpetas: ["assets/img/impuls"],
+
+    tecnica: "Stable Diffusion, TouchDesigner",   // hardware / software (sale en la página de la pieza)
     categoria: ["VIDEO", "CONTENIDO PARA TERCEROS"],
     subhead: "LIVE VISUALS GENERATIVOS<br> 2025",
     descripciones: [
@@ -234,6 +253,8 @@ const secciones = [
     id: "seccion-videoclip",
     slug: "volver-gazella",
     carpetas: ["assets/img/volver"],
+
+    tecnica: "",   // hardware / software (sale en la página de la pieza)
     categoria: ["CONTENIDO PARA TERCEROS", "VIDEO"],
     subhead: "VOLVER - GAZELLA<br>VIDEOCLIP, 2025",
     descripciones: [
@@ -257,6 +278,8 @@ const secciones = [
     id: "seccion-instagram",
     slug: "contenido-redes",
     carpetas: [],
+
+    tecnica: "",   // hardware / software (sale en la página de la pieza)
     categoria: ["CONTENIDO PARA TERCEROS"],
     subhead: "CONTENIDO PARA REDES<br>2025",
     descripciones: [
