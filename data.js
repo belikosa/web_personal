@@ -1,6 +1,16 @@
+// Ajustes generales de la web
+const web = {
+  // Texto de presentación de la portada (va con fondo verde)
+  presentacion: "¡Hola! Soy Sara y soy artista licenciada en Bellas Artes y Artes Multimedia, es decir, que hago escenografía, videoarte y esculturas pero con muchos cables. Me gusta buscar los portales entre el mundo físico y el digital e invitar a reflexionar los límites y tensiones entre la vida cotidiana y la tecnología.",
+  // Barra rosa de arriba: lo que tengas en marcha ahora. Bórralo (texto: "") para que no salga.
+  ahora: { texto: "Tu primer millón — Fantastik Lab, Valencia", enlace: "proyectos/tu-primer-millon.html" }
+};
+
 const secciones = [
   { 
     id: "primera-seccion",
+    slug: "statement",
+    carpetas: [],
     categoria: "BIO",
     subhead: "STATEMENT",
     descripciones: [
@@ -15,6 +25,8 @@ const secciones = [
   },
   {
     id: "segunda-seccion",
+    slug: "la-jeta",
+    carpetas: ["assets/img/herrando_la_jeta"],
     categoria: "BIO",
     subhead: "LA JETA<br> COLECTIVO ARTISTICO",
     descripciones: [
@@ -34,6 +46,8 @@ const secciones = [
   },
   {
     id: "tercera-seccion",
+    slug: "re-boot",
+    carpetas: ["assets/img/reboot"],
     categoria: "INSTALACION",
     subhead: "RE-BOOT<br> 2025",
     descripciones:[
@@ -52,6 +66,8 @@ const secciones = [
   },
   {
     id: "cuarta-seccion",
+    slug: "veo-veo",
+    carpetas: ["assets/img/veoveo"],
     categoria: ["INSTALACION", "INTERACTIVIDAD"],
     subhead: "VEO VEO, ¿QUÉ VES?<br> OBRA GANADORA CERTAMEN PAM!26, 2026",
     descripciones: [
@@ -71,6 +87,8 @@ const secciones = [
   },
   {
     id: "quinta-seccion",
+    slug: "residencia-pluto",
+    carpetas: ["assets/img/herrando_pluto"],
     categoria: "INSTALACION",
     subhead: "RESIDENCIA ARTÍSTICA ESPACIAL<br> ESPACIO INDEPENDIENTE PLUTO, 2024",
     descripciones: [
@@ -89,6 +107,8 @@ const secciones = [
   },
   {
     id: "sexta-seccion",
+    slug: "tu-primer-millon",
+    carpetas: ["assets/img/tuprimermillon"],
     categoria: "EXPOSICIONES",
     subhead: "TU PRIMER MILLÓN<br> EXPOSICIÓN EN FANTASTIK LAB, 2026",
     descripciones: [
@@ -111,6 +131,8 @@ const secciones = [
   },
   {
     id: "septima-seccion",
+    slug: "digital-entities",
+    carpetas: ["assets/img/digital_entities"],
     categoria: "EXPOSICIONES",
     subhead: "DIGITAL ENTITIES<br> EXPOSICIÓNN EN FANTASTIK LAB, 2024",
     descripciones: [
@@ -129,6 +151,8 @@ const secciones = [
   },
   {
     id: "octava-seccion",
+    slug: "xenogenesis",
+    carpetas: ["assets/img/xenogenesis"],
     categoria: "VIDEO", 
     subhead: "XENOGENESIS<br> IMÁGENES GENERATIVAS CON INTELIGENCIA ARTIFICIAL, 2025",
     descripciones: [
@@ -151,6 +175,8 @@ const secciones = [
   },
   { 
     id: "decima-seccion",
+    slug: "plant-spectra",
+    carpetas: ["assets/img/plant_spectra"],
     categoria: "INTERACTIVIDAD",
     subhead: "PANT SPECTRA <br> SISTEMA AUTOMATIZADO DE HIDROPONÍA Y VISUALIZACIÓN DE DATOS, 2025",
     descripciones: [
@@ -168,6 +194,8 @@ const secciones = [
   },
   { 
     id: "novena-seccion",
+    slug: "dosis",
+    carpetas: ["assets/img/dosis"],
     categoria: "INTERACTIVIDAD",
     subhead: "DOSIS <br> VIDEOJUEGO, 2025",
     descripciones: [
@@ -187,6 +215,8 @@ const secciones = [
   },
   {
     id: "undecima-seccion",
+    slug: "live-visuals",
+    carpetas: ["assets/img/impuls"],
     categoria: ["VIDEO", "CONTENIDO PARA TERCEROS"],
     subhead: "LIVE VISUALS GENERATIVOS<br> 2025",
     descripciones: [
@@ -202,6 +232,8 @@ const secciones = [
   },
   {
     id: "seccion-videoclip",
+    slug: "volver-gazella",
+    carpetas: ["assets/img/volver"],
     categoria: ["CONTENIDO PARA TERCEROS", "VIDEO"],
     subhead: "VOLVER - GAZELLA<br>VIDEOCLIP, 2025",
     descripciones: [
@@ -223,16 +255,18 @@ const secciones = [
   },
   {
     id: "seccion-instagram",
+    slug: "contenido-redes",
+    carpetas: [],
     categoria: ["CONTENIDO PARA TERCEROS"],
     subhead: "CONTENIDO PARA REDES<br>2025",
     descripciones: [
       "Contenido para redes en formato reel para el espacio independiente Pluto.",
-      "Link a las publicaciones:",
-      "<a href=\"https://www.instagram.com/p/DAtj5J_NR9S/\" target=\"_blank\" rel=\"noopener\">Festival 'Bucles'</a>",
-      "<a href=\"https://www.instagram.com/p/DDe1KSBKUE9/\" target=\"_blank\" rel=\"noopener\">Evento 'Huerta Abierta'</a>",
-      "<a href=\"https://www.instagram.com/p/DN5K3kkDWZV/\" target=\"_blank\" rel=\"noopener\">Performance Prayer Pillow por la artista Jas Lin</a>",
-      "<a href=\"https://www.instagram.com/p/DFLe2pWOO11/\" target=\"_blank\" rel=\"noopener\">Open Call para Arquitectos 'Casa Aperos'</a>",
-      "<a href=\"https://www.instagram.com/p/DSDCX2ADcnw/\" target=\"_blank\" rel=\"noopener\">Evento de música electrónica 'PlutiClub'</a>"
+      "Link a todas las publicaciones:",
+      "<a href=\"https://www.instagram.com/p/DAtj5J_NR9S/\" target=\"_blank\" rel=\"noopener\">Festival 'Bucles'.</a>",
+      "<a href=\"https://www.instagram.com/p/DDe1KSBKUE9/\" target=\"_blank\" rel=\"noopener\">Evento 'Huerta Abierta'.</a>",
+      "<a href=\"https://www.instagram.com/p/DN5K3kkDWZV/\" target=\"_blank\" rel=\"noopener\">Performance Prayer Pillow por la artista Jas Lin.</a>",
+      "<a href=\"https://www.instagram.com/p/DFLe2pWOO11/\" target=\"_blank\" rel=\"noopener\">Open Call para Arquitectos 'Casa Aperos'.</a>",
+      "<a href=\"https://www.instagram.com/p/DSDCX2ADcnw/\" target=\"_blank\" rel=\"noopener\">Evento de música electrónica 'PlutiClub'.</a>"
     ],   
     elementos: [
       {tipo: "video", src: "assets/video/reels/apreos.mp4", top: "0px", left: "0vw", width: "250px", link: "https://www.instagram.com/p/DH8F28VqeFb/", alt: "Ver publicación en Instagram"},

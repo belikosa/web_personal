@@ -1,0 +1,563 @@
+#!/usr/bin/env node
+/* =====================================================================
+   build.js — genera salastuey.art a partir de data.js
+
+   Qué hace:
+     1. Lee los proyectos de data.js.
+     2. Comprime las fotos (assets/img/...) a WebP en 3 tamaños
+        y los vídeos (assets/video/...) a MP4 ligero + póster.
+        Todo va a assets/web/. Solo procesa lo nuevo o cambiado.
+     3. Genera index.html, bio.html, curriculum.html y
+        una página por proyecto en proyectos/<slug>.html.
+
+   Uso (en esta carpeta):
+     npm install          (solo la primera vez)
+     npm run build        (todo)
+     npm run build:rapido (sin recomprimir vídeos nuevos)
+
+   Para añadir fotos a un proyecto: mételas en su carpeta
+   (la que pone en "carpetas" dentro de data.js) y vuelve a ejecutar.
+   ===================================================================== */
+
+const fs = require('fs');
+const path = require('path');
+const vm = require('vm');
+const crypto = require('crypto');
+const { spawnSync } = require('child_process');
+const sharp = require('sharp');
+
+const RAIZ = __dirname;
+const SALIDA = 'assets/web';
+const SIN_VIDEO = process.argv.includes('--sin-video');
+const ANCHOS = [640, 1280, 2048];            // tamaños de cada foto (px de ancho)
+const EXT_IMG = /\.(jpe?g|png|webp|tiff?)$/i;
+const DOMINIO = 'https://salastuey.art';
+
+// Proyectos que NO salen en "TODOS" (sí en su categoría), como en la web anterior.
+const OCULTAS_EN_TODOS = ['seccion-videoclip', 'seccion-instagram'];
+
+// Fondos de cada pieza. Se reparten en orden; una pieza puede fijar el suyo con  color: "rosa"
+const TEMAS = {
+  azul:     { bg: "#1f35ff", ink: "#ffffff", acento: "#3dff3d", resalte: "#3dff3d", "resalte-ink": "#0b0b0b" },
+  blanco:   { bg: "#ffffff", ink: "#1f35ff", acento: "#e5209b", resalte: "#3dff3d", "resalte-ink": "#0b0b0b" },
+  rosa:     { bg: "#f0279a", ink: "#0b0b0b", acento: "#ffffff", resalte: "#ffffff", "resalte-ink": "#0b0b0b" },
+  amarillo: { bg: "#f2ee1d", ink: "#0b0b0b", acento: "#1f35ff", resalte: "#ffffff", "resalte-ink": "#0b0b0b" },
+};
+const ROTACION = ["azul", "blanco", "rosa", "amarillo"];
+
+const CATEGORIAS = [
+  ['instalacion', 'Instalación'],
+  ['exposiciones', 'Exposiciones'],
+  ['video', 'Vídeo'],
+  ['interactividad', 'Interactividad'],
+  ['contenido-para-terceros', 'Para terceros'],
+];
+
+// ---------------------------------------------------------------- utilidades
+
+const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+const slugify = s => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'x';
+const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const sinHtml = s => String(s || '').replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+const dos = n => String(n).padStart(2, '0');
+const h6 = s => crypto.createHash('md5').update(s).digest('hex').slice(0, 6);
+const rel = abs => path.relative(RAIZ, abs).split(path.sep).join('/');
+const mb = b => (b / 1048576).toFixed(1) + ' MB';
+const natural = (a, b) => a.localeCompare(b, 'es', { numeric: true, sensitivity: 'base' });
+
+function prng(semilla) {           // aleatorio con semilla: el mismo proyecto siempre da el mismo dibujo
+  let a = parseInt(h6(String(semilla)), 16) || 1;
+  return () => {
+    a |= 0; a = (a + 0x6D2B79F5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+// encuentra un archivo aunque las mayúsculas no coincidan (GitHub sí las distingue)
+function encontrar(ruta) {
+  const abs = path.join(RAIZ, ruta.normalize('NFC'));
+  if (fs.existsSync(abs)) return abs;
+  const dir = path.dirname(abs);
+  if (!fs.existsSync(dir)) return null;
+  const buscado = norm(path.basename(abs));
+  const f = fs.readdirSync(dir).find(n => norm(n) === buscado);
+  return f ? path.join(dir, f) : null;
+}
+
+const avisos = [];
+const avisar = m => { avisos.push(m); console.warn('  ! ' + m); };
+
+// ---------------------------------------------------------------- datos
+
+let WEB = {};   // ajustes generales de data.js (const web = {...})
+
+function cargarDatos() {
+  const ctx = {};
+  vm.runInNewContext(fs.readFileSync(path.join(RAIZ, 'data.js'), 'utf8') + '\n;this.secciones = secciones; this.web = typeof web === "undefined" ? {} : web;', ctx);
+  WEB = ctx.web || {};
+  return ctx.secciones.map(p => {
+    const cats = [].concat(p.categoria || p['categoría'] || []).map(c => slugify(c));
+    const partes = String(p.subhead || '').split(/<br\s*\/?>/i).map(sinHtml).filter(Boolean);
+    const anios = String(p.subhead || '').match(/(?:19|20)\d\d/g) || [];
+    const titulo = p.titulo || partes[0] || p.id;
+    return {
+      ...p,
+      slug: p.slug || slugify(titulo),
+      cats,
+      esBio: cats.includes('bio'),
+      titulo,
+      subtitulo: partes.slice(1).join(' · '),
+      anio: anios[anios.length - 1] || '',
+      enTodos: !OCULTAS_EN_TODOS.includes(p.id),
+    };
+  });
+}
+
+// ---------------------------------------------------------------- compresión
+
+const MANIFEST = path.join(RAIZ, SALIDA, 'manifest.json');
+let manifest = {};
+try { manifest = JSON.parse(fs.readFileSync(MANIFEST, 'utf8')); } catch { /* primera vez */ }
+const usados = new Set();   // archivos de assets/web que siguen en uso
+let bytesOrig = 0, bytesWeb = 0;
+
+function vigente(m, st, base) {
+  return m && m.size === st.size && m.mtime === Math.round(st.mtimeMs) && m.base === base &&
+    m.files.every(f => fs.existsSync(path.join(RAIZ, f)));
+}
+function apuntar(m) {
+  m.files.forEach(f => { usados.add(f); bytesWeb += fs.statSync(path.join(RAIZ, f)).size; });
+  bytesOrig += m.size;
+}
+
+async function procesarImagen(abs, slug) {
+  const r = rel(abs);
+  const st = fs.statSync(abs);
+  const base = `${SALIDA}/img/${slug}/${slugify(path.parse(abs).name)}-${h6(r)}`;
+  if (vigente(manifest[r], st, base)) { apuntar(manifest[r]); return manifest[r]; }
+
+  process.stdout.write(`  foto  ${r} (${mb(st.size)}) … `);
+  try {
+    const meta = await sharp(abs, { failOn: 'none' }).metadata();
+    const W = (meta.autoOrient && meta.autoOrient.width) || meta.width;
+    const anchos = [...new Set([...ANCHOS.filter(w => w < W), Math.min(W, ANCHOS[ANCHOS.length - 1])])].sort((a, b) => a - b);
+    fs.mkdirSync(path.join(RAIZ, path.dirname(base)), { recursive: true });
+    const tallas = [];
+    for (const w of anchos) {
+      const out = `${base}-${w}.webp`;
+      const info = await sharp(abs, { failOn: 'none' }).rotate()
+        .resize({ width: w, withoutEnlargement: true })
+        .webp({ quality: w <= 640 ? 76 : 80, effort: 5, smartSubsample: true })
+        .toFile(path.join(RAIZ, out));
+      tallas.push({ w: info.width, h: info.height, src: out });
+    }
+    // huella para detectar fotos repetidas con distinto nombre
+    const px = await sharp(abs, { failOn: 'none' }).rotate().grayscale().resize(9, 8, { fit: 'fill' }).raw().toBuffer();
+    let huella = '';
+    for (let y = 0; y < 8; y++) for (let x = 0; x < 8; x++) huella += px[y * 9 + x] > px[y * 9 + x + 1] ? '1' : '0';
+
+    const big = tallas[tallas.length - 1];
+    const m = { tipo: 'img', size: st.size, mtime: Math.round(st.mtimeMs), base, tallas, w: big.w, h: big.h, huella, files: tallas.map(t => t.src) };
+    manifest[r] = m;
+    apuntar(m);
+    console.log(`${mb(m.files.reduce((s, f) => s + fs.statSync(path.join(RAIZ, f)).size, 0))}`);
+    return m;
+  } catch (e) {
+    console.log('ERROR');
+    avisar(`No se pudo procesar ${r}: ${e.message}`);
+    return null;
+  }
+}
+
+function ffmpeg(args) {
+  const r = spawnSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', ...args], { stdio: ['ignore', 'ignore', 'pipe'] });
+  if (r.error) throw new Error('No encuentro ffmpeg (' + r.error.message + ')');
+  if (r.status !== 0) throw new Error(String(r.stderr).trim().split('\n').pop());
+}
+
+async function procesarVideo(abs, slug) {
+  const r = rel(abs);
+  const st = fs.statSync(abs);
+  const base = `${SALIDA}/video/${slug}/${slugify(path.parse(abs).name)}-${h6(r)}`;
+  if (vigente(manifest[r], st, base)) { apuntar(manifest[r]); return manifest[r]; }
+  if (SIN_VIDEO) { avisar(`Vídeo sin comprimir (modo rápido): ${r}`); return null; }
+
+  process.stdout.write(`  vídeo ${r} (${mb(st.size)}) … `);
+  try {
+    fs.mkdirSync(path.join(RAIZ, path.dirname(base)), { recursive: true });
+    const mp4 = `${base}.mp4`, poster = `${base}.webp`;
+    // como mucho 1280 px por el lado largo
+    const vf = "scale='if(gt(iw,ih),min(1280,iw),-2)':'if(gt(iw,ih),-2,min(1280,ih))'";
+    ffmpeg(['-i', abs, '-map', '0:v:0', '-map', '0:a:0?', '-vf', vf,
+      // crf = calidad; maxrate = techo para vídeos con mucho ruido/grano (si no, pueden pesar más que el original)
+      '-c:v', 'libx264', '-preset', 'medium', '-crf', '27', '-maxrate', '2M', '-bufsize', '4M', '-pix_fmt', 'yuv420p',
+      '-movflags', '+faststart', '-c:a', 'aac', '-b:a', '96k', '-ac', '2', path.join(RAIZ, mp4)]);
+    try {
+      ffmpeg(['-ss', '1', '-i', abs, '-frames:v', '1', '-vf', vf, '-c:v', 'libwebp', '-quality', '78', path.join(RAIZ, poster)]);
+    } catch {
+      ffmpeg(['-i', abs, '-frames:v', '1', '-vf', vf, '-c:v', 'libwebp', '-quality', '78', path.join(RAIZ, poster)]);
+    }
+    const meta = await sharp(path.join(RAIZ, poster)).metadata();
+    const m = { tipo: 'video', size: st.size, mtime: Math.round(st.mtimeMs), base, mp4, poster, w: meta.width, h: meta.height, files: [mp4, poster] };
+    manifest[r] = m;
+    apuntar(m);
+    console.log(mb(fs.statSync(path.join(RAIZ, mp4)).size));
+    return m;
+  } catch (e) {
+    console.log('ERROR');
+    avisar(`No se pudo procesar ${r}: ${e.message}`);
+    return null;
+  }
+}
+
+const distancia = (a, b) => { let d = 0; for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) d++; return d; };
+
+// Junta todo lo que se ve en un proyecto: lo de "elementos" primero y luego el resto de sus carpetas
+async function reunirMedia(p) {
+  const brutos = [], creditos = [], etiquetas = [], vistos = new Set();
+  for (const el of p.elementos || []) {
+    if (el.tipo === 'img' || el.tipo === 'video') {
+      if (/^https?:/i.test(el.src)) { brutos.push({ tipo: 'externa', src: el.src, link: el.link, alt: el.alt }); continue; }
+      const abs = encontrar(el.src);
+      if (!abs) { avisar(`[${p.slug}] no existe ${el.src}`); continue; }
+      vistos.add(norm(abs));
+      brutos.push({ tipo: el.tipo, abs, link: el.link, alt: el.alt });
+    } else if (el.tipo === 'youtube') {
+      const id = String(el.idVideo || el.src || '').split('embed/').pop().split('?')[0];
+      brutos.push({ tipo: 'externa', src: `https://img.youtube.com/vi/${id}/hqdefault.jpg`, link: `https://youtu.be/${id}`, alt: 'Ver en YouTube' });
+    } else if (el.tipo === 'box') {
+      creditos.push(el.texto);
+    } else if (el.tipo === 'elipse' || el.tipo === 'text-elipse') {
+      etiquetas.push(el.texto);
+    }
+  }
+  for (const c of p.carpetas || []) {
+    const dir = path.join(RAIZ, c);
+    if (!fs.existsSync(dir)) { avisar(`[${p.slug}] no existe la carpeta ${c}`); continue; }
+    fs.readdirSync(dir).filter(n => EXT_IMG.test(n)).sort(natural).forEach(n => {
+      const abs = path.join(dir, n);
+      if (!vistos.has(norm(abs))) { vistos.add(norm(abs)); brutos.push({ tipo: 'img', abs }); }
+    });
+  }
+
+  const media = [], huellas = [];
+  for (const b of brutos) {
+    if (b.tipo === 'img') {
+      const m = await procesarImagen(b.abs, p.slug);
+      if (!m) continue;
+      const rep = huellas.find(h => distancia(h.huella, m.huella) <= 3);
+      if (rep) { console.log(`  = repetida, se omite: ${rel(b.abs)} (igual que ${rep.nombre})`); continue; }
+      huellas.push({ huella: m.huella, nombre: rel(b.abs) });
+      media.push({ ...b, m });
+    } else if (b.tipo === 'video') {
+      const m = await procesarVideo(b.abs, p.slug);
+      if (m) media.push({ ...b, m });
+    } else {
+      media.push(b);
+    }
+  }
+  return { media, creditos, etiquetas };
+}
+
+// ---------------------------------------------------------------- piezas HTML
+
+const estiloTema = t => Object.entries(t).map(([k, v]) => `--${k}:${v}`).join(';');
+
+function srcset(m, base) {
+  return m.tallas.map(t => `${base}${t.src} ${t.w}w`).join(', ');
+}
+function imagen(m, base, { sizes, alt, cls = '', eager = false }) {
+  const mid = m.tallas[Math.min(1, m.tallas.length - 1)];
+  return `<img${cls ? ` class="${cls}"` : ''} src="${base}${mid.src}" srcset="${srcset(m, base)}" sizes="${sizes}" width="${m.w}" height="${m.h}" alt="${esc(alt)}"${eager ? ' fetchpriority="high"' : ' loading="lazy"'} decoding="async">`;
+}
+// cualquier elemento con imagen (foto, póster de vídeo o miniatura externa) como <img>
+function miniatura(it, base, opts) {
+  if (it.tipo === 'img') return imagen(it.m, base, opts);
+  const src = it.tipo === 'video' ? base + it.m.poster : it.src;
+  return `<img src="${esc(src)}" alt="${esc(opts.alt)}" loading="lazy" decoding="async">`;
+}
+const conImagen = media => media.filter(x => x.tipo === 'img' || x.tipo === 'video' || x.tipo === 'externa');
+const portada = media => media.find(x => x.tipo === 'img') || conImagen(media)[0] || null;
+function ogImagen(it) {
+  if (!it) return '';
+  if (it.tipo === 'img') return `${DOMINIO}/${it.m.tallas[Math.min(1, it.m.tallas.length - 1)].src}`;
+  if (it.tipo === 'video') return `${DOMINIO}/${it.m.poster}`;
+  return it.src;
+}
+function resumir(html, max = 330) {
+  const t = sinHtml(html);
+  if (t.length <= max) return t;
+  return t.slice(0, t.lastIndexOf(' ', max)) + '…';
+}
+const etiquetaCat = c => (CATEGORIAS.find(x => x[0] === c) || [c, c])[1];
+const catsTexto = p => p.cats.filter(c => c !== 'bio').map(etiquetaCat).join(' · ');
+
+let VERSION = '1';
+function head({ titulo, desc, base, og }) {
+  return `<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(titulo)}</title>
+<meta name="description" content="${esc(desc)}">
+<meta property="og:title" content="${esc(titulo)}">
+<meta property="og:description" content="${esc(desc)}">
+${og ? `<meta property="og:image" content="${esc(og)}">\n` : ''}<meta name="theme-color" content="#3dff3d">
+<link rel="icon" type="image/gif" href="${base}assets/icon/corazon.gif">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="${base}assets/site/estilos.css?v=${VERSION}">
+</head>
+<body>
+`;
+}
+
+// barra verde + rosa
+function barra(base, actual) {
+  const inicio = base || './';
+  const cur = k => (k === actual ? ' aria-current="page"' : '');
+  const ahora = WEB.ahora && WEB.ahora.texto
+    ? `<span aria-hidden="true">▶</span><a class="ahora" href="${WEB.ahora.enlace ? base + esc(WEB.ahora.enlace) : '#'}">Ahora: ${esc(WEB.ahora.texto)}</a>`
+    : '';
+  return `<header class="barra">
+  <div class="a"><a href="${inicio}">Sara Alastuey</a><nav aria-label="Secciones"><a href="${inicio}"${cur('trabajos')}>Trabajos</a><a href="${base}bio.html"${cur('bio')}>Bio</a><a href="${base}curriculum.html"${cur('cv')}>CV</a></nav></div>
+  <div class="b">${ahora}<a class="mail" href="mailto:salastueysahun@gmail.com">salastueysahun@gmail.com</a></div>
+</header>
+`;
+}
+
+// menú de categorías: en la home filtra; en el resto de páginas lleva a la home filtrada
+function menu(base, lista, { enHome = false } = {}) {
+  const inicio = base || './';
+  const cats = CATEGORIAS.filter(([k]) => lista.some(p => p.cats.includes(k)));
+  const item = (k, t) => enHome
+    ? `<button type="button" data-filtro="${k}"${k === 'todos' ? ' class="on"' : ''}>${t}</button>`
+    : `<a href="${inicio}${k === 'todos' ? '' : '#' + k}">${t}</a>`;
+  return `<nav class="menu" aria-label="Categorías">
+  ${item('todos', 'Todos')}${cats.map(([k, t]) => item(k, t)).join('')}<a href="${base}bio.html">Bio</a><a href="${base}curriculum.html">CV</a>
+</nav>
+`;
+}
+
+function pie(base) {
+  return `<footer class="pie">
+  <span>Sara Alastuey © ${new Date().getFullYear()}</span>
+  <span><a href="mailto:salastueysahun@gmail.com">Email</a> · <a href="https://www.instagram.com/la.jeta/" target="_blank" rel="noopener">@la.jeta</a> · <a href="#">Arriba ↑</a></span>
+</footer>
+<script src="${base}assets/site/site.js?v=${VERSION}" defer></script>
+</body>
+</html>
+`;
+}
+
+// Colocaciones de hasta 5 fotos en una rejilla de 12 columnas: [columna, ancho, fila, alto]
+const MOSAICOS = [
+  [[1, 5, 1, 6], [8, 4, 2, 5], [3, 3, 9, 6], [7, 5, 10, 5], [1, 3, 17, 4]],
+  [[4, 6, 1, 7], [1, 3, 9, 4], [6, 4, 10, 6], [11, 2, 5, 5], [2, 4, 16, 5]],
+  [[1, 4, 2, 5], [6, 6, 1, 7], [2, 3, 9, 5], [6, 3, 10, 6], [10, 3, 12, 4]],
+];
+
+function mosaico(p, n, base, href) {
+  const fotos = conImagen(p.datos.media).slice(0, 5);
+  const plan = MOSAICOS[(n - 1) % MOSAICOS.length];
+  return fotos.map((it, k) => {
+    const [c, s, r, h] = plan[k];
+    const izq = c + s - 1 >= 12 ? ' class="izq"' : '';
+    return `<figure${izq} style="grid-column:${c} / span ${s};grid-row:${r} / span ${h}"><a href="${href}" tabindex="-1">${miniatura(it, base, { sizes: '(max-width: 600px) 50vw, 26vw', alt: `${p.titulo}, imagen ${k + 1}` })}</a><figcaption>${n}-${k + 1}</figcaption></figure>`;
+  }).join('\n      ');
+}
+
+// Ficha completa de una pieza: cabecera + todo el texto + galería
+function ficha(p, base, { navSup = '', nivel = 'h1', num = '' } = {}) {
+  const { media, creditos, etiquetas } = p.datos;
+  const nImg = media.filter(x => x.tipo === 'img').length;
+  const nVid = media.filter(x => x.tipo === 'video').length;
+  const pref = num ? `${num}-` : '';
+  let i = 0;
+  const figuras = media.map(it => {
+    const nn = pref + (++i);
+    const txt = `${p.titulo} — ${nn}`;
+    if (it.tipo === 'img') {
+      return `<figure><button class="marco" type="button" data-full="${base}${it.m.tallas[it.m.tallas.length - 1].src}" data-txt="${esc(txt)}" aria-label="Ampliar imagen ${nn}">${imagen(it.m, base, { sizes: '(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 33vw', alt: it.alt || `${p.titulo}, imagen ${nn}` })}</button><figcaption><b>${nn}</b></figcaption></figure>`;
+    }
+    if (it.tipo === 'video') {
+      const enlace = it.link ? `<a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(it.alt || 'Ver publicación')} ↗</a>` : '<span>Vídeo</span>';
+      return `<figure><div class="marco"><video data-src="${base}${it.m.mp4}" poster="${base}${it.m.poster}" width="${it.m.w}" height="${it.m.h}" muted loop playsinline controls preload="none"></video></div><figcaption><b>${nn}</b>${enlace}</figcaption></figure>`;
+    }
+    const enYT = /youtu/.test(it.link || '');
+    return `<figure><a class="marco externo" data-txt="${enYT ? 'Ver en YouTube' : 'Abrir enlace'}" href="${esc(it.link || it.src)}" target="_blank" rel="noopener"><img src="${esc(it.src)}" alt="${esc(it.alt || p.titulo)}" loading="lazy" decoding="async"></a><figcaption><b>${nn}</b><span>${esc(it.alt || '')}</span></figcaption></figure>`;
+  }).join('\n    ');
+
+  const resumen = [nImg && `${nImg} ${nImg === 1 ? 'imagen' : 'imágenes'}`, nVid && `${nVid} ${nVid === 1 ? 'vídeo' : 'vídeos'}`].filter(Boolean).join(' · ');
+  const [primero, ...resto] = p.descripciones || [];
+  const cats = catsTexto(p);
+
+  return `<header class="ficha">
+    ${navSup}
+    <${nivel} class="titular">${num ? num + '. ' : ''}${esc(p.titulo)}</${nivel}>
+    ${p.subtitulo ? `<p class="meta marca">${esc(p.subtitulo)}</p>` : ''}
+  </header>
+  <section class="cuerpo">
+    <div class="desc">
+      ${primero ? `<p class="resalte"><span>${primero}</span></p>` : ''}
+      ${resto.map(d => `<p>${d}</p>`).join('\n      ')}
+    </div>
+    <aside class="lado">
+      ${cats ? `<h2>Categoría</h2><p style="margin-bottom:26px">${esc(cats)}${p.anio ? ' — ' + p.anio : ''}</p>` : ''}
+      ${creditos.length ? `<h2>Créditos</h2><ol class="creditos">${creditos.map(c => `<li>${sinHtml(c)}</li>`).join('')}</ol>` : ''}
+      ${etiquetas.map(e => `<span class="etiqueta">${sinHtml(e)}</span>`).join(' ')}
+    </aside>
+  </section>
+  ${media.length ? `<div class="galeria-cab"><h2>Galería</h2><span>${resumen}</span></div>
+  <section class="galeria" aria-label="Galería de ${esc(p.titulo)}">
+    ${figuras}
+  </section>` : ''}`;
+}
+
+// ---------------------------------------------------------------- páginas
+
+function paginaProyecto(p, i, lista) {
+  const base = '../';
+  const ant = lista[(i - 1 + lista.length) % lista.length];
+  const sig = lista[(i + 1) % lista.length];
+  const vecino = (q, cls, txt) => `<a class="vecino tema ${cls}" href="${q.slug}.html" style="${estiloTema(q.tema)}"><span class="marca">${txt}</span><span class="titular">${q.n}. ${esc(q.titulo)}</span></a>`;
+  const navSup = `<div class="nav-sup marca"><a href="../#${p.slug}">← Trabajos</a><span>${dos(p.n)} / ${dos(lista.length)}</span></div>`;
+  return head({ titulo: `${p.titulo} — Sara Alastuey`, desc: resumir((p.descripciones || [])[0], 180), base, og: ogImagen(portada(p.datos.media)) }) +
+    barra(base, 'trabajos') + menu(base, lista) +
+    `<main class="tema" style="${estiloTema(p.tema)}">
+  ${ficha(p, base, { navSup, num: p.n })}
+</main>
+<nav class="vecinos" aria-label="Más piezas">
+  ${vecino(ant, 'ant', '← Anterior')}
+  ${vecino(sig, 'sig', 'Siguiente →')}
+</nav>
+` + pie(base);
+}
+
+function paginaIndice(lista, bios) {
+  const base = '';
+  const attrs = p => `data-cats="${p.cats.join(' ')}"${p.enTodos ? '' : ' data-todos="no"'}`;
+  const piezas = lista.map((p, i) => {
+    const href = `proyectos/${p.slug}.html`;
+    return `<section class="pieza tema${i % 2 ? ' der' : ''}" id="${p.slug}" ${attrs(p)} style="${estiloTema(p.tema)}">
+    <div class="texto">
+      <p class="num">${p.n}.</p>
+      <h2 class="titular"><a href="${href}">${esc(p.titulo)}</a></h2>
+      ${p.subtitulo ? `<p class="meta marca">${esc(p.subtitulo)}</p>` : ''}
+      <p class="resumen">${esc(resumir((p.descripciones || [])[0]))}</p>
+      <p class="cats">${esc(catsTexto(p))}</p>
+      <a class="ver" href="${href}">Ver pieza completa →</a>
+    </div>
+    <div class="mosaico">
+      ${mosaico(p, p.n, base, href)}
+    </div>
+  </section>`;
+  }).join('\n  ');
+
+  const presentacion = WEB.presentacion || (bios[0] ? sinHtml(bios[0].descripciones[0]) : '');
+  return head({ titulo: 'Sara Alastuey', desc: resumir(presentacion, 180), base, og: ogImagen(portada(lista[0].datos.media)) }) +
+    barra(base, 'trabajos') + menu(base, lista, { enHome: true }) +
+    `<main>
+  <section class="intro tema" style="${estiloTema(TEMAS.blanco)}">
+    <h1 class="oculto">Sara Alastuey — instalación, vídeo e interactividad</h1>
+    <div class="bio">
+      <p class="resalte"><span>${esc(presentacion)}</span></p>
+      <a class="mas" href="bio.html">Un poquito más sobre mí →</a>
+    </div>
+  </section>
+  ${piezas}
+</main>
+` + pie(base);
+}
+
+function paginaBio(bios, lista) {
+  const base = '';
+  const bloques = bios.map((p, i) => `<section class="tema bio-bloque" id="${p.slug}" style="${estiloTema(p.tema)}">
+  ${ficha(p, base, { nivel: i === 0 ? 'h1' : 'h2' })}
+</section>`).join('\n');
+  return head({ titulo: 'Bio — Sara Alastuey', desc: bios[0] ? resumir(bios[0].descripciones[0], 180) : '', base, og: bios[0] ? ogImagen(portada(bios[0].datos.media)) : '' }) +
+    barra(base, 'bio') + menu(base, lista) + `<main>\n${bloques}\n</main>\n` + pie(base);
+}
+
+function paginaCV(lista) {
+  const base = '';
+  const cv = fs.readFileSync(path.join(RAIZ, 'cv.html'), 'utf8');
+  return head({ titulo: 'CV — Sara Alastuey', desc: 'Currículum de Sara Alastuey: experiencia, formación, exposiciones, reconocimientos, artículos y charlas.', base, og: '' }) +
+    barra(base, 'cv') + menu(base, lista) +
+    `<main class="tema" style="${estiloTema(TEMAS.azul)}">
+  <header class="ficha">
+    <h1 class="titular">Currículum</h1>
+    <p class="meta marca">Experiencia · Formación · Exposiciones · Reconocimientos · Charlas</p>
+  </header>
+  <section class="cv" style="padding-top:30px">
+${cv}
+  </section>
+</main>
+` + pie(base);
+}
+
+// ---------------------------------------------------------------- limpieza
+
+function limpiarHuerfanos() {
+  let borrados = 0;
+  const recorrer = dir => {
+    if (!fs.existsSync(dir)) return;
+    for (const n of fs.readdirSync(dir)) {
+      const abs = path.join(dir, n);
+      if (fs.statSync(abs).isDirectory()) { recorrer(abs); if (!fs.readdirSync(abs).length) fs.rmdirSync(abs); continue; }
+      if (!usados.has(rel(abs))) { fs.unlinkSync(abs); borrados++; }
+    }
+  };
+  recorrer(path.join(RAIZ, SALIDA, 'img'));
+  recorrer(path.join(RAIZ, SALIDA, 'video'));
+  for (const k of Object.keys(manifest)) if (!manifest[k].files.every(f => usados.has(f))) delete manifest[k];
+  return borrados;
+}
+
+// ---------------------------------------------------------------- principal
+
+(async () => {
+  const t0 = Date.now();
+  VERSION = h6(fs.readFileSync(path.join(RAIZ, 'assets/site/estilos.css')) + fs.readFileSync(path.join(RAIZ, 'assets/site/site.js')));
+
+  const secciones = cargarDatos();
+  const bios = secciones.filter(p => p.esBio);
+  const lista = secciones.filter(p => !p.esBio);
+
+  lista.forEach((p, i) => { p.n = i + 1; p.tema = TEMAS[p.color] || TEMAS[ROTACION[i % ROTACION.length]]; });
+  bios.forEach((p, i) => { p.tema = TEMAS[p.color] || TEMAS[['blanco', 'rosa'][i % 2]]; });
+
+  for (const p of secciones) {
+    console.log(`\n▸ ${p.titulo}`);
+    p.datos = await reunirMedia(p);
+  }
+
+  const escribir = (archivo, html) => {
+    fs.mkdirSync(path.dirname(path.join(RAIZ, archivo)), { recursive: true });
+    fs.writeFileSync(path.join(RAIZ, archivo), html);
+  };
+
+  // páginas de proyecto (y quita las de proyectos que ya no existen)
+  const dirP = path.join(RAIZ, 'proyectos');
+  if (fs.existsSync(dirP)) {
+    const vivos = new Set(lista.map(p => p.slug + '.html'));
+    fs.readdirSync(dirP).filter(n => n.endsWith('.html') && !vivos.has(n)).forEach(n => fs.unlinkSync(path.join(dirP, n)));
+  }
+  lista.forEach((p, i) => escribir(`proyectos/${p.slug}.html`, paginaProyecto(p, i, lista)));
+  escribir('index.html', paginaIndice(lista, bios));
+  escribir('bio.html', paginaBio(bios, lista));
+  escribir('curriculum.html', paginaCV(lista));
+
+  const borrados = limpiarHuerfanos();
+  fs.mkdirSync(path.dirname(MANIFEST), { recursive: true });
+  fs.writeFileSync(MANIFEST, JSON.stringify(manifest, null, 1));
+
+  console.log(`\n✔ ${lista.length} proyectos + index, bio y curriculum generados en ${((Date.now() - t0) / 1000).toFixed(0)} s`);
+  console.log(`  Originales usados: ${mb(bytesOrig)}  →  versión web: ${mb(bytesWeb)}`);
+  if (borrados) console.log(`  ${borrados} archivos viejos de assets/web borrados`);
+  if (avisos.length) console.log(`\n${avisos.length} aviso(s):\n  - ` + avisos.join('\n  - '));
+})().catch(e => { console.error(e); process.exit(1); });

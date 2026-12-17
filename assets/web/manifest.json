@@ -1,0 +1,4288 @@
+{
+ "assets/img/juls/DSC_0355.JPG": {
+  "tipo": "img",
+  "size": 594567,
+  "mtime": 1791421237991,
+  "base": "assets/web/img/statement/dsc-0355-333967",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 426,
+    "src": "assets/web/img/statement/dsc-0355-333967-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 851,
+    "src": "assets/web/img/statement/dsc-0355-333967-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1362,
+    "src": "assets/web/img/statement/dsc-0355-333967-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1362,
+  "huella": "0011000100110001001100010011001110110011111000110110001101101010",
+  "files": [
+   "assets/web/img/statement/dsc-0355-333967-640.webp",
+   "assets/web/img/statement/dsc-0355-333967-1280.webp",
+   "assets/web/img/statement/dsc-0355-333967-2048.webp"
+  ]
+ },
+ "assets/img/herrando_la_jeta/dsc01103.jpg": {
+  "tipo": "img",
+  "size": 25678562,
+  "mtime": 1744582090801,
+  "base": "assets/web/img/la-jeta/dsc01103-b90705",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/la-jeta/dsc01103-b90705-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1919,
+    "src": "assets/web/img/la-jeta/dsc01103-b90705-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3070,
+    "src": "assets/web/img/la-jeta/dsc01103-b90705-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3070,
+  "huella": "0000000010010000100110000100110000011100011110001000101100010010",
+  "files": [
+   "assets/web/img/la-jeta/dsc01103-b90705-640.webp",
+   "assets/web/img/la-jeta/dsc01103-b90705-1280.webp",
+   "assets/web/img/la-jeta/dsc01103-b90705-2048.webp"
+  ]
+ },
+ "assets/img/juls/dsc_0433.jpg": {
+  "tipo": "img",
+  "size": 523704,
+  "mtime": 1791421238388,
+  "base": "assets/web/img/la-jeta/dsc-0433-d19b13",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 426,
+    "src": "assets/web/img/la-jeta/dsc-0433-d19b13-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 851,
+    "src": "assets/web/img/la-jeta/dsc-0433-d19b13-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1362,
+    "src": "assets/web/img/la-jeta/dsc-0433-d19b13-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1362,
+  "huella": "1110110011101100111011001110110011001100111001110110110101001100",
+  "files": [
+   "assets/web/img/la-jeta/dsc-0433-d19b13-640.webp",
+   "assets/web/img/la-jeta/dsc-0433-d19b13-1280.webp",
+   "assets/web/img/la-jeta/dsc-0433-d19b13-2048.webp"
+  ]
+ },
+ "assets/img/herrando_la_jeta/dsc01159.jpg": {
+  "tipo": "img",
+  "size": 22506800,
+  "mtime": 1744372153344,
+  "base": "assets/web/img/la-jeta/dsc01159-42191a",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/la-jeta/dsc01159-42191a-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1919,
+    "src": "assets/web/img/la-jeta/dsc01159-42191a-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3070,
+    "src": "assets/web/img/la-jeta/dsc01159-42191a-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3070,
+  "huella": "0001111100011111111000111110000010100110110001111100011010111100",
+  "files": [
+   "assets/web/img/la-jeta/dsc01159-42191a-640.webp",
+   "assets/web/img/la-jeta/dsc01159-42191a-1280.webp",
+   "assets/web/img/la-jeta/dsc01159-42191a-2048.webp"
+  ]
+ },
+ "assets/img/juls/dsc_0489.jpg": {
+  "tipo": "img",
+  "size": 536132,
+  "mtime": 1791421238687,
+  "base": "assets/web/img/la-jeta/dsc-0489-fa1ead",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 426,
+    "src": "assets/web/img/la-jeta/dsc-0489-fa1ead-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 851,
+    "src": "assets/web/img/la-jeta/dsc-0489-fa1ead-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1362,
+    "src": "assets/web/img/la-jeta/dsc-0489-fa1ead-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1362,
+  "huella": "0001111111110110111011101111110001111100011101000111000010110001",
+  "files": [
+   "assets/web/img/la-jeta/dsc-0489-fa1ead-640.webp",
+   "assets/web/img/la-jeta/dsc-0489-fa1ead-1280.webp",
+   "assets/web/img/la-jeta/dsc-0489-fa1ead-2048.webp"
+  ]
+ },
+ "assets/img/herrando_la_jeta/DSC01074.jpg": {
+  "tipo": "img",
+  "size": 30232471,
+  "mtime": 1744368095116,
+  "base": "assets/web/img/la-jeta/dsc01074-c5f306",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/la-jeta/dsc01074-c5f306-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1919,
+    "src": "assets/web/img/la-jeta/dsc01074-c5f306-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3070,
+    "src": "assets/web/img/la-jeta/dsc01074-c5f306-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3070,
+  "huella": "1100000111011000110100011110000101100011100000001000100111100010",
+  "files": [
+   "assets/web/img/la-jeta/dsc01074-c5f306-640.webp",
+   "assets/web/img/la-jeta/dsc01074-c5f306-1280.webp",
+   "assets/web/img/la-jeta/dsc01074-c5f306-2048.webp"
+  ]
+ },
+ "assets/img/herrando_la_jeta/DSC01085.jpg": {
+  "tipo": "img",
+  "size": 20397304,
+  "mtime": 1744368098934,
+  "base": "assets/web/img/la-jeta/dsc01085-35875e",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/la-jeta/dsc01085-35875e-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1919,
+    "src": "assets/web/img/la-jeta/dsc01085-35875e-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3070,
+    "src": "assets/web/img/la-jeta/dsc01085-35875e-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3070,
+  "huella": "1000011111000111001000011111000110011000010001100010010011000011",
+  "files": [
+   "assets/web/img/la-jeta/dsc01085-35875e-640.webp",
+   "assets/web/img/la-jeta/dsc01085-35875e-1280.webp",
+   "assets/web/img/la-jeta/dsc01085-35875e-2048.webp"
+  ]
+ },
+ "assets/img/herrando_la_jeta/LAJETA.jpg": {
+  "tipo": "img",
+  "size": 1423684,
+  "mtime": 1744368091072,
+  "base": "assets/web/img/la-jeta/lajeta-590b1e",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 853,
+    "src": "assets/web/img/la-jeta/lajeta-590b1e-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1707,
+    "src": "assets/web/img/la-jeta/lajeta-590b1e-1280.webp"
+   },
+   {
+    "w": 1500,
+    "h": 2000,
+    "src": "assets/web/img/la-jeta/lajeta-590b1e-1500.webp"
+   }
+  ],
+  "w": 1500,
+  "h": 2000,
+  "huella": "1101010011001100110011001001010010010010101100101011001010111000",
+  "files": [
+   "assets/web/img/la-jeta/lajeta-590b1e-640.webp",
+   "assets/web/img/la-jeta/lajeta-590b1e-1280.webp",
+   "assets/web/img/la-jeta/lajeta-590b1e-1500.webp"
+  ]
+ },
+ "assets/img/reboot/1.png": {
+  "tipo": "img",
+  "size": 6439539,
+  "mtime": 1789128237807,
+  "base": "assets/web/img/re-boot/1-893016",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/re-boot/1-893016-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/re-boot/1-893016-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/re-boot/1-893016-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0100110110010110100011101000111010001110101001101010110010011010",
+  "files": [
+   "assets/web/img/re-boot/1-893016-640.webp",
+   "assets/web/img/re-boot/1-893016-1280.webp",
+   "assets/web/img/re-boot/1-893016-2048.webp"
+  ]
+ },
+ "assets/img/reboot/2.png": {
+  "tipo": "img",
+  "size": 7892656,
+  "mtime": 1789128239827,
+  "base": "assets/web/img/re-boot/2-56624a",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/re-boot/2-56624a-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/re-boot/2-56624a-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/re-boot/2-56624a-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0110011101100011111000111111001100110011111100001101111000111011",
+  "files": [
+   "assets/web/img/re-boot/2-56624a-640.webp",
+   "assets/web/img/re-boot/2-56624a-1280.webp",
+   "assets/web/img/re-boot/2-56624a-2048.webp"
+  ]
+ },
+ "assets/img/reboot/render.jpg": {
+  "tipo": "img",
+  "size": 10940,
+  "mtime": 1789128345865,
+  "base": "assets/web/img/re-boot/render-69cfc2",
+  "tallas": [
+   {
+    "w": 291,
+    "h": 350,
+    "src": "assets/web/img/re-boot/render-69cfc2-291.webp"
+   }
+  ],
+  "w": 291,
+  "h": 350,
+  "huella": "0001000011010000111100001110000011100000111100001111000011110100",
+  "files": [
+   "assets/web/img/re-boot/render-69cfc2-291.webp"
+  ]
+ },
+ "assets/img/reboot/pokemon_unido.jpg": {
+  "tipo": "img",
+  "size": 25999,
+  "mtime": 1789124858912,
+  "base": "assets/web/img/re-boot/pokemon-unido-afb960",
+  "tallas": [
+   {
+    "w": 480,
+    "h": 272,
+    "src": "assets/web/img/re-boot/pokemon-unido-afb960-480.webp"
+   }
+  ],
+  "w": 480,
+  "h": 272,
+  "huella": "1000001110100101101001001100110011001100110010011011011011101010",
+  "files": [
+   "assets/web/img/re-boot/pokemon-unido-afb960-480.webp"
+  ]
+ },
+ "assets/img/reboot/3.jpg": {
+  "tipo": "img",
+  "size": 2248590,
+  "mtime": 1789128240772,
+  "base": "assets/web/img/re-boot/3-7183ac",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/re-boot/3-7183ac-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/re-boot/3-7183ac-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/re-boot/3-7183ac-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0010111100101110000011110100111101000110010101100001011000111100",
+  "files": [
+   "assets/web/img/re-boot/3-7183ac-640.webp",
+   "assets/web/img/re-boot/3-7183ac-1280.webp",
+   "assets/web/img/re-boot/3-7183ac-2048.webp"
+  ]
+ },
+ "assets/img/reboot/4.jpg": {
+  "tipo": "img",
+  "size": 1915591,
+  "mtime": 1789128242634,
+  "base": "assets/web/img/re-boot/4-8ec4ab",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/re-boot/4-8ec4ab-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/re-boot/4-8ec4ab-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/re-boot/4-8ec4ab-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0000110000001100010111000100100001011000110011100100110100001111",
+  "files": [
+   "assets/web/img/re-boot/4-8ec4ab-640.webp",
+   "assets/web/img/re-boot/4-8ec4ab-1280.webp",
+   "assets/web/img/re-boot/4-8ec4ab-2048.webp"
+  ]
+ },
+ "assets/img/reboot/Zelda_1_mp4 - copia.jpg": {
+  "tipo": "img",
+  "size": 40822,
+  "mtime": 1789124855745,
+  "base": "assets/web/img/re-boot/zelda-1-mp4-copia-f69b11",
+  "tallas": [
+   {
+    "w": 480,
+    "h": 272,
+    "src": "assets/web/img/re-boot/zelda-1-mp4-copia-f69b11-480.webp"
+   }
+  ],
+  "w": 480,
+  "h": 272,
+  "huella": "0001011100110001001000110100001110010010001100101001001100110110",
+  "files": [
+   "assets/web/img/re-boot/zelda-1-mp4-copia-f69b11-480.webp"
+  ]
+ },
+ "assets/img/veoveo/img_2453.jpg": {
+  "tipo": "img",
+  "size": 4094244,
+  "mtime": 1790185295694,
+  "base": "assets/web/img/veo-veo/img-2453-8ff6f6",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/veo-veo/img-2453-8ff6f6-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/veo-veo/img-2453-8ff6f6-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/veo-veo/img-2453-8ff6f6-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0001111100001111001110111101101111010001100111110000111100001111",
+  "files": [
+   "assets/web/img/veo-veo/img-2453-8ff6f6-640.webp",
+   "assets/web/img/veo-veo/img-2453-8ff6f6-1280.webp",
+   "assets/web/img/veo-veo/img-2453-8ff6f6-2048.webp"
+  ]
+ },
+ "assets/img/veoveo/img_2472.jpg": {
+  "tipo": "img",
+  "size": 8411550,
+  "mtime": 1790179121517,
+  "base": "assets/web/img/veo-veo/img-2472-a97504",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/veo-veo/img-2472-a97504-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/veo-veo/img-2472-a97504-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/veo-veo/img-2472-a97504-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "1001111110011111101111111011000110110001001010011010100110100101",
+  "files": [
+   "assets/web/img/veo-veo/img-2472-a97504-640.webp",
+   "assets/web/img/veo-veo/img-2472-a97504-1280.webp",
+   "assets/web/img/veo-veo/img-2472-a97504-2048.webp"
+  ]
+ },
+ "assets/img/veoveo/img_2480.jpg": {
+  "tipo": "img",
+  "size": 2672674,
+  "mtime": 1790185815305,
+  "base": "assets/web/img/veo-veo/img-2480-5fcf31",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 392,
+    "src": "assets/web/img/veo-veo/img-2480-5fcf31-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 783,
+    "src": "assets/web/img/veo-veo/img-2480-5fcf31-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1254,
+    "src": "assets/web/img/veo-veo/img-2480-5fcf31-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1254,
+  "huella": "0001110110001001100111011000111110010011101101111011011010011010",
+  "files": [
+   "assets/web/img/veo-veo/img-2480-5fcf31-640.webp",
+   "assets/web/img/veo-veo/img-2480-5fcf31-1280.webp",
+   "assets/web/img/veo-veo/img-2480-5fcf31-2048.webp"
+  ]
+ },
+ "assets/img/veoveo/img_2487.jpg": {
+  "tipo": "img",
+  "size": 1736551,
+  "mtime": 1790185712628,
+  "base": "assets/web/img/veo-veo/img-2487-876c71",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/veo-veo/img-2487-876c71-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/veo-veo/img-2487-876c71-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/veo-veo/img-2487-876c71-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "1100001111000111110010011101100110111001101100110011000100111111",
+  "files": [
+   "assets/web/img/veo-veo/img-2487-876c71-640.webp",
+   "assets/web/img/veo-veo/img-2487-876c71-1280.webp",
+   "assets/web/img/veo-veo/img-2487-876c71-2048.webp"
+  ]
+ },
+ "assets/img/veoveo/img_2444.jpg": {
+  "tipo": "img",
+  "size": 1893424,
+  "mtime": 1790179006821,
+  "base": "assets/web/img/veo-veo/img-2444-9d22b1",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/veo-veo/img-2444-9d22b1-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/veo-veo/img-2444-9d22b1-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/veo-veo/img-2444-9d22b1-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "1001111110011110100110010100100100011001000101100011011100000111",
+  "files": [
+   "assets/web/img/veo-veo/img-2444-9d22b1-640.webp",
+   "assets/web/img/veo-veo/img-2444-9d22b1-1280.webp",
+   "assets/web/img/veo-veo/img-2444-9d22b1-2048.webp"
+  ]
+ },
+ "assets/img/veoveo/IMG_2445.JPG": {
+  "tipo": "img",
+  "size": 8476494,
+  "mtime": 1790178972710,
+  "base": "assets/web/img/veo-veo/img-2445-4a8683",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/veo-veo/img-2445-4a8683-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/veo-veo/img-2445-4a8683-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/veo-veo/img-2445-4a8683-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0111001111111111101111110111111111110111001111110010111100111111",
+  "files": [
+   "assets/web/img/veo-veo/img-2445-4a8683-640.webp",
+   "assets/web/img/veo-veo/img-2445-4a8683-1280.webp",
+   "assets/web/img/veo-veo/img-2445-4a8683-2048.webp"
+  ]
+ },
+ "assets/img/veoveo/IMG_2454.JPG": {
+  "tipo": "img",
+  "size": 7756298,
+  "mtime": 1790179029665,
+  "base": "assets/web/img/veo-veo/img-2454-2b9966",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/veo-veo/img-2454-2b9966-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/veo-veo/img-2454-2b9966-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/veo-veo/img-2454-2b9966-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0101111001100111011011100111011101100111011001110110011100010111",
+  "files": [
+   "assets/web/img/veo-veo/img-2454-2b9966-640.webp",
+   "assets/web/img/veo-veo/img-2454-2b9966-1280.webp",
+   "assets/web/img/veo-veo/img-2454-2b9966-2048.webp"
+  ]
+ },
+ "assets/img/veoveo/IMG_2464.JPG": {
+  "tipo": "img",
+  "size": 3386489,
+  "mtime": 1790179103375,
+  "base": "assets/web/img/veo-veo/img-2464-7fd661",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 426,
+    "src": "assets/web/img/veo-veo/img-2464-7fd661-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/veo-veo/img-2464-7fd661-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/veo-veo/img-2464-7fd661-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "1001111010011100100011101010101110111001111110001111100001111000",
+  "files": [
+   "assets/web/img/veo-veo/img-2464-7fd661-640.webp",
+   "assets/web/img/veo-veo/img-2464-7fd661-1280.webp",
+   "assets/web/img/veo-veo/img-2464-7fd661-2048.webp"
+  ]
+ },
+ "assets/img/veoveo/IMG_2471.JPG": {
+  "tipo": "img",
+  "size": 8358467,
+  "mtime": 1790179121426,
+  "base": "assets/web/img/veo-veo/img-2471-57ce56",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/veo-veo/img-2471-57ce56-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/veo-veo/img-2471-57ce56-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/veo-veo/img-2471-57ce56-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "1101111010011110100111111011001110110001101010011011000110111001",
+  "files": [
+   "assets/web/img/veo-veo/img-2471-57ce56-640.webp",
+   "assets/web/img/veo-veo/img-2471-57ce56-1280.webp",
+   "assets/web/img/veo-veo/img-2471-57ce56-2048.webp"
+  ]
+ },
+ "assets/img/veoveo/IMG_2473.JPG": {
+  "tipo": "img",
+  "size": 5884786,
+  "mtime": 1790179121582,
+  "base": "assets/web/img/veo-veo/img-2473-c2c060",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/veo-veo/img-2473-c2c060-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/veo-veo/img-2473-c2c060-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/veo-veo/img-2473-c2c060-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0100011111000111011101110111011111001100011011000110000101100111",
+  "files": [
+   "assets/web/img/veo-veo/img-2473-c2c060-640.webp",
+   "assets/web/img/veo-veo/img-2473-c2c060-1280.webp",
+   "assets/web/img/veo-veo/img-2473-c2c060-2048.webp"
+  ]
+ },
+ "assets/img/veoveo/IMG_2476.JPG": {
+  "tipo": "img",
+  "size": 7011870,
+  "mtime": 1790179121797,
+  "base": "assets/web/img/veo-veo/img-2476-532ebd",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/veo-veo/img-2476-532ebd-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/veo-veo/img-2476-532ebd-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/veo-veo/img-2476-532ebd-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0001001100010000100101101101011111001011111110111101001100110011",
+  "files": [
+   "assets/web/img/veo-veo/img-2476-532ebd-640.webp",
+   "assets/web/img/veo-veo/img-2476-532ebd-1280.webp",
+   "assets/web/img/veo-veo/img-2476-532ebd-2048.webp"
+  ]
+ },
+ "assets/img/veoveo/IMG_2477.JPG": {
+  "tipo": "img",
+  "size": 7797463,
+  "mtime": 1790179121881,
+  "base": "assets/web/img/veo-veo/img-2477-3576c2",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/veo-veo/img-2477-3576c2-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/veo-veo/img-2477-3576c2-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/veo-veo/img-2477-3576c2-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "1001001010010010001101110011011110110011101010011100100111110011",
+  "files": [
+   "assets/web/img/veo-veo/img-2477-3576c2-640.webp",
+   "assets/web/img/veo-veo/img-2477-3576c2-1280.webp",
+   "assets/web/img/veo-veo/img-2477-3576c2-2048.webp"
+  ]
+ },
+ "assets/img/veoveo/IMG_2486.JPG": {
+  "tipo": "img",
+  "size": 5832723,
+  "mtime": 1790179122618,
+  "base": "assets/web/img/veo-veo/img-2486-ef3908",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/veo-veo/img-2486-ef3908-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/veo-veo/img-2486-ef3908-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/veo-veo/img-2486-ef3908-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0000011100001111101101111111001111101100111011001110010001100001",
+  "files": [
+   "assets/web/img/veo-veo/img-2486-ef3908-640.webp",
+   "assets/web/img/veo-veo/img-2486-ef3908-1280.webp",
+   "assets/web/img/veo-veo/img-2486-ef3908-2048.webp"
+  ]
+ },
+ "assets/img/herrando_pluto/dsc02529.jpg": {
+  "tipo": "img",
+  "size": 31447187,
+  "mtime": 1734107300000,
+  "base": "assets/web/img/residencia-pluto/dsc02529-8290cf",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/residencia-pluto/dsc02529-8290cf-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1919,
+    "src": "assets/web/img/residencia-pluto/dsc02529-8290cf-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3070,
+    "src": "assets/web/img/residencia-pluto/dsc02529-8290cf-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3070,
+  "huella": "0111100111110101111100110111111101110011111111111101001000110011",
+  "files": [
+   "assets/web/img/residencia-pluto/dsc02529-8290cf-640.webp",
+   "assets/web/img/residencia-pluto/dsc02529-8290cf-1280.webp",
+   "assets/web/img/residencia-pluto/dsc02529-8290cf-2048.webp"
+  ]
+ },
+ "assets/img/herrando_pluto/dsc02382.jpg": {
+  "tipo": "img",
+  "size": 23741674,
+  "mtime": 1734107868000,
+  "base": "assets/web/img/residencia-pluto/dsc02382-ebc961",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/residencia-pluto/dsc02382-ebc961-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1919,
+    "src": "assets/web/img/residencia-pluto/dsc02382-ebc961-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3070,
+    "src": "assets/web/img/residencia-pluto/dsc02382-ebc961-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3070,
+  "huella": "0001100000011101001101010110000101111101110001111100101111111011",
+  "files": [
+   "assets/web/img/residencia-pluto/dsc02382-ebc961-640.webp",
+   "assets/web/img/residencia-pluto/dsc02382-ebc961-1280.webp",
+   "assets/web/img/residencia-pluto/dsc02382-ebc961-2048.webp"
+  ]
+ },
+ "assets/img/herrando_pluto/DSC02368.jpg": {
+  "tipo": "img",
+  "size": 23689543,
+  "mtime": 1734114814000,
+  "base": "assets/web/img/residencia-pluto/dsc02368-5e2250",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 1029,
+    "src": "assets/web/img/residencia-pluto/dsc02368-5e2250-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 2057,
+    "src": "assets/web/img/residencia-pluto/dsc02368-5e2250-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3292,
+    "src": "assets/web/img/residencia-pluto/dsc02368-5e2250-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3292,
+  "huella": "0000111111001111111100011101000011111000111010001101111001110010",
+  "files": [
+   "assets/web/img/residencia-pluto/dsc02368-5e2250-640.webp",
+   "assets/web/img/residencia-pluto/dsc02368-5e2250-1280.webp",
+   "assets/web/img/residencia-pluto/dsc02368-5e2250-2048.webp"
+  ]
+ },
+ "assets/img/herrando_pluto/DSC02370.jpg": {
+  "tipo": "img",
+  "size": 26303762,
+  "mtime": 1734108124000,
+  "base": "assets/web/img/residencia-pluto/dsc02370-fa0d93",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/residencia-pluto/dsc02370-fa0d93-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1919,
+    "src": "assets/web/img/residencia-pluto/dsc02370-fa0d93-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3070,
+    "src": "assets/web/img/residencia-pluto/dsc02370-fa0d93-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3070,
+  "huella": "1100011111000111101100001111001011110010110011101100000100001001",
+  "files": [
+   "assets/web/img/residencia-pluto/dsc02370-fa0d93-640.webp",
+   "assets/web/img/residencia-pluto/dsc02370-fa0d93-1280.webp",
+   "assets/web/img/residencia-pluto/dsc02370-fa0d93-2048.webp"
+  ]
+ },
+ "assets/img/herrando_pluto/DSC02374.jpg": {
+  "tipo": "img",
+  "size": 27256973,
+  "mtime": 1734107940000,
+  "base": "assets/web/img/residencia-pluto/dsc02374-fa04a0",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/residencia-pluto/dsc02374-fa04a0-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1919,
+    "src": "assets/web/img/residencia-pluto/dsc02374-fa04a0-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3070,
+    "src": "assets/web/img/residencia-pluto/dsc02374-fa04a0-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3070,
+  "huella": "0001001101011011010100110111001001101000011111000110110110010011",
+  "files": [
+   "assets/web/img/residencia-pluto/dsc02374-fa04a0-640.webp",
+   "assets/web/img/residencia-pluto/dsc02374-fa04a0-1280.webp",
+   "assets/web/img/residencia-pluto/dsc02374-fa04a0-2048.webp"
+  ]
+ },
+ "assets/img/herrando_pluto/DSC02377.jpg": {
+  "tipo": "img",
+  "size": 26818331,
+  "mtime": 1734107924000,
+  "base": "assets/web/img/residencia-pluto/dsc02377-78e8ec",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/residencia-pluto/dsc02377-78e8ec-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1919,
+    "src": "assets/web/img/residencia-pluto/dsc02377-78e8ec-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3070,
+    "src": "assets/web/img/residencia-pluto/dsc02377-78e8ec-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3070,
+  "huella": "0000110001000100011001000111000001100000010011000001001010000011",
+  "files": [
+   "assets/web/img/residencia-pluto/dsc02377-78e8ec-640.webp",
+   "assets/web/img/residencia-pluto/dsc02377-78e8ec-1280.webp",
+   "assets/web/img/residencia-pluto/dsc02377-78e8ec-2048.webp"
+  ]
+ },
+ "assets/img/herrando_pluto/DSC02381.jpg": {
+  "tipo": "img",
+  "size": 27950527,
+  "mtime": 1734107899000,
+  "base": "assets/web/img/residencia-pluto/dsc02381-bb8536",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/residencia-pluto/dsc02381-bb8536-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1919,
+    "src": "assets/web/img/residencia-pluto/dsc02381-bb8536-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3070,
+    "src": "assets/web/img/residencia-pluto/dsc02381-bb8536-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3070,
+  "huella": "0001010001110100010110001001100011110000101001001010010001110100",
+  "files": [
+   "assets/web/img/residencia-pluto/dsc02381-bb8536-640.webp",
+   "assets/web/img/residencia-pluto/dsc02381-bb8536-1280.webp",
+   "assets/web/img/residencia-pluto/dsc02381-bb8536-2048.webp"
+  ]
+ },
+ "assets/img/herrando_pluto/DSC02391.jpg": {
+  "tipo": "img",
+  "size": 24177116,
+  "mtime": 1734107795000,
+  "base": "assets/web/img/residencia-pluto/dsc02391-aa7781",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 959,
+    "src": "assets/web/img/residencia-pluto/dsc02391-aa7781-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1919,
+    "src": "assets/web/img/residencia-pluto/dsc02391-aa7781-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3070,
+    "src": "assets/web/img/residencia-pluto/dsc02391-aa7781-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3070,
+  "huella": "0011001101110011110100011101101011111000101110011101110011101001",
+  "files": [
+   "assets/web/img/residencia-pluto/dsc02391-aa7781-640.webp",
+   "assets/web/img/residencia-pluto/dsc02391-aa7781-1280.webp",
+   "assets/web/img/residencia-pluto/dsc02391-aa7781-2048.webp"
+  ]
+ },
+ "assets/img/herrando_pluto/DSC02487.jpg": {
+  "tipo": "img",
+  "size": 21525495,
+  "mtime": 1734107770000,
+  "base": "assets/web/img/residencia-pluto/dsc02487-de907d",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 959,
+    "src": "assets/web/img/residencia-pluto/dsc02487-de907d-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1919,
+    "src": "assets/web/img/residencia-pluto/dsc02487-de907d-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3071,
+    "src": "assets/web/img/residencia-pluto/dsc02487-de907d-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3071,
+  "huella": "0110000101001000101001101000101111000101011001000000111000101111",
+  "files": [
+   "assets/web/img/residencia-pluto/dsc02487-de907d-640.webp",
+   "assets/web/img/residencia-pluto/dsc02487-de907d-1280.webp",
+   "assets/web/img/residencia-pluto/dsc02487-de907d-2048.webp"
+  ]
+ },
+ "assets/img/herrando_pluto/DSC02488.jpg": {
+  "tipo": "img",
+  "size": 26343160,
+  "mtime": 1734107748000,
+  "base": "assets/web/img/residencia-pluto/dsc02488-a3b9f8",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/residencia-pluto/dsc02488-a3b9f8-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1919,
+    "src": "assets/web/img/residencia-pluto/dsc02488-a3b9f8-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3070,
+    "src": "assets/web/img/residencia-pluto/dsc02488-a3b9f8-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3070,
+  "huella": "0100001101100010111000110101001100100001001000010011010100100001",
+  "files": [
+   "assets/web/img/residencia-pluto/dsc02488-a3b9f8-640.webp",
+   "assets/web/img/residencia-pluto/dsc02488-a3b9f8-1280.webp",
+   "assets/web/img/residencia-pluto/dsc02488-a3b9f8-2048.webp"
+  ]
+ },
+ "assets/img/herrando_pluto/DSC02489.jpg": {
+  "tipo": "img",
+  "size": 28036771,
+  "mtime": 1734107713000,
+  "base": "assets/web/img/residencia-pluto/dsc02489-7c7862",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/residencia-pluto/dsc02489-7c7862-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1919,
+    "src": "assets/web/img/residencia-pluto/dsc02489-7c7862-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3070,
+    "src": "assets/web/img/residencia-pluto/dsc02489-7c7862-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3070,
+  "huella": "0011111100110011001100010011000100110011000101110111100101001001",
+  "files": [
+   "assets/web/img/residencia-pluto/dsc02489-7c7862-640.webp",
+   "assets/web/img/residencia-pluto/dsc02489-7c7862-1280.webp",
+   "assets/web/img/residencia-pluto/dsc02489-7c7862-2048.webp"
+  ]
+ },
+ "assets/img/herrando_pluto/DSC02494.jpg": {
+  "tipo": "img",
+  "size": 28671945,
+  "mtime": 1734107695000,
+  "base": "assets/web/img/residencia-pluto/dsc02494-96f9b2",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 959,
+    "src": "assets/web/img/residencia-pluto/dsc02494-96f9b2-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1919,
+    "src": "assets/web/img/residencia-pluto/dsc02494-96f9b2-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3070,
+    "src": "assets/web/img/residencia-pluto/dsc02494-96f9b2-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3070,
+  "huella": "0010111100001111110101111101100011001000110110101101001010011011",
+  "files": [
+   "assets/web/img/residencia-pluto/dsc02494-96f9b2-640.webp",
+   "assets/web/img/residencia-pluto/dsc02494-96f9b2-1280.webp",
+   "assets/web/img/residencia-pluto/dsc02494-96f9b2-2048.webp"
+  ]
+ },
+ "assets/img/herrando_pluto/DSC02496.jpg": {
+  "tipo": "img",
+  "size": 27652840,
+  "mtime": 1734107674000,
+  "base": "assets/web/img/residencia-pluto/dsc02496-44fb71",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 959,
+    "src": "assets/web/img/residencia-pluto/dsc02496-44fb71-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1919,
+    "src": "assets/web/img/residencia-pluto/dsc02496-44fb71-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3071,
+    "src": "assets/web/img/residencia-pluto/dsc02496-44fb71-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3071,
+  "huella": "0001101100010011111011100101101111011000010101001100010000011111",
+  "files": [
+   "assets/web/img/residencia-pluto/dsc02496-44fb71-640.webp",
+   "assets/web/img/residencia-pluto/dsc02496-44fb71-1280.webp",
+   "assets/web/img/residencia-pluto/dsc02496-44fb71-2048.webp"
+  ]
+ },
+ "assets/img/herrando_pluto/DSC02497.jpg": {
+  "tipo": "img",
+  "size": 31709366,
+  "mtime": 1734107652000,
+  "base": "assets/web/img/residencia-pluto/dsc02497-64b252",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/residencia-pluto/dsc02497-64b252-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 854,
+    "src": "assets/web/img/residencia-pluto/dsc02497-64b252-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1366,
+    "src": "assets/web/img/residencia-pluto/dsc02497-64b252-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1366,
+  "huella": "0000111100001111010010111101100111000011000000110001011000001011",
+  "files": [
+   "assets/web/img/residencia-pluto/dsc02497-64b252-640.webp",
+   "assets/web/img/residencia-pluto/dsc02497-64b252-1280.webp",
+   "assets/web/img/residencia-pluto/dsc02497-64b252-2048.webp"
+  ]
+ },
+ "assets/img/herrando_pluto/DSC02499.jpg": {
+  "tipo": "img",
+  "size": 27350376,
+  "mtime": 1734107505000,
+  "base": "assets/web/img/residencia-pluto/dsc02499-879f22",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/residencia-pluto/dsc02499-879f22-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1919,
+    "src": "assets/web/img/residencia-pluto/dsc02499-879f22-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3070,
+    "src": "assets/web/img/residencia-pluto/dsc02499-879f22-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3070,
+  "huella": "1001000000100001111010010110000000100100101000000001100000001110",
+  "files": [
+   "assets/web/img/residencia-pluto/dsc02499-879f22-640.webp",
+   "assets/web/img/residencia-pluto/dsc02499-879f22-1280.webp",
+   "assets/web/img/residencia-pluto/dsc02499-879f22-2048.webp"
+  ]
+ },
+ "assets/img/herrando_pluto/DSC02500.jpg": {
+  "tipo": "img",
+  "size": 28463839,
+  "mtime": 1734107490000,
+  "base": "assets/web/img/residencia-pluto/dsc02500-374a72",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/residencia-pluto/dsc02500-374a72-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1919,
+    "src": "assets/web/img/residencia-pluto/dsc02500-374a72-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3070,
+    "src": "assets/web/img/residencia-pluto/dsc02500-374a72-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3070,
+  "huella": "0010000111110000101100000100100111001011011000010000000000100001",
+  "files": [
+   "assets/web/img/residencia-pluto/dsc02500-374a72-640.webp",
+   "assets/web/img/residencia-pluto/dsc02500-374a72-1280.webp",
+   "assets/web/img/residencia-pluto/dsc02500-374a72-2048.webp"
+  ]
+ },
+ "assets/img/herrando_pluto/DSC02503.jpg": {
+  "tipo": "img",
+  "size": 23696767,
+  "mtime": 1734107469000,
+  "base": "assets/web/img/residencia-pluto/dsc02503-9e6b66",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/residencia-pluto/dsc02503-9e6b66-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1919,
+    "src": "assets/web/img/residencia-pluto/dsc02503-9e6b66-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3070,
+    "src": "assets/web/img/residencia-pluto/dsc02503-9e6b66-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3070,
+  "huella": "0001111100111111001100110101001100111001000111110000111100001111",
+  "files": [
+   "assets/web/img/residencia-pluto/dsc02503-9e6b66-640.webp",
+   "assets/web/img/residencia-pluto/dsc02503-9e6b66-1280.webp",
+   "assets/web/img/residencia-pluto/dsc02503-9e6b66-2048.webp"
+  ]
+ },
+ "assets/img/herrando_pluto/DSC02505.jpg": {
+  "tipo": "img",
+  "size": 35684121,
+  "mtime": 1734107453000,
+  "base": "assets/web/img/residencia-pluto/dsc02505-36dc46",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 979,
+    "src": "assets/web/img/residencia-pluto/dsc02505-36dc46-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1958,
+    "src": "assets/web/img/residencia-pluto/dsc02505-36dc46-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3133,
+    "src": "assets/web/img/residencia-pluto/dsc02505-36dc46-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3133,
+  "huella": "0001110100111100111110001011000111110001111100011100000111000001",
+  "files": [
+   "assets/web/img/residencia-pluto/dsc02505-36dc46-640.webp",
+   "assets/web/img/residencia-pluto/dsc02505-36dc46-1280.webp",
+   "assets/web/img/residencia-pluto/dsc02505-36dc46-2048.webp"
+  ]
+ },
+ "assets/img/herrando_pluto/DSC02508.jpg": {
+  "tipo": "img",
+  "size": 29991317,
+  "mtime": 1734107392000,
+  "base": "assets/web/img/residencia-pluto/dsc02508-d3e7d4",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/residencia-pluto/dsc02508-d3e7d4-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1919,
+    "src": "assets/web/img/residencia-pluto/dsc02508-d3e7d4-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3070,
+    "src": "assets/web/img/residencia-pluto/dsc02508-d3e7d4-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3070,
+  "huella": "0111001111110011111110101111101111111000101110001111100111111110",
+  "files": [
+   "assets/web/img/residencia-pluto/dsc02508-d3e7d4-640.webp",
+   "assets/web/img/residencia-pluto/dsc02508-d3e7d4-1280.webp",
+   "assets/web/img/residencia-pluto/dsc02508-d3e7d4-2048.webp"
+  ]
+ },
+ "assets/img/herrando_pluto/DSC02519.jpg": {
+  "tipo": "img",
+  "size": 27799847,
+  "mtime": 1734107378000,
+  "base": "assets/web/img/residencia-pluto/dsc02519-18180f",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/residencia-pluto/dsc02519-18180f-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1919,
+    "src": "assets/web/img/residencia-pluto/dsc02519-18180f-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3070,
+    "src": "assets/web/img/residencia-pluto/dsc02519-18180f-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3070,
+  "huella": "1001001110011000000110001001100111011001110000011001001000010010",
+  "files": [
+   "assets/web/img/residencia-pluto/dsc02519-18180f-640.webp",
+   "assets/web/img/residencia-pluto/dsc02519-18180f-1280.webp",
+   "assets/web/img/residencia-pluto/dsc02519-18180f-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/3.jpg": {
+  "tipo": "img",
+  "size": 10141537,
+  "mtime": 1775071988000,
+  "base": "assets/web/img/tu-primer-millon/3-e7b5e0",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/3-e7b5e0-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/3-e7b5e0-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/3-e7b5e0-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "1000111110001111100001111001000110010011100000111000001110010011",
+  "files": [
+   "assets/web/img/tu-primer-millon/3-e7b5e0-640.webp",
+   "assets/web/img/tu-primer-millon/3-e7b5e0-1280.webp",
+   "assets/web/img/tu-primer-millon/3-e7b5e0-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/13.jpg": {
+  "tipo": "img",
+  "size": 10045163,
+  "mtime": 1775071988000,
+  "base": "assets/web/img/tu-primer-millon/13-5afad0",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 961,
+    "src": "assets/web/img/tu-primer-millon/13-5afad0-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/tu-primer-millon/13-5afad0-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/tu-primer-millon/13-5afad0-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "0011011100110011001001110010011100100111001001110110001111110011",
+  "files": [
+   "assets/web/img/tu-primer-millon/13-5afad0-640.webp",
+   "assets/web/img/tu-primer-millon/13-5afad0-1280.webp",
+   "assets/web/img/tu-primer-millon/13-5afad0-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/dsc00050.jpg": {
+  "tipo": "img",
+  "size": 6789498,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00050-2bb857",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/dsc00050-2bb857-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/dsc00050-2bb857-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/dsc00050-2bb857-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0110110101100100110010011100111011011111110011100100011000110111",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00050-2bb857-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00050-2bb857-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00050-2bb857-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/dsc00058.jpg": {
+  "tipo": "img",
+  "size": 8049625,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00058-edc30b",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/tu-primer-millon/dsc00058-edc30b-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/tu-primer-millon/dsc00058-edc30b-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/tu-primer-millon/dsc00058-edc30b-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "1001011010111100101001101000111010001100000011110000111110000111",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00058-edc30b-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00058-edc30b-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00058-edc30b-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/4.jpg": {
+  "tipo": "img",
+  "size": 9111543,
+  "mtime": 1775071988000,
+  "base": "assets/web/img/tu-primer-millon/4-c60652",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/4-c60652-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/4-c60652-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/4-c60652-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0111100111001101110011011111100011011100111000010111100110011101",
+  "files": [
+   "assets/web/img/tu-primer-millon/4-c60652-640.webp",
+   "assets/web/img/tu-primer-millon/4-c60652-1280.webp",
+   "assets/web/img/tu-primer-millon/4-c60652-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/2.jpg": {
+  "tipo": "img",
+  "size": 7297841,
+  "mtime": 1775071988000,
+  "base": "assets/web/img/tu-primer-millon/2-7f7e92",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/tu-primer-millon/2-7f7e92-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/tu-primer-millon/2-7f7e92-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/tu-primer-millon/2-7f7e92-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "1001110111001100100010001000110110100101011011010001110000111100",
+  "files": [
+   "assets/web/img/tu-primer-millon/2-7f7e92-640.webp",
+   "assets/web/img/tu-primer-millon/2-7f7e92-1280.webp",
+   "assets/web/img/tu-primer-millon/2-7f7e92-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/5.jpg": {
+  "tipo": "img",
+  "size": 11964520,
+  "mtime": 1775071988000,
+  "base": "assets/web/img/tu-primer-millon/5-3b0955",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/tu-primer-millon/5-3b0955-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/tu-primer-millon/5-3b0955-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/tu-primer-millon/5-3b0955-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "0011111100111111001101111100100111001000001111100001111000111110",
+  "files": [
+   "assets/web/img/tu-primer-millon/5-3b0955-640.webp",
+   "assets/web/img/tu-primer-millon/5-3b0955-1280.webp",
+   "assets/web/img/tu-primer-millon/5-3b0955-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/6.jpg": {
+  "tipo": "img",
+  "size": 9255474,
+  "mtime": 1775071988000,
+  "base": "assets/web/img/tu-primer-millon/6-a10b2d",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/tu-primer-millon/6-a10b2d-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/tu-primer-millon/6-a10b2d-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/tu-primer-millon/6-a10b2d-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "0001001101110011011100111111000100110000011111100111100011111000",
+  "files": [
+   "assets/web/img/tu-primer-millon/6-a10b2d-640.webp",
+   "assets/web/img/tu-primer-millon/6-a10b2d-1280.webp",
+   "assets/web/img/tu-primer-millon/6-a10b2d-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/7.jpg": {
+  "tipo": "img",
+  "size": 14044096,
+  "mtime": 1775071988000,
+  "base": "assets/web/img/tu-primer-millon/7-4f84db",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/7-4f84db-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/7-4f84db-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/7-4f84db-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "1111100011011000110110001100100011001100110011001000111000010111",
+  "files": [
+   "assets/web/img/tu-primer-millon/7-4f84db-640.webp",
+   "assets/web/img/tu-primer-millon/7-4f84db-1280.webp",
+   "assets/web/img/tu-primer-millon/7-4f84db-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/8.jpg": {
+  "tipo": "img",
+  "size": 11746817,
+  "mtime": 1775071988000,
+  "base": "assets/web/img/tu-primer-millon/8-52acce",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/8-52acce-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/8-52acce-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/8-52acce-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0010101000101010101100101100110011001110000011110100110100000111",
+  "files": [
+   "assets/web/img/tu-primer-millon/8-52acce-640.webp",
+   "assets/web/img/tu-primer-millon/8-52acce-1280.webp",
+   "assets/web/img/tu-primer-millon/8-52acce-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/9.jpg": {
+  "tipo": "img",
+  "size": 11560551,
+  "mtime": 1775071988000,
+  "base": "assets/web/img/tu-primer-millon/9-4af8b9",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/9-4af8b9-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/9-4af8b9-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/9-4af8b9-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0010101000101010101010101100110011001110000011110100110100001111",
+  "files": [
+   "assets/web/img/tu-primer-millon/9-4af8b9-640.webp",
+   "assets/web/img/tu-primer-millon/9-4af8b9-1280.webp",
+   "assets/web/img/tu-primer-millon/9-4af8b9-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/10.jpg": {
+  "tipo": "img",
+  "size": 14399327,
+  "mtime": 1775071988000,
+  "base": "assets/web/img/tu-primer-millon/10-2dd057",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/10-2dd057-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/10-2dd057-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/10-2dd057-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "1101111000011010011000110110100101001101011011010110110000110000",
+  "files": [
+   "assets/web/img/tu-primer-millon/10-2dd057-640.webp",
+   "assets/web/img/tu-primer-millon/10-2dd057-1280.webp",
+   "assets/web/img/tu-primer-millon/10-2dd057-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/11.jpg": {
+  "tipo": "img",
+  "size": 9729060,
+  "mtime": 1775071988000,
+  "base": "assets/web/img/tu-primer-millon/11-99da5a",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/tu-primer-millon/11-99da5a-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/tu-primer-millon/11-99da5a-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/tu-primer-millon/11-99da5a-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "0001101101011001111110001111101011111010111111101111110001111110",
+  "files": [
+   "assets/web/img/tu-primer-millon/11-99da5a-640.webp",
+   "assets/web/img/tu-primer-millon/11-99da5a-1280.webp",
+   "assets/web/img/tu-primer-millon/11-99da5a-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/12.jpg": {
+  "tipo": "img",
+  "size": 8739880,
+  "mtime": 1775071988000,
+  "base": "assets/web/img/tu-primer-millon/12-d09290",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/tu-primer-millon/12-d09290-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/tu-primer-millon/12-d09290-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/tu-primer-millon/12-d09290-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "0010011100000111001101111011011100010011001101110011011100011111",
+  "files": [
+   "assets/web/img/tu-primer-millon/12-d09290-640.webp",
+   "assets/web/img/tu-primer-millon/12-d09290-1280.webp",
+   "assets/web/img/tu-primer-millon/12-d09290-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/14.jpg": {
+  "tipo": "img",
+  "size": 3474329,
+  "mtime": 1775071988000,
+  "base": "assets/web/img/tu-primer-millon/14-207309",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/tu-primer-millon/14-207309-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/tu-primer-millon/14-207309-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/tu-primer-millon/14-207309-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "0011111100110011001101110011011100110111001101110010011101110011",
+  "files": [
+   "assets/web/img/tu-primer-millon/14-207309-640.webp",
+   "assets/web/img/tu-primer-millon/14-207309-1280.webp",
+   "assets/web/img/tu-primer-millon/14-207309-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/15.jpg": {
+  "tipo": "img",
+  "size": 10395040,
+  "mtime": 1775071988000,
+  "base": "assets/web/img/tu-primer-millon/15-ab1906",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 961,
+    "src": "assets/web/img/tu-primer-millon/15-ab1906-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/tu-primer-millon/15-ab1906-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3073,
+    "src": "assets/web/img/tu-primer-millon/15-ab1906-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3073,
+  "huella": "0011111100111011001101110010011100110111001101110111001101110011",
+  "files": [
+   "assets/web/img/tu-primer-millon/15-ab1906-640.webp",
+   "assets/web/img/tu-primer-millon/15-ab1906-1280.webp",
+   "assets/web/img/tu-primer-millon/15-ab1906-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/16.jpg": {
+  "tipo": "img",
+  "size": 8525716,
+  "mtime": 1775071988000,
+  "base": "assets/web/img/tu-primer-millon/16-15c567",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/16-15c567-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/16-15c567-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/16-15c567-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0001100100111001000110010001100100011001001110010001000100010011",
+  "files": [
+   "assets/web/img/tu-primer-millon/16-15c567-640.webp",
+   "assets/web/img/tu-primer-millon/16-15c567-1280.webp",
+   "assets/web/img/tu-primer-millon/16-15c567-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/17.jpg": {
+  "tipo": "img",
+  "size": 9963532,
+  "mtime": 1775071988000,
+  "base": "assets/web/img/tu-primer-millon/17-d2677d",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/17-d2677d-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/17-d2677d-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/17-d2677d-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0011101101111001111000101110011011000110011101010111110101111001",
+  "files": [
+   "assets/web/img/tu-primer-millon/17-d2677d-640.webp",
+   "assets/web/img/tu-primer-millon/17-d2677d-1280.webp",
+   "assets/web/img/tu-primer-millon/17-d2677d-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/18.jpg": {
+  "tipo": "img",
+  "size": 6948732,
+  "mtime": 1775071988000,
+  "base": "assets/web/img/tu-primer-millon/18-28b11a",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/tu-primer-millon/18-28b11a-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/tu-primer-millon/18-28b11a-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/tu-primer-millon/18-28b11a-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "0101111001111110010100110000001100010011000100110000001100000011",
+  "files": [
+   "assets/web/img/tu-primer-millon/18-28b11a-640.webp",
+   "assets/web/img/tu-primer-millon/18-28b11a-1280.webp",
+   "assets/web/img/tu-primer-millon/18-28b11a-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/19.jpg": {
+  "tipo": "img",
+  "size": 10500981,
+  "mtime": 1775071988000,
+  "base": "assets/web/img/tu-primer-millon/19-abf8c0",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 961,
+    "src": "assets/web/img/tu-primer-millon/19-abf8c0-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/tu-primer-millon/19-abf8c0-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/tu-primer-millon/19-abf8c0-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "0111110001111100011110000100100101000100010000100000010001000001",
+  "files": [
+   "assets/web/img/tu-primer-millon/19-abf8c0-640.webp",
+   "assets/web/img/tu-primer-millon/19-abf8c0-1280.webp",
+   "assets/web/img/tu-primer-millon/19-abf8c0-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/20.jpg": {
+  "tipo": "img",
+  "size": 9505195,
+  "mtime": 1775071988000,
+  "base": "assets/web/img/tu-primer-millon/20-898710",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 426,
+    "src": "assets/web/img/tu-primer-millon/20-898710-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/20-898710-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/20-898710-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0011100100111001001110010011100100001001001010010010010100100101",
+  "files": [
+   "assets/web/img/tu-primer-millon/20-898710-640.webp",
+   "assets/web/img/tu-primer-millon/20-898710-1280.webp",
+   "assets/web/img/tu-primer-millon/20-898710-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00044.JPG": {
+  "tipo": "img",
+  "size": 7907662,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00044-c7698a",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/dsc00044-c7698a-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/dsc00044-c7698a-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/dsc00044-c7698a-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0000000100000101000101100011111000100110001001100011111010000110",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00044-c7698a-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00044-c7698a-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00044-c7698a-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00046.JPG": {
+  "tipo": "img",
+  "size": 8415992,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00046-dda692",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/dsc00046-dda692-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/dsc00046-dda692-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/dsc00046-dda692-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0011111111011111111111111001001010110010101100101101001011010010",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00046-dda692-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00046-dda692-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00046-dda692-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00047.JPG": {
+  "tipo": "img",
+  "size": 7092593,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00047-2d3d69",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/dsc00047-2d3d69-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/dsc00047-2d3d69-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/dsc00047-2d3d69-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0111010000110100100111001101100010011000001000000001000001100010",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00047-2d3d69-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00047-2d3d69-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00047-2d3d69-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00048.JPG": {
+  "tipo": "img",
+  "size": 8142053,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00048-0de100",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/tu-primer-millon/dsc00048-0de100-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/tu-primer-millon/dsc00048-0de100-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/tu-primer-millon/dsc00048-0de100-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "1010100001011000011110100110001001011000110011001001011101011100",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00048-0de100-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00048-0de100-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00048-0de100-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00049.JPG": {
+  "tipo": "img",
+  "size": 6454768,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00049-6a29c8",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/tu-primer-millon/dsc00049-6a29c8-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/tu-primer-millon/dsc00049-6a29c8-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/tu-primer-millon/dsc00049-6a29c8-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "0100111100001011000110110001111000100110000001100100101101100110",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00049-6a29c8-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00049-6a29c8-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00049-6a29c8-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00051.JPG": {
+  "tipo": "img",
+  "size": 5793916,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00051-18e25d",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/dsc00051-18e25d-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/dsc00051-18e25d-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/dsc00051-18e25d-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "1001011010000110100011000000011100000110010011110000011100100101",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00051-18e25d-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00051-18e25d-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00051-18e25d-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00052.JPG": {
+  "tipo": "img",
+  "size": 7700561,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00052-7ec92f",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/tu-primer-millon/dsc00052-7ec92f-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/tu-primer-millon/dsc00052-7ec92f-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/tu-primer-millon/dsc00052-7ec92f-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "1100011100000111010001110100111000001010000011101000010000111101",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00052-7ec92f-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00052-7ec92f-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00052-7ec92f-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00053.JPG": {
+  "tipo": "img",
+  "size": 7704533,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00053-ec8e8d",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/tu-primer-millon/dsc00053-ec8e8d-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/tu-primer-millon/dsc00053-ec8e8d-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/tu-primer-millon/dsc00053-ec8e8d-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "0000011100000100000001000010111010011100110101000100101001000100",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00053-ec8e8d-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00053-ec8e8d-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00053-ec8e8d-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00054.JPG": {
+  "tipo": "img",
+  "size": 8375259,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00054-40e305",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/tu-primer-millon/dsc00054-40e305-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/tu-primer-millon/dsc00054-40e305-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/tu-primer-millon/dsc00054-40e305-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "0110011100110011001100110110110100110101001111111101101111001100",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00054-40e305-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00054-40e305-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00054-40e305-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00055.JPG": {
+  "tipo": "img",
+  "size": 8208825,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00055-58c005",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/dsc00055-58c005-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/dsc00055-58c005-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/dsc00055-58c005-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0010110100100101011101000111111000111011001101110011110000111100",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00055-58c005-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00055-58c005-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00055-58c005-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00056.JPG": {
+  "tipo": "img",
+  "size": 8543152,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00056-bb7a20",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/dsc00056-bb7a20-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/dsc00056-bb7a20-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/dsc00056-bb7a20-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0010100100101000001110110111001111011110110111010111110001101000",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00056-bb7a20-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00056-bb7a20-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00056-bb7a20-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00057.JPG": {
+  "tipo": "img",
+  "size": 6288406,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00057-267e87",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/dsc00057-267e87-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/dsc00057-267e87-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/dsc00057-267e87-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "1001000100000010010011110100011000000111000001110000001100011001",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00057-267e87-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00057-267e87-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00057-267e87-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00062.JPG": {
+  "tipo": "img",
+  "size": 7683810,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00062-cd5097",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/dsc00062-cd5097-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/dsc00062-cd5097-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/dsc00062-cd5097-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "1101101111001111111001111110010111100100011001010110110101100000",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00062-cd5097-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00062-cd5097-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00062-cd5097-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00064.JPG": {
+  "tipo": "img",
+  "size": 3867409,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00064-20563f",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/dsc00064-20563f-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/dsc00064-20563f-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/dsc00064-20563f-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "1000011001101001011100010100010101001100010101010101000111000100",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00064-20563f-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00064-20563f-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00064-20563f-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00065.JPG": {
+  "tipo": "img",
+  "size": 7875425,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00065-e3c595",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/tu-primer-millon/dsc00065-e3c595-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/tu-primer-millon/dsc00065-e3c595-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/tu-primer-millon/dsc00065-e3c595-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "1000111111011110110011101100011011100110010101100000010000010110",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00065-e3c595-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00065-e3c595-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00065-e3c595-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00074.JPG": {
+  "tipo": "img",
+  "size": 7925786,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00074-ee253a",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/tu-primer-millon/dsc00074-ee253a-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/tu-primer-millon/dsc00074-ee253a-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/tu-primer-millon/dsc00074-ee253a-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "0111100100001011000010010010110100010110010011010000110000001111",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00074-ee253a-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00074-ee253a-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00074-ee253a-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00075.JPG": {
+  "tipo": "img",
+  "size": 7922106,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00075-c8e887",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/dsc00075-c8e887-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/dsc00075-c8e887-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/dsc00075-c8e887-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0111111101111111011011010111110100111100001111000011111000011101",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00075-c8e887-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00075-c8e887-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00075-c8e887-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00076.JPG": {
+  "tipo": "img",
+  "size": 7633319,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00076-df5f4f",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/dsc00076-df5f4f-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/dsc00076-df5f4f-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/dsc00076-df5f4f-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0111111101111111011101100011111000111110000111110001111100011111",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00076-df5f4f-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00076-df5f4f-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00076-df5f4f-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00077.JPG": {
+  "tipo": "img",
+  "size": 8206533,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00077-57788b",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/tu-primer-millon/dsc00077-57788b-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/tu-primer-millon/dsc00077-57788b-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/tu-primer-millon/dsc00077-57788b-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "1111111111111111111111011111111011111110111111110111111101111111",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00077-57788b-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00077-57788b-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00077-57788b-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00079.JPG": {
+  "tipo": "img",
+  "size": 6902311,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00079-a58d92",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/dsc00079-a58d92-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/dsc00079-a58d92-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/dsc00079-a58d92-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "1101111100011000000011110010110100010110100110110100111100000111",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00079-a58d92-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00079-a58d92-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00079-a58d92-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00080.JPG": {
+  "tipo": "img",
+  "size": 8238279,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00080-91b29c",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/dsc00080-91b29c-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/dsc00080-91b29c-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/dsc00080-91b29c-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0111111101111111011111100111111101111011011111110111101101111111",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00080-91b29c-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00080-91b29c-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00080-91b29c-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00081.JPG": {
+  "tipo": "img",
+  "size": 8417779,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00081-732c89",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/tu-primer-millon/dsc00081-732c89-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/tu-primer-millon/dsc00081-732c89-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/tu-primer-millon/dsc00081-732c89-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "1111110111111100111111001111010011110100111111001111110001111111",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00081-732c89-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00081-732c89-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00081-732c89-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00083.JPG": {
+  "tipo": "img",
+  "size": 8613664,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00083-135cb1",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/dsc00083-135cb1-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/dsc00083-135cb1-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/dsc00083-135cb1-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0011110100010010100100100010010001000110010011010011001000001111",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00083-135cb1-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00083-135cb1-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00083-135cb1-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00084.JPG": {
+  "tipo": "img",
+  "size": 7993172,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00084-b57e79",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/dsc00084-b57e79-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/dsc00084-b57e79-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/dsc00084-b57e79-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0001010001011000100100101100011011001011000001010010011001011001",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00084-b57e79-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00084-b57e79-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00084-b57e79-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00085.JPG": {
+  "tipo": "img",
+  "size": 7963457,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00085-2568d4",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/dsc00085-2568d4-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/dsc00085-2568d4-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/dsc00085-2568d4-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0011000010100110110001100001011001011011010011010010101100110110",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00085-2568d4-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00085-2568d4-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00085-2568d4-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00094.JPG": {
+  "tipo": "img",
+  "size": 8265747,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00094-5ea21a",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/dsc00094-5ea21a-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/dsc00094-5ea21a-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/dsc00094-5ea21a-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0110111001101100001011010010110110100100111110000110100001101000",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00094-5ea21a-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00094-5ea21a-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00094-5ea21a-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00097.JPG": {
+  "tipo": "img",
+  "size": 7938232,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00097-6691df",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/tu-primer-millon/dsc00097-6691df-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/tu-primer-millon/dsc00097-6691df-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/tu-primer-millon/dsc00097-6691df-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "0001011110000111110101001111100011111000010011100000011100010011",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00097-6691df-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00097-6691df-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00097-6691df-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00099.JPG": {
+  "tipo": "img",
+  "size": 8221325,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00099-8a16f7",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/tu-primer-millon/dsc00099-8a16f7-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/tu-primer-millon/dsc00099-8a16f7-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/tu-primer-millon/dsc00099-8a16f7-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "0010011101100100110001011001001000011010000110100001100110110001",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00099-8a16f7-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00099-8a16f7-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00099-8a16f7-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00101.JPG": {
+  "tipo": "img",
+  "size": 8531618,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00101-b70ef3",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/dsc00101-b70ef3-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/dsc00101-b70ef3-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/dsc00101-b70ef3-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0001111100011011001110110001100100011011000111110001110000111111",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00101-b70ef3-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00101-b70ef3-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00101-b70ef3-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00102.JPG": {
+  "tipo": "img",
+  "size": 8435720,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00102-88aa90",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/dsc00102-88aa90-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/dsc00102-88aa90-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/dsc00102-88aa90-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0001111100011111000110110001101100011011000110110001110000111110",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00102-88aa90-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00102-88aa90-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00102-88aa90-2048.webp"
+  ]
+ },
+ "assets/img/tuprimermillon/DSC00103.JPG": {
+  "tipo": "img",
+  "size": 8310155,
+  "mtime": 1774282706000,
+  "base": "assets/web/img/tu-primer-millon/dsc00103-0da217",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/tu-primer-millon/dsc00103-0da217-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/tu-primer-millon/dsc00103-0da217-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/tu-primer-millon/dsc00103-0da217-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "1001000011011000010110100100011101110101111001111010011011000110",
+  "files": [
+   "assets/web/img/tu-primer-millon/dsc00103-0da217-640.webp",
+   "assets/web/img/tu-primer-millon/dsc00103-0da217-1280.webp",
+   "assets/web/img/tu-primer-millon/dsc00103-0da217-2048.webp"
+  ]
+ },
+ "assets/img/digital_entities/data_drievn_dialogs2.jpg": {
+  "tipo": "img",
+  "size": 2152898,
+  "mtime": 1724237645605,
+  "base": "assets/web/img/digital-entities/data-drievn-dialogs2-981a4f",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/digital-entities/data-drievn-dialogs2-981a4f-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/digital-entities/data-drievn-dialogs2-981a4f-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/digital-entities/data-drievn-dialogs2-981a4f-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "1001100010110100101101101011100011101100101010001000110010001101",
+  "files": [
+   "assets/web/img/digital-entities/data-drievn-dialogs2-981a4f-640.webp",
+   "assets/web/img/digital-entities/data-drievn-dialogs2-981a4f-1280.webp",
+   "assets/web/img/digital-entities/data-drievn-dialogs2-981a4f-2048.webp"
+  ]
+ },
+ "assets/img/digital_entities/protesis1.jpg": {
+  "tipo": "img",
+  "size": 1651156,
+  "mtime": 1717860928000,
+  "base": "assets/web/img/digital-entities/protesis1-069a37",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/digital-entities/protesis1-069a37-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/digital-entities/protesis1-069a37-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/digital-entities/protesis1-069a37-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0000010100011000100110011001100110011001100111001011001010000111",
+  "files": [
+   "assets/web/img/digital-entities/protesis1-069a37-640.webp",
+   "assets/web/img/digital-entities/protesis1-069a37-1280.webp",
+   "assets/web/img/digital-entities/protesis1-069a37-2048.webp"
+  ]
+ },
+ "assets/img/digital_entities/inaguraciontodo.jpg": {
+  "tipo": "img",
+  "size": 287085,
+  "mtime": 1724237699317,
+  "base": "assets/web/img/digital-entities/inaguraciontodo-04886a",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 452,
+    "src": "assets/web/img/digital-entities/inaguraciontodo-04886a-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 904,
+    "src": "assets/web/img/digital-entities/inaguraciontodo-04886a-1280.webp"
+   },
+   {
+    "w": 1600,
+    "h": 1130,
+    "src": "assets/web/img/digital-entities/inaguraciontodo-04886a-1600.webp"
+   }
+  ],
+  "w": 1600,
+  "h": 1130,
+  "huella": "1101100101100000011100010111000111110000101100011110110111010110",
+  "files": [
+   "assets/web/img/digital-entities/inaguraciontodo-04886a-640.webp",
+   "assets/web/img/digital-entities/inaguraciontodo-04886a-1280.webp",
+   "assets/web/img/digital-entities/inaguraciontodo-04886a-1600.webp"
+  ]
+ },
+ "assets/img/digital_entities/aura1.jpg": {
+  "tipo": "img",
+  "size": 563807,
+  "mtime": 1790689781683,
+  "base": "assets/web/img/digital-entities/aura1-44763a",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/digital-entities/aura1-44763a-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/digital-entities/aura1-44763a-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/digital-entities/aura1-44763a-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0100111100011111011001110110011101001001110010010110011101100011",
+  "files": [
+   "assets/web/img/digital-entities/aura1-44763a-640.webp",
+   "assets/web/img/digital-entities/aura1-44763a-1280.webp",
+   "assets/web/img/digital-entities/aura1-44763a-2048.webp"
+  ]
+ },
+ "assets/img/digital_entities/aura2.jpg": {
+  "tipo": "img",
+  "size": 1832068,
+  "mtime": 1790689790618,
+  "base": "assets/web/img/digital-entities/aura2-c8d5f3",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 421,
+    "src": "assets/web/img/digital-entities/aura2-c8d5f3-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 842,
+    "src": "assets/web/img/digital-entities/aura2-c8d5f3-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1347,
+    "src": "assets/web/img/digital-entities/aura2-c8d5f3-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1347,
+  "huella": "0011111100111111001111110011111100011111101010110001101100010111",
+  "files": [
+   "assets/web/img/digital-entities/aura2-c8d5f3-640.webp",
+   "assets/web/img/digital-entities/aura2-c8d5f3-1280.webp",
+   "assets/web/img/digital-entities/aura2-c8d5f3-2048.webp"
+  ]
+ },
+ "assets/img/digital_entities/Data_Drievn_Dialogs2.JPEG": {
+  "tipo": "img",
+  "size": 2152898,
+  "mtime": 1724237645605,
+  "base": "assets/web/img/digital-entities/data-drievn-dialogs2-374c1a",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/digital-entities/data-drievn-dialogs2-374c1a-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/digital-entities/data-drievn-dialogs2-374c1a-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/digital-entities/data-drievn-dialogs2-374c1a-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "1001100010110100101101101011100011101100101010001000110010001101",
+  "files": [
+   "assets/web/img/digital-entities/data-drievn-dialogs2-374c1a-640.webp",
+   "assets/web/img/digital-entities/data-drievn-dialogs2-374c1a-1280.webp",
+   "assets/web/img/digital-entities/data-drievn-dialogs2-374c1a-2048.webp"
+  ]
+ },
+ "assets/img/digital_entities/Data_Driven_Dialaogs1.JPEG": {
+  "tipo": "img",
+  "size": 3005009,
+  "mtime": 1724237605733,
+  "base": "assets/web/img/digital-entities/data-driven-dialaogs1-621fd6",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/digital-entities/data-driven-dialaogs1-621fd6-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/digital-entities/data-driven-dialaogs1-621fd6-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/digital-entities/data-driven-dialaogs1-621fd6-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0110011000110001001001000000010000100011001010110000101000000110",
+  "files": [
+   "assets/web/img/digital-entities/data-driven-dialaogs1-621fd6-640.webp",
+   "assets/web/img/digital-entities/data-driven-dialaogs1-621fd6-1280.webp",
+   "assets/web/img/digital-entities/data-driven-dialaogs1-621fd6-2048.webp"
+  ]
+ },
+ "assets/img/digital_entities/Data_Driven_Dialogs3.jpg": {
+  "tipo": "img",
+  "size": 1650421,
+  "mtime": 1717860928000,
+  "base": "assets/web/img/digital-entities/data-driven-dialogs3-e13018",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/digital-entities/data-driven-dialogs3-e13018-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/digital-entities/data-driven-dialogs3-e13018-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/digital-entities/data-driven-dialogs3-e13018-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "1111001011000011100010111001001110110011101000111100001011011110",
+  "files": [
+   "assets/web/img/digital-entities/data-driven-dialogs3-e13018-640.webp",
+   "assets/web/img/digital-entities/data-driven-dialogs3-e13018-1280.webp",
+   "assets/web/img/digital-entities/data-driven-dialogs3-e13018-2048.webp"
+  ]
+ },
+ "assets/img/digital_entities/Inaguracion1.jpg": {
+  "tipo": "img",
+  "size": 1075723,
+  "mtime": 1717698042000,
+  "base": "assets/web/img/digital-entities/inaguracion1-fb35c6",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 528,
+    "src": "assets/web/img/digital-entities/inaguracion1-fb35c6-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1055,
+    "src": "assets/web/img/digital-entities/inaguracion1-fb35c6-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1688,
+    "src": "assets/web/img/digital-entities/inaguracion1-fb35c6-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1688,
+  "huella": "0001011000011110000011100000011110000111100001111000111100001100",
+  "files": [
+   "assets/web/img/digital-entities/inaguracion1-fb35c6-640.webp",
+   "assets/web/img/digital-entities/inaguracion1-fb35c6-1280.webp",
+   "assets/web/img/digital-entities/inaguracion1-fb35c6-2048.webp"
+  ]
+ },
+ "assets/img/digital_entities/Inaguracion2.jpg": {
+  "tipo": "img",
+  "size": 1242942,
+  "mtime": 1717698042000,
+  "base": "assets/web/img/digital-entities/inaguracion2-bf69ab",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 421,
+    "src": "assets/web/img/digital-entities/inaguracion2-bf69ab-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 843,
+    "src": "assets/web/img/digital-entities/inaguracion2-bf69ab-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1349,
+    "src": "assets/web/img/digital-entities/inaguracion2-bf69ab-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1349,
+  "huella": "0000111110010111011010100010101010111010101110101010100010101100",
+  "files": [
+   "assets/web/img/digital-entities/inaguracion2-bf69ab-640.webp",
+   "assets/web/img/digital-entities/inaguracion2-bf69ab-1280.webp",
+   "assets/web/img/digital-entities/inaguracion2-bf69ab-2048.webp"
+  ]
+ },
+ "assets/img/digital_entities/Inaguracion3.jpg": {
+  "tipo": "img",
+  "size": 1730513,
+  "mtime": 1717698042000,
+  "base": "assets/web/img/digital-entities/inaguracion3-ecc760",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 507,
+    "src": "assets/web/img/digital-entities/inaguracion3-ecc760-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1014,
+    "src": "assets/web/img/digital-entities/inaguracion3-ecc760-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1622,
+    "src": "assets/web/img/digital-entities/inaguracion3-ecc760-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1622,
+  "huella": "0010011111001001110000111110011001000100100110000101100001010000",
+  "files": [
+   "assets/web/img/digital-entities/inaguracion3-ecc760-640.webp",
+   "assets/web/img/digital-entities/inaguracion3-ecc760-1280.webp",
+   "assets/web/img/digital-entities/inaguracion3-ecc760-2048.webp"
+  ]
+ },
+ "assets/img/digital_entities/Inaguracion4.jpg": {
+  "tipo": "img",
+  "size": 1111645,
+  "mtime": 1717698042000,
+  "base": "assets/web/img/digital-entities/inaguracion4-4471db",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 526,
+    "src": "assets/web/img/digital-entities/inaguracion4-4471db-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1052,
+    "src": "assets/web/img/digital-entities/inaguracion4-4471db-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1683,
+    "src": "assets/web/img/digital-entities/inaguracion4-4471db-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1683,
+  "huella": "0111011000101100101011100110011001111110111111001011100001011110",
+  "files": [
+   "assets/web/img/digital-entities/inaguracion4-4471db-640.webp",
+   "assets/web/img/digital-entities/inaguracion4-4471db-1280.webp",
+   "assets/web/img/digital-entities/inaguracion4-4471db-2048.webp"
+  ]
+ },
+ "assets/img/digital_entities/Inaguracion5.jpg": {
+  "tipo": "img",
+  "size": 1236072,
+  "mtime": 1717698042000,
+  "base": "assets/web/img/digital-entities/inaguracion5-dd6cb5",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 548,
+    "src": "assets/web/img/digital-entities/inaguracion5-dd6cb5-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1096,
+    "src": "assets/web/img/digital-entities/inaguracion5-dd6cb5-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1754,
+    "src": "assets/web/img/digital-entities/inaguracion5-dd6cb5-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1754,
+  "huella": "1000110010111100101111001011110010111100101101101011100010011001",
+  "files": [
+   "assets/web/img/digital-entities/inaguracion5-dd6cb5-640.webp",
+   "assets/web/img/digital-entities/inaguracion5-dd6cb5-1280.webp",
+   "assets/web/img/digital-entities/inaguracion5-dd6cb5-2048.webp"
+  ]
+ },
+ "assets/img/digital_entities/Inaguracion6.jpg": {
+  "tipo": "img",
+  "size": 2144507,
+  "mtime": 1717698042000,
+  "base": "assets/web/img/digital-entities/inaguracion6-3587ac",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 426,
+    "src": "assets/web/img/digital-entities/inaguracion6-3587ac-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/digital-entities/inaguracion6-3587ac-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/digital-entities/inaguracion6-3587ac-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "1110001111100011110100111101001111010010110100101100101001001100",
+  "files": [
+   "assets/web/img/digital-entities/inaguracion6-3587ac-640.webp",
+   "assets/web/img/digital-entities/inaguracion6-3587ac-1280.webp",
+   "assets/web/img/digital-entities/inaguracion6-3587ac-2048.webp"
+  ]
+ },
+ "assets/img/digital_entities/Living1.jpg": {
+  "tipo": "img",
+  "size": 2244653,
+  "mtime": 1717860928000,
+  "base": "assets/web/img/digital-entities/living1-29a1a6",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/digital-entities/living1-29a1a6-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/digital-entities/living1-29a1a6-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/digital-entities/living1-29a1a6-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0000111100010111001101110110001101000111110001111000001101100111",
+  "files": [
+   "assets/web/img/digital-entities/living1-29a1a6-640.webp",
+   "assets/web/img/digital-entities/living1-29a1a6-1280.webp",
+   "assets/web/img/digital-entities/living1-29a1a6-2048.webp"
+  ]
+ },
+ "assets/img/digital_entities/Living2.jpg": {
+  "tipo": "img",
+  "size": 1023448,
+  "mtime": 1717860928000,
+  "base": "assets/web/img/digital-entities/living2-2251b0",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 426,
+    "src": "assets/web/img/digital-entities/living2-2251b0-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/digital-entities/living2-2251b0-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1365,
+    "src": "assets/web/img/digital-entities/living2-2251b0-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1365,
+  "huella": "0001100100011001011010101110011011000101110001101100011011001010",
+  "files": [
+   "assets/web/img/digital-entities/living2-2251b0-640.webp",
+   "assets/web/img/digital-entities/living2-2251b0-1280.webp",
+   "assets/web/img/digital-entities/living2-2251b0-2048.webp"
+  ]
+ },
+ "assets/img/digital_entities/Protesis2.jpg": {
+  "tipo": "img",
+  "size": 1580188,
+  "mtime": 1717860928000,
+  "base": "assets/web/img/digital-entities/protesis2-6130f3",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/digital-entities/protesis2-6130f3-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/digital-entities/protesis2-6130f3-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/digital-entities/protesis2-6130f3-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "1111001011100001110010011110000111100101111001011110001111100010",
+  "files": [
+   "assets/web/img/digital-entities/protesis2-6130f3-640.webp",
+   "assets/web/img/digital-entities/protesis2-6130f3-1280.webp",
+   "assets/web/img/digital-entities/protesis2-6130f3-2048.webp"
+  ]
+ },
+ "assets/img/digital_entities/Protesis3.jpg": {
+  "tipo": "img",
+  "size": 1388438,
+  "mtime": 1717860928000,
+  "base": "assets/web/img/digital-entities/protesis3-94e7f1",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 960,
+    "src": "assets/web/img/digital-entities/protesis3-94e7f1-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1920,
+    "src": "assets/web/img/digital-entities/protesis3-94e7f1-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 3072,
+    "src": "assets/web/img/digital-entities/protesis3-94e7f1-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 3072,
+  "huella": "1000000010010010110100101001001010010000110001100001001111001110",
+  "files": [
+   "assets/web/img/digital-entities/protesis3-94e7f1-640.webp",
+   "assets/web/img/digital-entities/protesis3-94e7f1-1280.webp",
+   "assets/web/img/digital-entities/protesis3-94e7f1-2048.webp"
+  ]
+ },
+ "assets/img/xenogenesis/xeno_01_ref_fig_03_1.png": {
+  "tipo": "img",
+  "size": 3070526,
+  "mtime": 1755558809911,
+  "base": "assets/web/img/xenogenesis/xeno-01-ref-fig-03-1-849f0b",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 640,
+    "src": "assets/web/img/xenogenesis/xeno-01-ref-fig-03-1-849f0b-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 1280,
+    "src": "assets/web/img/xenogenesis/xeno-01-ref-fig-03-1-849f0b-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 2048,
+    "src": "assets/web/img/xenogenesis/xeno-01-ref-fig-03-1-849f0b-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 2048,
+  "huella": "0000011000000111000111110010011100110011001101100001101001001100",
+  "files": [
+   "assets/web/img/xenogenesis/xeno-01-ref-fig-03-1-849f0b-640.webp",
+   "assets/web/img/xenogenesis/xeno-01-ref-fig-03-1-849f0b-1280.webp",
+   "assets/web/img/xenogenesis/xeno-01-ref-fig-03-1-849f0b-2048.webp"
+  ]
+ },
+ "assets/img/xenogenesis/xeno_variations_03_1.png": {
+  "tipo": "img",
+  "size": 5939688,
+  "mtime": 1755558814624,
+  "base": "assets/web/img/xenogenesis/xeno-variations-03-1-c8bb07",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 359,
+    "src": "assets/web/img/xenogenesis/xeno-variations-03-1-c8bb07-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 717,
+    "src": "assets/web/img/xenogenesis/xeno-variations-03-1-c8bb07-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1148,
+    "src": "assets/web/img/xenogenesis/xeno-variations-03-1-c8bb07-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1148,
+  "huella": "0011001000010001100111001001110000110011001100101100100101010010",
+  "files": [
+   "assets/web/img/xenogenesis/xeno-variations-03-1-c8bb07-640.webp",
+   "assets/web/img/xenogenesis/xeno-variations-03-1-c8bb07-1280.webp",
+   "assets/web/img/xenogenesis/xeno-variations-03-1-c8bb07-2048.webp"
+  ]
+ },
+ "assets/img/xenogenesis/xeno_05_ref_fig_02.png": {
+  "tipo": "img",
+  "size": 4561347,
+  "mtime": 1789121792546,
+  "base": "assets/web/img/xenogenesis/xeno-05-ref-fig-02-7ae514",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 359,
+    "src": "assets/web/img/xenogenesis/xeno-05-ref-fig-02-7ae514-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 717,
+    "src": "assets/web/img/xenogenesis/xeno-05-ref-fig-02-7ae514-1280.webp"
+   },
+   {
+    "w": 2048,
+    "h": 1148,
+    "src": "assets/web/img/xenogenesis/xeno-05-ref-fig-02-7ae514-2048.webp"
+   }
+  ],
+  "w": 2048,
+  "h": 1148,
+  "huella": "0000111100110101011101010100010001011001000110010011100000101001",
+  "files": [
+   "assets/web/img/xenogenesis/xeno-05-ref-fig-02-7ae514-640.webp",
+   "assets/web/img/xenogenesis/xeno-05-ref-fig-02-7ae514-1280.webp",
+   "assets/web/img/xenogenesis/xeno-05-ref-fig-02-7ae514-2048.webp"
+  ]
+ },
+ "assets/img/xenogenesis/image.png": {
+  "tipo": "img",
+  "size": 2232919,
+  "mtime": 1755558795670,
+  "base": "assets/web/img/xenogenesis/image-fdaf40",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 641,
+    "src": "assets/web/img/xenogenesis/image-fdaf40-640.webp"
+   },
+   {
+    "w": 1076,
+    "h": 1078,
+    "src": "assets/web/img/xenogenesis/image-fdaf40-1076.webp"
+   }
+  ],
+  "w": 1076,
+  "h": 1078,
+  "huella": "1000111100000111000100011001110110011001111000110001001110000111",
+  "files": [
+   "assets/web/img/xenogenesis/image-fdaf40-640.webp",
+   "assets/web/img/xenogenesis/image-fdaf40-1076.webp"
+  ]
+ },
+ "assets/img/plant_spectra/whatsapp_image_2025-01-10_at_13_27_15_1.jpg": {
+  "tipo": "img",
+  "size": 137414,
+  "mtime": 1736620580000,
+  "base": "assets/web/img/plant-spectra/whatsapp-image-2025-01-10-at-13-27-15-1-4082ea",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 640,
+    "src": "assets/web/img/plant-spectra/whatsapp-image-2025-01-10-at-13-27-15-1-4082ea-640.webp"
+   },
+   {
+    "w": 1080,
+    "h": 1080,
+    "src": "assets/web/img/plant-spectra/whatsapp-image-2025-01-10-at-13-27-15-1-4082ea-1080.webp"
+   }
+  ],
+  "w": 1080,
+  "h": 1080,
+  "huella": "0001111101011111110110010110100111100001111101000111110000011110",
+  "files": [
+   "assets/web/img/plant-spectra/whatsapp-image-2025-01-10-at-13-27-15-1-4082ea-640.webp",
+   "assets/web/img/plant-spectra/whatsapp-image-2025-01-10-at-13-27-15-1-4082ea-1080.webp"
+  ]
+ },
+ "assets/img/plant_spectra/Captura de pantalla 2025-01-31 104600.png": {
+  "tipo": "img",
+  "size": 595024,
+  "mtime": 1738316761345,
+  "base": "assets/web/img/plant-spectra/captura-de-pantalla-2025-01-31-104600-ee893e",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 284,
+    "src": "assets/web/img/plant-spectra/captura-de-pantalla-2025-01-31-104600-ee893e-640.webp"
+   },
+   {
+    "w": 995,
+    "h": 442,
+    "src": "assets/web/img/plant-spectra/captura-de-pantalla-2025-01-31-104600-ee893e-995.webp"
+   }
+  ],
+  "w": 995,
+  "h": 442,
+  "huella": "1100011011000110111001111100001111100010101101011101000111100001",
+  "files": [
+   "assets/web/img/plant-spectra/captura-de-pantalla-2025-01-31-104600-ee893e-640.webp",
+   "assets/web/img/plant-spectra/captura-de-pantalla-2025-01-31-104600-ee893e-995.webp"
+  ]
+ },
+ "assets/img/plant_spectra/IMG_3249.jpg": {
+  "tipo": "img",
+  "size": 1158939,
+  "mtime": 1789124908870,
+  "base": "assets/web/img/plant-spectra/img-3249-38c4aa",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 427,
+    "src": "assets/web/img/plant-spectra/img-3249-38c4aa-640.webp"
+   },
+   {
+    "w": 1280,
+    "h": 853,
+    "src": "assets/web/img/plant-spectra/img-3249-38c4aa-1280.webp"
+   },
+   {
+    "w": 1920,
+    "h": 1280,
+    "src": "assets/web/img/plant-spectra/img-3249-38c4aa-1920.webp"
+   }
+  ],
+  "w": 1920,
+  "h": 1280,
+  "huella": "0011100100011010110110000111010001100000011001011100010111000000",
+  "files": [
+   "assets/web/img/plant-spectra/img-3249-38c4aa-640.webp",
+   "assets/web/img/plant-spectra/img-3249-38c4aa-1280.webp",
+   "assets/web/img/plant-spectra/img-3249-38c4aa-1920.webp"
+  ]
+ },
+ "assets/img/plant_spectra/WhatsApp Image 2025-01-10 at 13.27.15.jpeg": {
+  "tipo": "img",
+  "size": 123211,
+  "mtime": 1736620577000,
+  "base": "assets/web/img/plant-spectra/whatsapp-image-2025-01-10-at-13-27-15-305a6d",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 640,
+    "src": "assets/web/img/plant-spectra/whatsapp-image-2025-01-10-at-13-27-15-305a6d-640.webp"
+   },
+   {
+    "w": 1080,
+    "h": 1080,
+    "src": "assets/web/img/plant-spectra/whatsapp-image-2025-01-10-at-13-27-15-305a6d-1080.webp"
+   }
+  ],
+  "w": 1080,
+  "h": 1080,
+  "huella": "0100100001001011001010110000101100100011001000110010011100000011",
+  "files": [
+   "assets/web/img/plant-spectra/whatsapp-image-2025-01-10-at-13-27-15-305a6d-640.webp",
+   "assets/web/img/plant-spectra/whatsapp-image-2025-01-10-at-13-27-15-305a6d-1080.webp"
+  ]
+ },
+ "assets/img/dosis/captura_de_pantalla_2025-06-07_105433.png": {
+  "tipo": "img",
+  "size": 385911,
+  "mtime": 1789120133177,
+  "base": "assets/web/img/dosis/captura-de-pantalla-2025-06-07-105433-aa1c6c",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 292,
+    "src": "assets/web/img/dosis/captura-de-pantalla-2025-06-07-105433-aa1c6c-640.webp"
+   },
+   {
+    "w": 1118,
+    "h": 510,
+    "src": "assets/web/img/dosis/captura-de-pantalla-2025-06-07-105433-aa1c6c-1118.webp"
+   }
+  ],
+  "w": 1118,
+  "h": 510,
+  "huella": "1010001000100010001100100011001001101010101010101110010000110100",
+  "files": [
+   "assets/web/img/dosis/captura-de-pantalla-2025-06-07-105433-aa1c6c-640.webp",
+   "assets/web/img/dosis/captura-de-pantalla-2025-06-07-105433-aa1c6c-1118.webp"
+  ]
+ },
+ "assets/img/dosis/captura_de_pantalla_2025-06-07_105531.png": {
+  "tipo": "img",
+  "size": 385608,
+  "mtime": 1789120140471,
+  "base": "assets/web/img/dosis/captura-de-pantalla-2025-06-07-105531-907dbf",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 290,
+    "src": "assets/web/img/dosis/captura-de-pantalla-2025-06-07-105531-907dbf-640.webp"
+   },
+   {
+    "w": 1122,
+    "h": 508,
+    "src": "assets/web/img/dosis/captura-de-pantalla-2025-06-07-105531-907dbf-1122.webp"
+   }
+  ],
+  "w": 1122,
+  "h": 508,
+  "huella": "0010011101001111010001110100001001100010001110000011110000111100",
+  "files": [
+   "assets/web/img/dosis/captura-de-pantalla-2025-06-07-105531-907dbf-640.webp",
+   "assets/web/img/dosis/captura-de-pantalla-2025-06-07-105531-907dbf-1122.webp"
+  ]
+ },
+ "assets/img/dosis/Captura de pantalla 2025-05-30 123233.png": {
+  "tipo": "img",
+  "size": 364604,
+  "mtime": 1789120143723,
+  "base": "assets/web/img/dosis/captura-de-pantalla-2025-05-30-123233-f31a9e",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 272,
+    "src": "assets/web/img/dosis/captura-de-pantalla-2025-05-30-123233-f31a9e-640.webp"
+   },
+   {
+    "w": 1097,
+    "h": 467,
+    "src": "assets/web/img/dosis/captura-de-pantalla-2025-05-30-123233-f31a9e-1097.webp"
+   }
+  ],
+  "w": 1097,
+  "h": 467,
+  "huella": "1000110010001100100111101101111010011110010111100100110110100110",
+  "files": [
+   "assets/web/img/dosis/captura-de-pantalla-2025-05-30-123233-f31a9e-640.webp",
+   "assets/web/img/dosis/captura-de-pantalla-2025-05-30-123233-f31a9e-1097.webp"
+  ]
+ },
+ "assets/img/impuls/image.png": {
+  "tipo": "img",
+  "size": 845317,
+  "mtime": 1789124809437,
+  "base": "assets/web/img/live-visuals/image-8d9893",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 486,
+    "src": "assets/web/img/live-visuals/image-8d9893-640.webp"
+   },
+   {
+    "w": 1047,
+    "h": 795,
+    "src": "assets/web/img/live-visuals/image-8d9893-1047.webp"
+   }
+  ],
+  "w": 1047,
+  "h": 795,
+  "huella": "1101001011000011000110011000110110001001111100011011000100000000",
+  "files": [
+   "assets/web/img/live-visuals/image-8d9893-640.webp",
+   "assets/web/img/live-visuals/image-8d9893-1047.webp"
+  ]
+ },
+ "assets/img/impuls/impuls1.png": {
+  "tipo": "img",
+  "size": 227178,
+  "mtime": 1790946988061,
+  "base": "assets/web/img/live-visuals/impuls1-eed77d",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 181,
+    "src": "assets/web/img/live-visuals/impuls1-eed77d-640.webp"
+   },
+   {
+    "w": 896,
+    "h": 253,
+    "src": "assets/web/img/live-visuals/impuls1-eed77d-896.webp"
+   }
+  ],
+  "w": 896,
+  "h": 253,
+  "huella": "0111100100110010101100101011011100110101001111010110010110101011",
+  "files": [
+   "assets/web/img/live-visuals/impuls1-eed77d-640.webp",
+   "assets/web/img/live-visuals/impuls1-eed77d-896.webp"
+  ]
+ },
+ "assets/img/impuls/impuls2.png": {
+  "tipo": "img",
+  "size": 146274,
+  "mtime": 1790946993320,
+  "base": "assets/web/img/live-visuals/impuls2-f433ba",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 191,
+    "src": "assets/web/img/live-visuals/impuls2-f433ba-640.webp"
+   },
+   {
+    "w": 896,
+    "h": 268,
+    "src": "assets/web/img/live-visuals/impuls2-f433ba-896.webp"
+   }
+  ],
+  "w": 896,
+  "h": 268,
+  "huella": "0010000100110011001101111001111111011110100111110000101111001100",
+  "files": [
+   "assets/web/img/live-visuals/impuls2-f433ba-640.webp",
+   "assets/web/img/live-visuals/impuls2-f433ba-896.webp"
+  ]
+ },
+ "assets/img/impuls/portfoliospook9.jpg": {
+  "tipo": "img",
+  "size": 53958,
+  "mtime": 1789124816544,
+  "base": "assets/web/img/live-visuals/portfoliospook9-6095e3",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 148,
+    "src": "assets/web/img/live-visuals/portfoliospook9-6095e3-640.webp"
+   },
+   {
+    "w": 864,
+    "h": 200,
+    "src": "assets/web/img/live-visuals/portfoliospook9-6095e3-864.webp"
+   }
+  ],
+  "w": 864,
+  "h": 200,
+  "huella": "0010100001010010000101100101110110011010100100100110001010101101",
+  "files": [
+   "assets/web/img/live-visuals/portfoliospook9-6095e3-640.webp",
+   "assets/web/img/live-visuals/portfoliospook9-6095e3-864.webp"
+  ]
+ },
+ "assets/img/volver/Snapinst.app_479975627_18305904040224081_366310093825296481_n_1080.jpg": {
+  "tipo": "img",
+  "size": 108960,
+  "mtime": 1740422699250,
+  "base": "assets/web/img/volver-gazella/snapinst-app-479975627-18305904040224081-366310093825296481-n-1080-8486ce",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 360,
+    "src": "assets/web/img/volver-gazella/snapinst-app-479975627-18305904040224081-366310093825296481-n-1080-8486ce-640.webp"
+   },
+   {
+    "w": 1080,
+    "h": 607,
+    "src": "assets/web/img/volver-gazella/snapinst-app-479975627-18305904040224081-366310093825296481-n-1080-8486ce-1080.webp"
+   }
+  ],
+  "w": 1080,
+  "h": 607,
+  "huella": "0000001100100011001001110100111100010111011001110010111100010110",
+  "files": [
+   "assets/web/img/volver-gazella/snapinst-app-479975627-18305904040224081-366310093825296481-n-1080-8486ce-640.webp",
+   "assets/web/img/volver-gazella/snapinst-app-479975627-18305904040224081-366310093825296481-n-1080-8486ce-1080.webp"
+  ]
+ },
+ "assets/img/volver/Snapinst.app_472627973_18305904064224081_8739043547873047489_n_1080 - copia.jpg": {
+  "tipo": "img",
+  "size": 26251,
+  "mtime": 1740422568590,
+  "base": "assets/web/img/volver-gazella/snapinst-app-472627973-18305904064224081-8739043547873047489-n-1080-copia-55f7cf",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 360,
+    "src": "assets/web/img/volver-gazella/snapinst-app-472627973-18305904064224081-8739043547873047489-n-1080-copia-55f7cf-640.webp"
+   },
+   {
+    "w": 1080,
+    "h": 607,
+    "src": "assets/web/img/volver-gazella/snapinst-app-472627973-18305904064224081-8739043547873047489-n-1080-copia-55f7cf-1080.webp"
+   }
+  ],
+  "w": 1080,
+  "h": 607,
+  "huella": "1100011111100111111001111110011110100011101100111011001110100011",
+  "files": [
+   "assets/web/img/volver-gazella/snapinst-app-472627973-18305904064224081-8739043547873047489-n-1080-copia-55f7cf-640.webp",
+   "assets/web/img/volver-gazella/snapinst-app-472627973-18305904064224081-8739043547873047489-n-1080-copia-55f7cf-1080.webp"
+  ]
+ },
+ "assets/img/volver/Snapinst.app_472625872_18305904025224081_8509999956451774186_n_1080.jpg": {
+  "tipo": "img",
+  "size": 41210,
+  "mtime": 1740422562052,
+  "base": "assets/web/img/volver-gazella/snapinst-app-472625872-18305904025224081-8509999956451774186-n-1080-5b5a46",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 360,
+    "src": "assets/web/img/volver-gazella/snapinst-app-472625872-18305904025224081-8509999956451774186-n-1080-5b5a46-640.webp"
+   },
+   {
+    "w": 1080,
+    "h": 607,
+    "src": "assets/web/img/volver-gazella/snapinst-app-472625872-18305904025224081-8509999956451774186-n-1080-5b5a46-1080.webp"
+   }
+  ],
+  "w": 1080,
+  "h": 607,
+  "huella": "0101110101101101011001110111001100110011001111010010110100111010",
+  "files": [
+   "assets/web/img/volver-gazella/snapinst-app-472625872-18305904025224081-8509999956451774186-n-1080-5b5a46-640.webp",
+   "assets/web/img/volver-gazella/snapinst-app-472625872-18305904025224081-8509999956451774186-n-1080-5b5a46-1080.webp"
+  ]
+ },
+ "assets/img/volver/Snapinst.app_472651801_18305904079224081_4130441429592150539_n_1080 - copia.jpg": {
+  "tipo": "img",
+  "size": 30779,
+  "mtime": 1740422567069,
+  "base": "assets/web/img/volver-gazella/snapinst-app-472651801-18305904079224081-4130441429592150539-n-1080-copia-8e717d",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 360,
+    "src": "assets/web/img/volver-gazella/snapinst-app-472651801-18305904079224081-4130441429592150539-n-1080-copia-8e717d-640.webp"
+   },
+   {
+    "w": 1080,
+    "h": 607,
+    "src": "assets/web/img/volver-gazella/snapinst-app-472651801-18305904079224081-4130441429592150539-n-1080-copia-8e717d-1080.webp"
+   }
+  ],
+  "w": 1080,
+  "h": 607,
+  "huella": "0001011100100111001001010101011110010111000111110110100000101000",
+  "files": [
+   "assets/web/img/volver-gazella/snapinst-app-472651801-18305904079224081-4130441429592150539-n-1080-copia-8e717d-640.webp",
+   "assets/web/img/volver-gazella/snapinst-app-472651801-18305904079224081-4130441429592150539-n-1080-copia-8e717d-1080.webp"
+  ]
+ },
+ "assets/img/volver/Snapinst.app_472697670_18305904061224081_4325708366416177996_n_1080.jpg": {
+  "tipo": "img",
+  "size": 28649,
+  "mtime": 1740422564418,
+  "base": "assets/web/img/volver-gazella/snapinst-app-472697670-18305904061224081-4325708366416177996-n-1080-b1177b",
+  "tallas": [
+   {
+    "w": 640,
+    "h": 360,
+    "src": "assets/web/img/volver-gazella/snapinst-app-472697670-18305904061224081-4325708366416177996-n-1080-b1177b-640.webp"
+   },
+   {
+    "w": 1080,
+    "h": 607,
+    "src": "assets/web/img/volver-gazella/snapinst-app-472697670-18305904061224081-4325708366416177996-n-1080-b1177b-1080.webp"
+   }
+  ],
+  "w": 1080,
+  "h": 607,
+  "huella": "0010000111000001100000011001110100111011001111110011101100111111",
+  "files": [
+   "assets/web/img/volver-gazella/snapinst-app-472697670-18305904061224081-4325708366416177996-n-1080-b1177b-640.webp",
+   "assets/web/img/volver-gazella/snapinst-app-472697670-18305904061224081-4325708366416177996-n-1080-b1177b-1080.webp"
+  ]
+ },
+ "assets/video/lajeta_espacial_color.mp4": {
+  "tipo": "video",
+  "size": 83161497,
+  "mtime": 1790937409622,
+  "base": "assets/web/video/residencia-pluto/lajeta-espacial-color-e39bab",
+  "mp4": "assets/web/video/residencia-pluto/lajeta-espacial-color-e39bab.mp4",
+  "poster": "assets/web/video/residencia-pluto/lajeta-espacial-color-e39bab.webp",
+  "w": 720,
+  "h": 1280,
+  "files": [
+   "assets/web/video/residencia-pluto/lajeta-espacial-color-e39bab.mp4",
+   "assets/web/video/residencia-pluto/lajeta-espacial-color-e39bab.webp"
+  ]
+ },
+ "assets/video/c0012.mp4": {
+  "tipo": "video",
+  "size": 53452078,
+  "mtime": 1790928183795,
+  "base": "assets/web/video/tu-primer-millon/c0012-8654d8",
+  "mp4": "assets/web/video/tu-primer-millon/c0012-8654d8.mp4",
+  "poster": "assets/web/video/tu-primer-millon/c0012-8654d8.webp",
+  "w": 1280,
+  "h": 720,
+  "files": [
+   "assets/web/video/tu-primer-millon/c0012-8654d8.mp4",
+   "assets/web/video/tu-primer-millon/c0012-8654d8.webp"
+  ]
+ },
+ "assets/video/redpandacompress_01.mp4": {
+  "tipo": "video",
+  "size": 70239536,
+  "mtime": 1790938527988,
+  "base": "assets/web/video/xenogenesis/redpandacompress-01-10fab0",
+  "mp4": "assets/web/video/xenogenesis/redpandacompress-01-10fab0.mp4",
+  "poster": "assets/web/video/xenogenesis/redpandacompress-01-10fab0.webp",
+  "w": 1280,
+  "h": 1280,
+  "files": [
+   "assets/web/video/xenogenesis/redpandacompress-01-10fab0.mp4",
+   "assets/web/video/xenogenesis/redpandacompress-01-10fab0.webp"
+  ]
+ },
+ "assets/video/grabación de pantalla 2025-01-12 192749.mp4": {
+  "tipo": "video",
+  "size": 4026648,
+  "mtime": 1790937159505,
+  "base": "assets/web/video/plant-spectra/grabacion-de-pantalla-2025-01-12-192749-614a85",
+  "mp4": "assets/web/video/plant-spectra/grabacion-de-pantalla-2025-01-12-192749-614a85.mp4",
+  "poster": "assets/web/video/plant-spectra/grabacion-de-pantalla-2025-01-12-192749-614a85.webp",
+  "w": 1280,
+  "h": 582,
+  "files": [
+   "assets/web/video/plant-spectra/grabacion-de-pantalla-2025-01-12-192749-614a85.mp4",
+   "assets/web/video/plant-spectra/grabacion-de-pantalla-2025-01-12-192749-614a85.webp"
+  ]
+ },
+ "assets/video/video-muestra-web.mp4": {
+  "tipo": "video",
+  "size": 9020820,
+  "mtime": 1790937579745,
+  "base": "assets/web/video/plant-spectra/video-muestra-web-86543a",
+  "mp4": "assets/web/video/plant-spectra/video-muestra-web-86543a.mp4",
+  "poster": "assets/web/video/plant-spectra/video-muestra-web-86543a.webp",
+  "w": 1280,
+  "h": 576,
+  "files": [
+   "assets/web/video/plant-spectra/video-muestra-web-86543a.mp4",
+   "assets/web/video/plant-spectra/video-muestra-web-86543a.webp"
+  ]
+ },
+ "assets/video/dosis_gameplay.mp4": {
+  "tipo": "video",
+  "size": 51182343,
+  "mtime": 1790928963474,
+  "base": "assets/web/video/dosis/dosis-gameplay-507d1a",
+  "mp4": "assets/web/video/dosis/dosis-gameplay-507d1a.mp4",
+  "poster": "assets/web/video/dosis/dosis-gameplay-507d1a.webp",
+  "w": 1280,
+  "h": 720,
+  "files": [
+   "assets/web/video/dosis/dosis-gameplay-507d1a.mp4",
+   "assets/web/video/dosis/dosis-gameplay-507d1a.webp"
+  ]
+ },
+ "assets/video/reels/apreos.mp4": {
+  "tipo": "video",
+  "size": 57595854,
+  "mtime": 1741002151923,
+  "base": "assets/web/video/contenido-redes/apreos-492938",
+  "mp4": "assets/web/video/contenido-redes/apreos-492938.mp4",
+  "poster": "assets/web/video/contenido-redes/apreos-492938.webp",
+  "w": 720,
+  "h": 1280,
+  "files": [
+   "assets/web/video/contenido-redes/apreos-492938.mp4",
+   "assets/web/video/contenido-redes/apreos-492938.webp"
+  ]
+ },
+ "assets/video/reels/plutoxbucles.mp4": {
+  "tipo": "video",
+  "size": 6654794,
+  "mtime": 1791298173796,
+  "base": "assets/web/video/contenido-redes/plutoxbucles-31b7a1",
+  "mp4": "assets/web/video/contenido-redes/plutoxbucles-31b7a1.mp4",
+  "poster": "assets/web/video/contenido-redes/plutoxbucles-31b7a1.webp",
+  "w": 720,
+  "h": 1280,
+  "files": [
+   "assets/web/video/contenido-redes/plutoxbucles-31b7a1.mp4",
+   "assets/web/video/contenido-redes/plutoxbucles-31b7a1.webp"
+  ]
+ },
+ "assets/video/reels/huerta_abierta.mp4": {
+  "tipo": "video",
+  "size": 72662190,
+  "mtime": 1734009940319,
+  "base": "assets/web/video/contenido-redes/huerta-abierta-608511",
+  "mp4": "assets/web/video/contenido-redes/huerta-abierta-608511.mp4",
+  "poster": "assets/web/video/contenido-redes/huerta-abierta-608511.webp",
+  "w": 720,
+  "h": 1280,
+  "files": [
+   "assets/web/video/contenido-redes/huerta-abierta-608511.mp4",
+   "assets/web/video/contenido-redes/huerta-abierta-608511.webp"
+  ]
+ },
+ "assets/video/reels/prayerpillow.mp4": {
+  "tipo": "video",
+  "size": 16789871,
+  "mtime": 1756234497539,
+  "base": "assets/web/video/contenido-redes/prayerpillow-7907b1",
+  "mp4": "assets/web/video/contenido-redes/prayerpillow-7907b1.mp4",
+  "poster": "assets/web/video/contenido-redes/prayerpillow-7907b1.webp",
+  "w": 720,
+  "h": 1280,
+  "files": [
+   "assets/web/video/contenido-redes/prayerpillow-7907b1.mp4",
+   "assets/web/video/contenido-redes/prayerpillow-7907b1.webp"
+  ]
+ }
+}

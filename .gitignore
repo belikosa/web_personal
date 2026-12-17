@@ -1,0 +1,8 @@
+node_modules/
+
+# Originales en alta resolución: NO se suben a GitHub.
+# La web usa las copias comprimidas de assets/web/ (las genera build.js).
+# Ojo: los originales que ya estaban subidos siguen en git hasta que se quiten
+# con:  git rm -r --cached assets/img assets/video
+assets/img/
+assets/video/

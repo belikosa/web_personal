@@ -1,0 +1,12 @@
+{
+  "name": "salastuey-web",
+  "private": true,
+  "description": "Web de Sara Alastuey. `npm run build` comprime imágenes/vídeos y genera las páginas.",
+  "scripts": {
+    "build": "node build.js",
+    "build:rapido": "node build.js --sin-video"
+  },
+  "dependencies": {
+    "sharp": "^0.34.0"
+  }
+}
