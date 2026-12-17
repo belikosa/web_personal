@@ -23,6 +23,22 @@
     filtrar([...botones].some(b => b.dataset.filtro === inicial) ? inicial : 'todos');
   }
 
+  // ---------- MENÚ DEL MÓVIL: desplegable vertical a la derecha ----------
+  const cont = document.querySelector('.menu-cont');
+  if (cont) {
+    const boton = cont.querySelector('.menu-boton');
+    const abrir = si => { cont.classList.toggle('abierto', si); boton.setAttribute('aria-expanded', si); boton.querySelector('.menu-icono').textContent = si ? '✕' : '☰'; };
+    boton.addEventListener('click', () => abrir(!cont.classList.contains('abierto')));
+    cont.querySelectorAll('.menu a, .menu button').forEach(x => x.addEventListener('click', () => abrir(false)));
+    document.addEventListener('click', e => { if (!cont.contains(e.target)) abrir(false); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') abrir(false); });
+    // en la portada, el botón muestra la categoría elegida
+    const actual = cont.querySelector('.menu-actual');
+    const marcar = () => { const on = cont.querySelector('.menu .on'); actual.textContent = on && on.dataset.filtro !== 'todos' ? on.textContent : 'Categorías'; };
+    cont.querySelectorAll('[data-filtro]').forEach(x => x.addEventListener('click', marcar));
+    marcar();
+  }
+
   // ---------- VÍDEOS: solo se descargan y reproducen cuando están a la vista ----------
   const videos = document.querySelectorAll('video[data-src]');
   if ('IntersectionObserver' in window) {

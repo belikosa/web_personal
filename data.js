@@ -41,20 +41,6 @@ const secciones = [
     ]
   },
   {
-    id: "sex-is-glitching",
-    slug: "sex-is-glitching",
-    carpetas: ["assets/img/web/sexisglitching"],
-    tecnica: "HTML, CSS, JavaScript",   // herramientas (sale en la página de la pieza)
-    categoria: ["DISEÑO WEB", "INTERACTIVIDAD"],
-    subhead: "SEX IS GLITCHING<br>TRABAJO FINAL DE MÁSTER, 2026",
-    descripciones: [
-      "Archivo web interactivo de mensajes privados ordenado como un diccionario: buscador, filtros por año y por remitente, glosario de la A a la Z con columnas desplegables y entradas que enlazan unas palabras con otras.",
-      "Escrita a mano, sin plantillas ni gestores de contenido, y adaptada a escritorio y móvil.",
-      "<a href=\"https://sex-is-glitching.com\" target=\"_blank\" rel=\"noopener\">sex-is-glitching.com</a>"
-    ],
-    elementos: []
-  },
-  {
     id: "tercera-seccion",
     slug: "re-boot",
     carpetas: ["assets/img/reboot"],
@@ -146,6 +132,20 @@ const secciones = [
       { tipo: "box", texto: "PARTICIPAN ALICIA EZPELETA, <br> JAVIER TERRAZAS Y SARA ALASTUEY.", top: "190px", left: "260px" },
       { tipo: "box", texto: "FOTOGRAFÍA Y VÍDEO POR NERE.", top: "180px", left: "747px" }
     ]
+  },
+  {
+    id: "sex-is-glitching",
+    slug: "sex-is-glitching",
+    carpetas: ["assets/img/web/sexisglitching"],
+    tecnica: "HTML, CSS, JavaScript",   // herramientas (sale en la página de la pieza)
+    categoria: ["DISEÑO WEB", "INTERACTIVIDAD"],
+    subhead: "SEX IS GLITCHING<br>TRABAJO FINAL DE MÁSTER, 2026",
+    descripciones: [
+      "Sex is Glitching parte de la pregunta ¿qué pasa cuando poner el cuerpo en el sexo produce dolor, y cómo se desea desde ahí? Proponemos la xenosexualidad, la ocupación deliberada de la disidencia sexual como posición epistémica y política, una herramienta teórica que sitúa el error no en el cuerpo ni en la biografía del sujeto, sino en el sistema heterosocial que produce y regula el deseo como si fuera natural, y que solo sabe clasificar como anomalía lo que la interfiere. Entiende así el glitch, la interferencia, como una posición que se puede habitar.",
+      "Cruza el análisis de prácticas artísticas contemporáneas con un recorrido por narrativas filosóficas del deseo, en el que lo personal emerge como sustrato. Parte de la norma del deseo, traza una genealogía de la relación entre sexualidad y tecnología digital y presenta espacios digitales activistas de información sexual. La palabra es el punto donde ese sistema clasifica el cuerpo, y ampliar la definición de una categoría puede funcionar como gesto empático de deprogramación cultural.",
+      "Bajo el principio explore to research, parte del archivo propio y llega a un diccionario web navegable, <a href=\"https://sex-is-glitching.com\" target=\"_blank\" rel=\"noopener\">sex-is-glitching.com</a>, en el que cada palabra se define por el contexto en que se usó, por lo que se dijo con ella. Las conclusiones muestran que el sistema de categorías falla al asumir que el léxico predice la carga afectiva, y que el error de clasificación pide ser habitado estratégicamente."
+    ],
+    elementos: []
   },
   {
     id: "septima-seccion",

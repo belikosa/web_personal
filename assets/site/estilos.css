@@ -108,6 +108,8 @@ img, video { display: block; max-width: 100%; }
 .menu a:hover, .menu button:hover, .menu .on { text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
 .menu .on::before { content: '▶'; margin-right: 8px; font-size: 10px; }
 
+.menu-boton { display: none; }
+
 .oculto { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* ---------- PIEZAS COMUNES ---------- */
@@ -291,6 +293,21 @@ img, video { display: block; max-width: 100%; }
 }
 
 @media (max-width: 600px) {
+  /* menú de categorías: un botón a la derecha que abre los bloques en vertical */
+  .menu-cont { position: sticky; top: 0; z-index: 55; display: flex; justify-content: flex-end; background: var(--negro); }
+  .menu-boton {
+    display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    width: min(72vw, 280px); min-height: 40px; padding: 6px 14px;
+    font-family: var(--mono-barra); font-size: 12px; text-transform: uppercase;
+    background: var(--negro); color: var(--blanco); border: 0; cursor: pointer;
+  }
+  .menu-boton .menu-icono { font-size: 16px; line-height: 1; }
+  .menu-cont .menu {
+    display: none; position: absolute; top: 100%; right: 0; width: min(72vw, 280px);
+    flex-direction: column; flex-wrap: nowrap; box-shadow: -6px 8px 0 rgba(0,0,0,.18);
+  }
+  .menu-cont.abierto .menu { display: flex; }
+  .menu-cont .menu a, .menu-cont .menu button { flex: none; min-height: 44px; padding: 8px 14px; }
   .barra { flex-direction: column; position: relative; }
   .barra .a { width: 100%; }
   .barra .b .mail { display: none; }

@@ -340,9 +340,13 @@ function menu(base, lista, { enHome = false } = {}) {
   const item = (k, t) => enHome
     ? `<button type="button" data-filtro="${k}"${k === 'todos' ? ' class="on"' : ''}>${t}</button>`
     : `<a href="${inicio}${k === 'todos' ? '' : '#' + k}">${t}</a>`;
-  return `<nav class="menu" aria-label="Categorías">
+  // en el móvil el menú se pliega en un desplegable vertical a la derecha (botón .menu-boton)
+  return `<div class="menu-cont">
+<button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-cats"><span class="menu-actual">Categorías</span><span class="menu-icono" aria-hidden="true">☰</span></button>
+<nav class="menu" id="menu-cats" aria-label="Categorías">
   ${item('todos', 'Todos')}${cats.map(([k, t]) => item(k, t)).join('')}<a class="m-bio" href="${base}bio.html">Bio</a><a class="m-cv" href="${base}curriculum.html">CV</a>
 </nav>
+</div>
 `;
 }
 
