@@ -39,8 +39,8 @@ const OCULTAS_EN_TODOS = ['seccion-videoclip', 'seccion-instagram'];
 // Fondos de cada pieza. Se reparten en orden; una pieza puede fijar el suyo con  color: "rosa"
 const TEMAS = {
   azul:     { bg: "#1f35ff", ink: "#ffffff", acento: "#3dff3d", resalte: "#3dff3d", "resalte-ink": "#0b0b0b" },
-  blanco:   { bg: "#ffffff", ink: "#1f35ff", acento: "#e5209b", resalte: "#3dff3d", "resalte-ink": "#0b0b0b" },
-  rosa:     { bg: "#f0279a", ink: "#0b0b0b", acento: "#ffffff", resalte: "#ffffff", "resalte-ink": "#0b0b0b" },
+  blanco:   { bg: "#ffffff", ink: "#1f35ff", acento: "#0b0b0b", resalte: "#3dff3d", "resalte-ink": "#0b0b0b" },
+  rosa:     { bg: "#ffc6f5", ink: "#0b0b0b", acento: "#1f35ff", resalte: "#ffffff", "resalte-ink": "#0b0b0b" },
   amarillo: { bg: "#f2ee1d", ink: "#0b0b0b", acento: "#1f35ff", resalte: "#ffffff", "resalte-ink": "#0b0b0b" },
 };
 const ROTACION = ["azul", "blanco", "rosa", "amarillo"];
@@ -311,7 +311,7 @@ ${og ? `<meta property="og:image" content="${esc(og)}">\n` : ''}<meta name="them
 <link rel="icon" type="image/gif" href="${base}assets/icon/corazon.gif">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300..700;1,300..700&display=swap">
 <link rel="stylesheet" href="${base}assets/site/estilos.css?v=${VERSION}">
 </head>
 <body>
