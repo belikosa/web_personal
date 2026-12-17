@@ -3,7 +3,7 @@ const web = {
   // Texto de presentación: no se ve en la web, es la descripción que muestran Google y las redes al compartir el enlace
   presentacion: "¡Hola! Soy Sara y soy artista licenciada en Bellas Artes y Artes Multimedia, es decir, que hago escenografía, videoarte y esculturas pero con muchos cables. Me gusta buscar los portales entre el mundo físico y el digital e invitar a reflexionar los límites y tensiones entre la vida cotidiana y la tecnología.",
   // Barra rosa de arriba: tu último proyecto. Bórralo (texto: "") para que no salga.
-  ahora: { texto: "Veo veo, ¿qué ves?", enlace: "proyectos/veo-veo.html" }
+  ahora: { texto: "Sex is Glitching", enlace: "proyectos/sex-is-glitching.html" }
 };
 
 const secciones = [
@@ -39,6 +39,20 @@ const secciones = [
       { tipo: "elipse", texto: "ALI Y SARA.", top: "280px", left: "500px" },
       { tipo: "box", texto: "FOTOGRAFÍA POR NACHO ERRANDO <br> Y JESUS PONCE.", top: "400px", right: "750px" }
     ]
+  },
+  {
+    id: "sex-is-glitching",
+    slug: "sex-is-glitching",
+    carpetas: ["assets/img/web/sexisglitching"],
+    tecnica: "HTML, CSS, JavaScript",   // herramientas (sale en la página de la pieza)
+    categoria: ["DISEÑO WEB", "INTERACTIVIDAD"],
+    subhead: "SEX IS GLITCHING<br>TRABAJO FINAL DE MÁSTER, 2026",
+    descripciones: [
+      "Archivo web interactivo de mensajes privados ordenado como un diccionario: buscador, filtros por año y por remitente, glosario de la A a la Z con columnas desplegables y entradas que enlazan unas palabras con otras.",
+      "Escrita a mano, sin plantillas ni gestores de contenido, y adaptada a escritorio y móvil.",
+      "<a href=\"https://sex-is-glitching.com\" target=\"_blank\" rel=\"noopener\">sex-is-glitching.com</a>"
+    ],
+    elementos: []
   },
   {
     id: "tercera-seccion",
@@ -295,5 +309,32 @@ const secciones = [
       {tipo: "video", src: "assets/video/reels/prayerpillow.mp4", top: "0px", left: "50vw", width: "250px", link: "https://www.instagram.com/p/DN5K3kkDWZV/", alt: "Ver publicación en Instagram"}
 
     ]
+  },
+  {
+    id: "web-la-jeta",
+    slug: "web-la-jeta",
+    carpetas: ["assets/img/web/lajeta"],
+    tecnica: "HTML, CSS, JavaScript",   // herramientas (sale en la página de la pieza)
+    categoria: ["DISEÑO WEB"],
+    subhead: "LA JETA · LAJETA.COM<br>DISEÑO WEB",
+    descripciones: [
+      "Web del colectivo artístico La Jeta. Proyectos filtrables por categoría (instalación, vídeo, interactividad, exposiciones), con el contenido cargado desde un archivo de datos y una identidad tipográfica propia.",
+      "Cada proyecto incluye texto, galería de fotos y créditos. Al cambiar de filtro, la página muestra solo los proyectos de esa categoría sin recargar.",
+      "<a href=\"https://lajeta.com\" target=\"_blank\" rel=\"noopener\">lajeta.com</a>"
+    ],
+    elementos: []
+  },
+  {
+    id: "web-sabrina-atanasiu",
+    slug: "sabrina-atanasiu",
+    carpetas: ["assets/img/web/sabrina"],
+    tecnica: "HTML, CSS, JavaScript",   // herramientas (sale en la página de la pieza)
+    categoria: ["DISEÑO WEB"],
+    subhead: "SABRINA ATANASIU<br>PORTFOLIO DE ILUSTRACIÓN · POR PUBLICAR",
+    descripciones: [
+      "Portfolio para una ilustradora de Barcelona, en catalán. Estética de cartel: bandas de color plano, etiquetas tipográficas, cinta animada y menú lateral plegable.",
+      "Galerías de ilustración y cartelería con visor de imágenes a pantalla completa, adaptadas a escritorio y móvil."
+    ],
+    elementos: []
   }
 ];
