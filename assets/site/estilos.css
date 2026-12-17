@@ -222,9 +222,21 @@ img, video { display: block; max-width: 100%; }
 .bio-bloque + .bio-bloque { border-top: 1.5px solid currentColor; }
 
 .cv { padding: 0 var(--margen) 80px; }
-.cv .nav-categorias-cv { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0 0 30px; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
-.cv .nav-categorias-cv button { font: inherit; color: inherit; background: none; border: 0; opacity: .62; }
-.cv .nav-categorias-cv button:hover, .cv .nav-categorias-cv button.active { opacity: 1; font-weight: 700; text-decoration: underline; }
+/* filtro del CV: bloques de color como el menú de arriba, solo azul, blanco y verde */
+.cv .nav-categorias-cv {
+  display: flex; flex-wrap: wrap; margin: 0 calc(-1 * var(--margen)) 40px;
+  font-family: var(--mono-barra); font-size: 12px; text-transform: uppercase;
+}
+.cv .nav-categorias-cv button {
+  flex: 1 1 auto; display: flex; align-items: center; min-height: 30px; padding: 5px 12px;
+  font: inherit; text-transform: inherit; text-align: left; border: 0; cursor: pointer;
+  background: var(--c-bg); color: var(--c-ink);
+}
+.cv .nav-categorias-cv button:nth-child(3n+1) { --c-bg: var(--blanco); --c-ink: var(--azul); }
+.cv .nav-categorias-cv button:nth-child(3n+2) { --c-bg: var(--verde);  --c-ink: var(--negro); }
+.cv .nav-categorias-cv button:nth-child(3n)   { --c-bg: var(--azul);   --c-ink: var(--blanco); box-shadow: inset 0 -1px 0 rgba(255,255,255,.5); }
+.cv .nav-categorias-cv button:hover, .cv .nav-categorias-cv button.active { text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
+.cv .nav-categorias-cv button.active::before { content: "▶"; margin-right: 8px; font-size: 10px; }
 .cv #curriculum, .cv .row, .cv .column { all: unset; display: block; }
 .cv .masonry-grid { columns: 2 420px; column-gap: 50px; font-size: 13px !important; line-height: 1.6 !important; }
 .cv .grid-item { break-inside: avoid; margin-bottom: 26px; }

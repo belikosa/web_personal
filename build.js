@@ -323,7 +323,7 @@ function barra(base, actual) {
   const inicio = base || './';
   const cur = k => (k === actual ? ' aria-current="page"' : '');
   const ahora = WEB.ahora && WEB.ahora.texto
-    ? `<span aria-hidden="true">▶</span><a class="ahora" href="${WEB.ahora.enlace ? base + esc(WEB.ahora.enlace) : '#'}">Ahora: ${esc(WEB.ahora.texto)}</a>`
+    ? `<span aria-hidden="true">▶</span><a class="ahora" href="${WEB.ahora.enlace ? base + esc(WEB.ahora.enlace) : '#'}">Último proyecto: ${esc(WEB.ahora.texto)}</a>`
     : '';
   return `<header class="barra">
   <div class="a"><a href="${inicio}">Sara Alastuey</a><nav aria-label="Secciones"><a href="${inicio}"${cur('trabajos')}>Trabajos</a><a href="${base}bio.html"${cur('bio')}>Bio</a><a href="${base}curriculum.html"${cur('cv')}>CV</a></nav></div>
@@ -409,7 +409,7 @@ function ficha(p, base, { navSup = '', nivel = 'h1', num = '' } = {}) {
       ${resto.map(d => `<p>${d}</p>`).join('\n      ')}
     </div>
     <aside class="lado">
-      ${p.tecnica ? `<h2>Hardware / Software</h2><p style="margin-bottom:26px">${esc(p.tecnica)}</p>` : ''}
+      ${p.tecnica ? `<h2>Herramientas</h2><p style="margin-bottom:26px">${esc(p.tecnica)}</p>` : ''}
       ${creditos.length ? `<h2>Créditos</h2><ol class="creditos">${creditos.map(c => `<li>${sinHtml(c)}</li>`).join('')}</ol>` : ''}
       ${etiquetas.map(e => `<span class="etiqueta">${sinHtml(e)}</span>`).join(' ')}
     </aside>
@@ -485,11 +485,8 @@ function paginaCV(lista) {
   return head({ titulo: 'CV — Sara Alastuey', desc: 'Currículum de Sara Alastuey: experiencia, formación, exposiciones, reconocimientos, artículos y charlas.', base, og: '' }) +
     barra(base, 'cv') + menu(base, lista) +
     `<main class="tema" style="${estiloTema(TEMAS.azul)}">
-  <header class="ficha">
-    <h1 class="titular">Currículum</h1>
-    <p class="meta marca">Experiencia · Formación · Exposiciones · Reconocimientos · Charlas</p>
-  </header>
-  <section class="cv" style="padding-top:30px">
+  <h1 class="oculto">Currículum de Sara Alastuey</h1>
+  <section class="cv">
 ${cv}
   </section>
 </main>

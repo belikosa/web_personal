@@ -1575,37 +1575,6 @@
    "assets/web/img/tu-primer-millon/2-7f7e92-2048.webp"
   ]
  },
- "assets/img/tuprimermillon/5.jpg": {
-  "tipo": "img",
-  "size": 11964520,
-  "mtime": 1775071988000,
-  "base": "assets/web/img/tu-primer-millon/5-3b0955",
-  "tallas": [
-   {
-    "w": 640,
-    "h": 960,
-    "src": "assets/web/img/tu-primer-millon/5-3b0955-640.webp"
-   },
-   {
-    "w": 1280,
-    "h": 1920,
-    "src": "assets/web/img/tu-primer-millon/5-3b0955-1280.webp"
-   },
-   {
-    "w": 2048,
-    "h": 3072,
-    "src": "assets/web/img/tu-primer-millon/5-3b0955-2048.webp"
-   }
-  ],
-  "w": 2048,
-  "h": 3072,
-  "huella": "0011111100111111001101111100100111001000001111100001111000111110",
-  "files": [
-   "assets/web/img/tu-primer-millon/5-3b0955-640.webp",
-   "assets/web/img/tu-primer-millon/5-3b0955-1280.webp",
-   "assets/web/img/tu-primer-millon/5-3b0955-2048.webp"
-  ]
- },
  "assets/img/tuprimermillon/6.jpg": {
   "tipo": "img",
   "size": 9255474,
@@ -1637,37 +1606,6 @@
    "assets/web/img/tu-primer-millon/6-a10b2d-2048.webp"
   ]
  },
- "assets/img/tuprimermillon/7.jpg": {
-  "tipo": "img",
-  "size": 14044096,
-  "mtime": 1775071988000,
-  "base": "assets/web/img/tu-primer-millon/7-4f84db",
-  "tallas": [
-   {
-    "w": 640,
-    "h": 427,
-    "src": "assets/web/img/tu-primer-millon/7-4f84db-640.webp"
-   },
-   {
-    "w": 1280,
-    "h": 853,
-    "src": "assets/web/img/tu-primer-millon/7-4f84db-1280.webp"
-   },
-   {
-    "w": 2048,
-    "h": 1365,
-    "src": "assets/web/img/tu-primer-millon/7-4f84db-2048.webp"
-   }
-  ],
-  "w": 2048,
-  "h": 1365,
-  "huella": "1111100011011000110110001100100011001100110011001000111000010111",
-  "files": [
-   "assets/web/img/tu-primer-millon/7-4f84db-640.webp",
-   "assets/web/img/tu-primer-millon/7-4f84db-1280.webp",
-   "assets/web/img/tu-primer-millon/7-4f84db-2048.webp"
-  ]
- },
  "assets/img/tuprimermillon/8.jpg": {
   "tipo": "img",
   "size": 11746817,
@@ -1697,68 +1635,6 @@
    "assets/web/img/tu-primer-millon/8-52acce-640.webp",
    "assets/web/img/tu-primer-millon/8-52acce-1280.webp",
    "assets/web/img/tu-primer-millon/8-52acce-2048.webp"
-  ]
- },
- "assets/img/tuprimermillon/9.jpg": {
-  "tipo": "img",
-  "size": 11560551,
-  "mtime": 1775071988000,
-  "base": "assets/web/img/tu-primer-millon/9-4af8b9",
-  "tallas": [
-   {
-    "w": 640,
-    "h": 427,
-    "src": "assets/web/img/tu-primer-millon/9-4af8b9-640.webp"
-   },
-   {
-    "w": 1280,
-    "h": 853,
-    "src": "assets/web/img/tu-primer-millon/9-4af8b9-1280.webp"
-   },
-   {
-    "w": 2048,
-    "h": 1365,
-    "src": "assets/web/img/tu-primer-millon/9-4af8b9-2048.webp"
-   }
-  ],
-  "w": 2048,
-  "h": 1365,
-  "huella": "0010101000101010101010101100110011001110000011110100110100001111",
-  "files": [
-   "assets/web/img/tu-primer-millon/9-4af8b9-640.webp",
-   "assets/web/img/tu-primer-millon/9-4af8b9-1280.webp",
-   "assets/web/img/tu-primer-millon/9-4af8b9-2048.webp"
-  ]
- },
- "assets/img/tuprimermillon/10.jpg": {
-  "tipo": "img",
-  "size": 14399327,
-  "mtime": 1775071988000,
-  "base": "assets/web/img/tu-primer-millon/10-2dd057",
-  "tallas": [
-   {
-    "w": 640,
-    "h": 427,
-    "src": "assets/web/img/tu-primer-millon/10-2dd057-640.webp"
-   },
-   {
-    "w": 1280,
-    "h": 853,
-    "src": "assets/web/img/tu-primer-millon/10-2dd057-1280.webp"
-   },
-   {
-    "w": 2048,
-    "h": 1365,
-    "src": "assets/web/img/tu-primer-millon/10-2dd057-2048.webp"
-   }
-  ],
-  "w": 2048,
-  "h": 1365,
-  "huella": "1101111000011010011000110110100101001101011011010110110000110000",
-  "files": [
-   "assets/web/img/tu-primer-millon/10-2dd057-640.webp",
-   "assets/web/img/tu-primer-millon/10-2dd057-1280.webp",
-   "assets/web/img/tu-primer-millon/10-2dd057-2048.webp"
   ]
  },
  "assets/img/tuprimermillon/11.jpg": {
@@ -1854,37 +1730,6 @@
    "assets/web/img/tu-primer-millon/14-207309-2048.webp"
   ]
  },
- "assets/img/tuprimermillon/15.jpg": {
-  "tipo": "img",
-  "size": 10395040,
-  "mtime": 1775071988000,
-  "base": "assets/web/img/tu-primer-millon/15-ab1906",
-  "tallas": [
-   {
-    "w": 640,
-    "h": 961,
-    "src": "assets/web/img/tu-primer-millon/15-ab1906-640.webp"
-   },
-   {
-    "w": 1280,
-    "h": 1920,
-    "src": "assets/web/img/tu-primer-millon/15-ab1906-1280.webp"
-   },
-   {
-    "w": 2048,
-    "h": 3073,
-    "src": "assets/web/img/tu-primer-millon/15-ab1906-2048.webp"
-   }
-  ],
-  "w": 2048,
-  "h": 3073,
-  "huella": "0011111100111011001101110010011100110111001101110111001101110011",
-  "files": [
-   "assets/web/img/tu-primer-millon/15-ab1906-640.webp",
-   "assets/web/img/tu-primer-millon/15-ab1906-1280.webp",
-   "assets/web/img/tu-primer-millon/15-ab1906-2048.webp"
-  ]
- },
  "assets/img/tuprimermillon/16.jpg": {
   "tipo": "img",
   "size": 8525716,
@@ -1976,68 +1821,6 @@
    "assets/web/img/tu-primer-millon/18-28b11a-640.webp",
    "assets/web/img/tu-primer-millon/18-28b11a-1280.webp",
    "assets/web/img/tu-primer-millon/18-28b11a-2048.webp"
-  ]
- },
- "assets/img/tuprimermillon/19.jpg": {
-  "tipo": "img",
-  "size": 10500981,
-  "mtime": 1775071988000,
-  "base": "assets/web/img/tu-primer-millon/19-abf8c0",
-  "tallas": [
-   {
-    "w": 640,
-    "h": 961,
-    "src": "assets/web/img/tu-primer-millon/19-abf8c0-640.webp"
-   },
-   {
-    "w": 1280,
-    "h": 1920,
-    "src": "assets/web/img/tu-primer-millon/19-abf8c0-1280.webp"
-   },
-   {
-    "w": 2048,
-    "h": 3072,
-    "src": "assets/web/img/tu-primer-millon/19-abf8c0-2048.webp"
-   }
-  ],
-  "w": 2048,
-  "h": 3072,
-  "huella": "0111110001111100011110000100100101000100010000100000010001000001",
-  "files": [
-   "assets/web/img/tu-primer-millon/19-abf8c0-640.webp",
-   "assets/web/img/tu-primer-millon/19-abf8c0-1280.webp",
-   "assets/web/img/tu-primer-millon/19-abf8c0-2048.webp"
-  ]
- },
- "assets/img/tuprimermillon/20.jpg": {
-  "tipo": "img",
-  "size": 9505195,
-  "mtime": 1775071988000,
-  "base": "assets/web/img/tu-primer-millon/20-898710",
-  "tallas": [
-   {
-    "w": 640,
-    "h": 426,
-    "src": "assets/web/img/tu-primer-millon/20-898710-640.webp"
-   },
-   {
-    "w": 1280,
-    "h": 853,
-    "src": "assets/web/img/tu-primer-millon/20-898710-1280.webp"
-   },
-   {
-    "w": 2048,
-    "h": 1365,
-    "src": "assets/web/img/tu-primer-millon/20-898710-2048.webp"
-   }
-  ],
-  "w": 2048,
-  "h": 1365,
-  "huella": "0011100100111001001110010011100100001001001010010010010100100101",
-  "files": [
-   "assets/web/img/tu-primer-millon/20-898710-640.webp",
-   "assets/web/img/tu-primer-millon/20-898710-1280.webp",
-   "assets/web/img/tu-primer-millon/20-898710-2048.webp"
   ]
  },
  "assets/img/digital_entities/data_drievn_dialogs2.jpg": {

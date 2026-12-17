@@ -2,8 +2,8 @@
 const web = {
   // Texto de presentación: no se ve en la web, es la descripción que muestran Google y las redes al compartir el enlace
   presentacion: "¡Hola! Soy Sara y soy artista licenciada en Bellas Artes y Artes Multimedia, es decir, que hago escenografía, videoarte y esculturas pero con muchos cables. Me gusta buscar los portales entre el mundo físico y el digital e invitar a reflexionar los límites y tensiones entre la vida cotidiana y la tecnología.",
-  // Barra rosa de arriba: lo que tengas en marcha ahora. Bórralo (texto: "") para que no salga.
-  ahora: { texto: "Tu primer millón — Fantastik Lab, Valencia", enlace: "proyectos/tu-primer-millon.html" }
+  // Barra rosa de arriba: tu último proyecto. Bórralo (texto: "") para que no salga.
+  ahora: { texto: "Veo veo, ¿qué ves?", enlace: "proyectos/veo-veo.html" }
 };
 
 const secciones = [
@@ -49,7 +49,7 @@ const secciones = [
     slug: "re-boot",
     carpetas: ["assets/img/reboot"],
 
-    tecnica: "Reproductores de DVD portátiles, consolas, proyección y sonido",   // hardware / software (sale en la página de la pieza)
+    tecnica: "Reproductores de DVD portátiles, consolas, proyección y sonido",   // herramientas (sale en la página de la pieza)
     categoria: "INSTALACION",
     subhead: "RE-BOOT<br> 2025",
     descripciones:[
@@ -71,7 +71,7 @@ const secciones = [
     slug: "veo-veo",
     carpetas: ["assets/img/veoveo"],
 
-    tecnica: "Cámaras de videovigilancia, transmisión de imagen por Internet",   // hardware / software (sale en la página de la pieza)
+    tecnica: "Cámaras de videovigilancia, transmisión de imagen por Internet",   // herramientas (sale en la página de la pieza)
     categoria: ["INSTALACION", "INTERACTIVIDAD"],
     subhead: "VEO VEO, ¿QUÉ VES?<br> OBRA GANADORA CERTAMEN PAM!26, 2026",
     descripciones: [
@@ -94,7 +94,7 @@ const secciones = [
     slug: "residencia-pluto",
     carpetas: ["assets/img/herrando_pluto"],
 
-    tecnica: "",   // hardware / software (sale en la página de la pieza)
+    tecnica: "",   // herramientas (sale en la página de la pieza)
     categoria: "INSTALACION",
     subhead: "RESIDENCIA ARTÍSTICA ESPACIAL<br> ESPACIO INDEPENDIENTE PLUTO, 2024",
     descripciones: [
@@ -116,9 +116,10 @@ const secciones = [
     slug: "tu-primer-millon",
     carpetas: ["assets/img/tuprimermillon"],
 
-    excluir: ["DSC*"],   // fotos de la carpeta que NO salen (* = cualquier cosa, ? = un carácter)
+    // solo las fotos publicadas en Instagram (@la.jeta): fuera las de la inauguración (DSC*) y las que no se publicaron
+    excluir: ["DSC*", "5.jpg", "7.jpg", "9.jpg", "10.jpg", "15.jpg", "19.jpg", "20.jpg"],   // (* = cualquier cosa, ? = un carácter)
 
-    tecnica: "",   // hardware / software (sale en la página de la pieza)
+    tecnica: "",   // herramientas (sale en la página de la pieza)
     categoria: "EXPOSICIONES",
     subhead: "TU PRIMER MILLÓN<br> EXPOSICIÓN EN FANTASTIK LAB, 2026",
     descripciones: [
@@ -143,7 +144,7 @@ const secciones = [
 
     excluir: ["Inaguracion?.jpg"],   // fotos de la carpeta que NO salen (* = cualquier cosa, ? = un carácter)
 
-    tecnica: "",   // hardware / software (sale en la página de la pieza)
+    tecnica: "",   // herramientas (sale en la página de la pieza)
     categoria: "EXPOSICIONES",
     subhead: "DIGITAL ENTITIES<br> EXPOSICIÓNN EN FANTASTIK LAB, 2024",
     descripciones: [
@@ -165,7 +166,7 @@ const secciones = [
     slug: "xenogenesis",
     carpetas: ["assets/img/xenogenesis"],
 
-    tecnica: "Blender, TouchDesigner, Midjourney, Magnific, Runway",   // hardware / software (sale en la página de la pieza)
+    tecnica: "Blender, TouchDesigner, Midjourney, Magnific, Runway",   // herramientas (sale en la página de la pieza)
     categoria: "VIDEO", 
     subhead: "XENOGENESIS<br> IMÁGENES GENERATIVAS CON INTELIGENCIA ARTIFICIAL, 2025",
     descripciones: [
@@ -191,7 +192,7 @@ const secciones = [
     slug: "plant-spectra",
     carpetas: ["assets/img/plant_spectra"],
 
-    tecnica: "Sensores, hidroponía automatizada, visualización de datos web",   // hardware / software (sale en la página de la pieza)
+    tecnica: "Sensores, hidroponía automatizada, visualización de datos web",   // herramientas (sale en la página de la pieza)
     categoria: "INTERACTIVIDAD",
     subhead: "PANT SPECTRA <br> SISTEMA AUTOMATIZADO DE HIDROPONÍA Y VISUALIZACIÓN DE DATOS, 2025",
     descripciones: [
@@ -212,7 +213,7 @@ const secciones = [
     slug: "dosis",
     carpetas: ["assets/img/dosis"],
 
-    tecnica: "Unity, CDJ-200",   // hardware / software (sale en la página de la pieza)
+    tecnica: "Unity, CDJ-200",   // herramientas (sale en la página de la pieza)
     categoria: "INTERACTIVIDAD",
     subhead: "DOSIS <br> VIDEOJUEGO, 2025",
     descripciones: [
@@ -235,7 +236,7 @@ const secciones = [
     slug: "live-visuals",
     carpetas: ["assets/img/impuls"],
 
-    tecnica: "Stable Diffusion, TouchDesigner",   // hardware / software (sale en la página de la pieza)
+    tecnica: "Stable Diffusion, TouchDesigner",   // herramientas (sale en la página de la pieza)
     categoria: ["VIDEO", "CONTENIDO PARA TERCEROS"],
     subhead: "LIVE VISUALS GENERATIVOS<br> 2025",
     descripciones: [
@@ -254,7 +255,7 @@ const secciones = [
     slug: "volver-gazella",
     carpetas: ["assets/img/volver"],
 
-    tecnica: "",   // hardware / software (sale en la página de la pieza)
+    tecnica: "",   // herramientas (sale en la página de la pieza)
     categoria: ["CONTENIDO PARA TERCEROS", "VIDEO"],
     subhead: "VOLVER - GAZELLA<br>VIDEOCLIP, 2025",
     descripciones: [
@@ -279,7 +280,7 @@ const secciones = [
     slug: "contenido-redes",
     carpetas: [],
 
-    tecnica: "",   // hardware / software (sale en la página de la pieza)
+    tecnica: "",   // herramientas (sale en la página de la pieza)
     categoria: ["CONTENIDO PARA TERCEROS"],
     subhead: "CONTENIDO PARA REDES<br>2025",
     descripciones: [
