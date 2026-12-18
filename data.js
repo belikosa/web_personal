@@ -3,7 +3,12 @@ const web = {
   // Texto de presentación: no se ve en la web, es la descripción que muestran Google y las redes al compartir el enlace
   presentacion: "¡Hola! Soy Sara y soy artista licenciada en Bellas Artes y Artes Multimedia, es decir, que hago escenografía, videoarte y esculturas pero con muchos cables. Me gusta buscar los portales entre el mundo físico y el digital e invitar a reflexionar los límites y tensiones entre la vida cotidiana y la tecnología.",
   // Barra rosa de arriba: tu último proyecto. Bórralo (texto: "") para que no salga.
-  ahora: { texto: "Diseño web para la ilustradora Sabrina Atanasiu", enlace: "proyectos/sabrina-atanasiu.html" }
+  ahora: { texto: "Diseño web para la ilustradora Sabrina Atanasiu", enlace: "./#diseno-web" },
+  // Orden de las piezas dentro de una categoría (las que no estén en la lista van detrás, en su orden normal)
+  orden: {
+    "diseno-web": ["sabrina-atanasiu", "web-la-jeta", "sex-is-glitching"],
+    "contenido-para-terceros": ["volver-gazella", "sabrina-atanasiu", "contenido-redes", "live-visuals"]
+  }
 };
 
 const secciones = [
@@ -12,11 +17,11 @@ const secciones = [
     slug: "statement",
     carpetas: [],
     categoria: "BIO",
-    subhead: "STATEMENT",
+    subhead: "SOBRE MÍ",
     descripciones: [
-        "Sara Alastuey (Zaragoza, 2001) es artista visual e investigadora en nuevas materialidades y medios digitales. Graduada en Bellas Artes con un Máster en Artes Visuales y Multimedia por la UPV, ha realizado una estancia de investigación artística en la Bauhaus. Desde 2020 codirige el colectivo La Jeta, enfocado en prácticas colaborativas y experimentación tecnológica abierta.",
-        "Su trabajo entrelaza arte, tecnología y biología para crear instalaciones inmersivas e interactivas. Mediante sensores, electrónica (Arduino, MIDI) y software visual (TouchDesigner, Unity), diseña entornos sensibles que responden al espectador conectando materiales orgánicos y sintéticos.", 
-        "A través de ecosistemas especulativos inspirados en la ciencia ficción, Alastuey explora relaciones horizontales entre organismos, máquinas y cuerpos híbridos, trasladando esta sensibilidad adaptativa tanto al ámbito expositivo como al comercial."
+        "¡Hola! Soy Sara Alastuey (Zaragoza, 2001), artista visual e investigadora en nuevas materialidades y medios digitales. Estudié Bellas Artes y el Máster en Artes Visuales y Multimedia en la UPV, y pasé una estancia de investigación artística en la Bauhaus. Desde 2020 codirijo con Alicia Ezpeleta La Jeta, un colectivo en el que nos gusta trabajar en grupo y trastear con la tecnología sin miedo.",
+        "En mi trabajo mezclo arte, tecnología y biología para crear instalaciones inmersivas e interactivas. Con sensores, electrónica (Arduino, MIDI) y software visual (TouchDesigner, Unity) monto entornos que reaccionan a quien los visita y que conectan materiales orgánicos con otros sintéticos.",
+        "Me inspira la ciencia ficción: me imagino ecosistemas especulativos donde organismos, máquinas y cuerpos híbridos se relacionan de tú a tú. Esa forma de mirar me la llevo tanto a las exposiciones como a los encargos comerciales."
     ],
     elementos: [
         { tipo: "box", texto: "FOTOGRAFÍA POR JULIA G. ARTERO. SOLDANDO CABLES EN EL SALÓN DE CASA.", top: "390px", left: "25vw" },
@@ -315,7 +320,7 @@ const secciones = [
     slug: "web-la-jeta",
     carpetas: ["assets/img/web/lajeta"],
     tecnica: "HTML, CSS, JavaScript",   // herramientas (sale en la página de la pieza)
-    categoria: ["CONTENIDO PARA TERCEROS", "DISEÑO WEB"],
+    categoria: ["DISEÑO WEB"],
     enTodos: false,   // no sale en "Todos", solo en sus categorías
     subhead: "LA JETA · LAJETA.COM<br>DISEÑO WEB",
     descripciones: [

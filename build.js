@@ -42,7 +42,15 @@ const TEMAS = {
   blanco:   { bg: "#ffffff", ink: "#1f35ff", acento: "#0b0b0b", resalte: "#3dff3d", "resalte-ink": "#0b0b0b" },
   rosa:     { bg: "#ffc6f5", ink: "#0b0b0b", acento: "#1f35ff", resalte: "#ffffff", "resalte-ink": "#0b0b0b" },
   amarillo: { bg: "#f2ee1d", ink: "#0b0b0b", acento: "#1f35ff", resalte: "#ffffff", "resalte-ink": "#0b0b0b" },
+  verde:    { bg: "#3dff3d", ink: "#0b0b0b", acento: "#1f35ff", resalte: "#ffffff", "resalte-ink": "#0b0b0b" },
 };
+// Al filtrar, la primera pieza toma el color de su categoría en el menú (como si se "abriera")
+const TEMA_CATEGORIA = {
+  exposiciones: "amarillo", instalacion: "azul", video: "rosa", interactividad: "verde",
+  "contenido-para-terceros": "amarillo", "diseno-web": "rosa",
+};
+// En estas categorías cada pieza enseña una sola foto grande y al pulsarla se abre su galería
+const CATS_GALERIA = ["diseno-web", "contenido-para-terceros"];
 const ROTACION = ["azul", "blanco", "rosa", "amarillo"];
 
 const CATEGORIAS = [
@@ -327,7 +335,7 @@ function barra(base, actual) {
     ? `<span aria-hidden="true">▶</span><a class="ahora" href="${WEB.ahora.enlace ? base + esc(WEB.ahora.enlace) : '#'}">Último proyecto: ${esc(WEB.ahora.texto)}</a>`
     : '';
   return `<header class="barra">
-  <div class="a"><a href="${inicio}">Sara Alastuey</a><nav aria-label="Secciones"><a href="${inicio}"${cur('trabajos')}>Trabajos</a><a href="${base}bio.html"${cur('bio')}>Bio</a><a href="${base}curriculum.html"${cur('cv')}>CV</a></nav></div>
+  <div class="a"><a href="${inicio}">Sara Alastuey</a><nav aria-label="Secciones"><a href="${inicio}"${cur('trabajos')}>Trabajos</a><a href="${base}bio.html"${cur('bio')}>Sobre mí</a><a href="${base}curriculum.html"${cur('cv')}>CV</a></nav></div>
   <div class="b">${ahora}<a class="mail" href="mailto:salastueysahun@gmail.com">salastueysahun@gmail.com</a></div>
 </header>
 `;
@@ -338,13 +346,13 @@ function menu(base, lista, { enHome = false } = {}) {
   const inicio = base || './';
   const cats = CATEGORIAS.filter(([k]) => lista.some(p => p.cats.includes(k)));
   const item = (k, t) => enHome
-    ? `<button type="button" class="m-${k}${k === 'todos' ? ' on' : ''}" data-filtro="${k}">${t}</button>`
+    ? `<button type="button" class="m-${k}${k === 'todos' ? ' on' : ''}" data-filtro="${k}"${TEMA_CATEGORIA[k] ? ` data-tema="${TEMA_CATEGORIA[k]}"` : ''}>${t}</button>`
     : `<a class="m-${k}" href="${inicio}${k === 'todos' ? '' : '#' + k}">${t}</a>`;
   // en el móvil el menú se pliega en un desplegable vertical a la derecha (botón .menu-boton)
   return `<div class="menu-cont">
 <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-cats"><span class="menu-actual">Categorías</span><span class="menu-icono" aria-hidden="true">☰</span></button>
 <nav class="menu" id="menu-cats" aria-label="Categorías">
-  ${item('todos', 'Todos')}${cats.map(([k, t]) => item(k, t)).join('')}<a class="m-bio" href="${base}bio.html">Bio</a><a class="m-cv" href="${base}curriculum.html">CV</a>
+  ${item('todos', 'Todos')}${cats.map(([k, t]) => item(k, t)).join('')}<a class="m-bio" href="${base}bio.html">Sobre mí</a><a class="m-cv" href="${base}curriculum.html">CV</a>
 </nav>
 </div>
 `;
@@ -385,6 +393,28 @@ function mosaico(p, n, base, href) {
   }).join('\n      ');
 }
 
+// Diseño web y Para terceros: una sola foto grande que abre la galería
+function fotoGrande(p, base, href) {
+  const it = conImagen(p.datos.media)[0];
+  if (!it) return '';
+  const r = it.tipo === 'externa' ? 16 / 9 : proporcion(it);
+  const ancho = Math.min(100, 100 / PLIEGO * r), alto = ancho / r * PLIEGO;
+  const r2 = x => Math.round(x * 100) / 100;
+  return `<figure class="grande" style="left:${r2((100 - ancho) / 2)}%;top:${r2((100 - alto) / 2)}%;width:${r2(ancho)}%"><a href="${href}" data-abre="${p.slug}" aria-label="Ver la galería de ${esc(p.titulo)}">${miniatura(it, base, { sizes: '(max-width: 600px) 100vw, 55vw', alt: p.titulo })}<span class="n">${p.n}-1</span></a></figure>`;
+}
+
+// Lo que enseña el visor al abrir la galería de una pieza desde la portada (no se ve en la página)
+function grupoOculto(p, base) {
+  const items = p.datos.media.map((it, k) => {
+    const txt = ` data-grupo="${p.slug}" data-txt="${esc(p.titulo)} — ${p.n}-${k + 1}"`;
+    if (it.tipo === 'img') return `<span data-full="${base}${it.m.tallas[it.m.tallas.length - 1].src}"${txt}></span>`;
+    if (it.tipo === 'video') return `<span data-video="${base}${it.m.mp4}" data-poster="${base}${it.m.poster}"${txt}></span>`;
+    const yt = /youtu\.?be/.test(it.link || '') ? String(it.link).split(/youtu\.be\/|v=|embed\//).pop().split(/[?&]/)[0] : '';
+    return yt ? `<span data-yt="${esc(yt)}"${txt}></span>` : `<span data-full="${esc(it.src)}"${txt}></span>`;
+  });
+  return `<div class="grupo" hidden>${items.join('')}</div>`;
+}
+
 // Ficha completa de una pieza: cabecera + todo el texto + galería
 function ficha(p, base, { navSup = '', nivel = 'h1', num = '', bio = false } = {}) {
   const { media, creditos, etiquetas } = p.datos;
@@ -392,45 +422,71 @@ function ficha(p, base, { navSup = '', nivel = 'h1', num = '', bio = false } = {
   const nVid = media.filter(x => x.tipo === 'video').length;
   const pref = num ? `${num}-` : '';
   let i = 0;
+  const flex = it => { const r = it.tipo === 'externa' ? 16 / 9 : proporcion(it); return ` style="flex:${r.toFixed(3)} 1 ${Math.round(r * 210)}px"`; };
   const figuras = media.map(it => {
     const nn = pref + (++i);
     const txt = `${p.titulo} — ${nn}`;
     if (it.tipo === 'img') {
-      return `<figure><button class="marco" type="button" data-full="${base}${it.m.tallas[it.m.tallas.length - 1].src}" data-txt="${esc(txt)}" aria-label="Ampliar imagen ${nn}">${imagen(it.m, base, { sizes: '(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 33vw', alt: it.alt || `${p.titulo}, imagen ${nn}` })}</button><figcaption><b>${nn}</b></figcaption></figure>`;
+      return `<figure${flex(it)}><button class="marco" type="button" data-full="${base}${it.m.tallas[it.m.tallas.length - 1].src}" data-txt="${esc(txt)}" aria-label="Ampliar imagen ${nn}">${imagen(it.m, base, { sizes: '(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 33vw', alt: it.alt || `${p.titulo}, imagen ${nn}` })}</button><figcaption><b>${nn}</b></figcaption></figure>`;
     }
     if (it.tipo === 'video') {
       const enlace = it.link ? `<a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(it.alt || 'Ver publicación')} ↗</a>` : '<span>Vídeo</span>';
-      return `<figure><div class="marco"><video data-src="${base}${it.m.mp4}" poster="${base}${it.m.poster}" width="${it.m.w}" height="${it.m.h}" muted loop playsinline controls preload="none"></video></div><figcaption><b>${nn}</b>${enlace}</figcaption></figure>`;
+      return `<figure${flex(it)}><div class="marco"><video data-src="${base}${it.m.mp4}" poster="${base}${it.m.poster}" width="${it.m.w}" height="${it.m.h}" muted loop playsinline controls preload="none"></video></div><figcaption><b>${nn}</b>${enlace}</figcaption></figure>`;
     }
     const enYT = /youtu/.test(it.link || '');
-    return `<figure><a class="marco externo" data-txt="${enYT ? 'Ver en YouTube' : 'Abrir enlace'}" href="${esc(it.link || it.src)}" target="_blank" rel="noopener"><img src="${esc(it.src)}" alt="${esc(it.alt || p.titulo)}" loading="lazy" decoding="async"></a><figcaption><b>${nn}</b><span>${esc(it.alt || '')}</span></figcaption></figure>`;
+    return `<figure${flex(it)}><a class="marco externo" data-txt="${enYT ? 'Ver en YouTube' : 'Abrir enlace'}" href="${esc(it.link || it.src)}" target="_blank" rel="noopener"><img src="${esc(it.src)}" alt="${esc(it.alt || p.titulo)}" loading="lazy" decoding="async"></a><figcaption><b>${nn}</b><span>${esc(it.alt || '')}</span></figcaption></figure>`;
   }).join('\n    ');
 
   const resumen = [nImg && `${nImg} ${nImg === 1 ? 'imagen' : 'imágenes'}`, nVid && `${nVid} ${nVid === 1 ? 'vídeo' : 'vídeos'}`].filter(Boolean).join(' · ');
-  const [primero, ...resto] = p.descripciones || [];
-  const cats = catsTexto(p);
-
-  return `<header class="ficha">
+  const cabecera = `<header class="ficha">
     ${navSup}
     <${nivel} class="titular">${num ? num + '. ' : ''}${esc(p.titulo)}</${nivel}>
     ${p.subtitulo ? `<p class="meta marca">${esc(p.subtitulo)}</p>` : ''}
-  </header>
+  </header>`;
+  const descs = p.descripciones || [];
+  const parrafo = (d, k) => k % 2 ? `<p>${d}</p>` : `<p class="resalte"><span>${d}</span></p>`;
+
+  if (bio) return `${cabecera}
   <section class="cuerpo">
     <div class="desc">
-      ${primero ? `<p class="resalte"><span>${primero}</span></p>` : ''}
-      ${resto.map(d => `<p>${d}</p>`).join('\n      ')}
+      ${descs.map(parrafo).join('\n      ')}
     </div>
     <aside class="lado">
-      ${p.tecnica ? `<h2>Herramientas</h2><p style="margin-bottom:26px">${esc(p.tecnica)}</p>` : ''}
-      ${bio && media[0] && media[0].tipo === 'img' ? `<figure class="foto-bio"><button class="marco" type="button" data-full="${base}${media[0].m.tallas[media[0].m.tallas.length - 1].src}" data-txt="${esc(p.titulo)}" aria-label="Ampliar foto">${imagen(media[0].m, base, { sizes: '(max-width: 700px) 70vw, 24vw', alt: media[0].alt || p.titulo })}</button></figure>` : ''}
-      ${creditos.length ? `<ol class="creditos">${creditos.map(c => `<li>${sinHtml(c)}</li>`).join('')}</ol>` : ''}
-      ${etiquetas.map(e => `<span class="etiqueta">${sinHtml(e)}</span>`).join(' ')}
+      ${media[0] && media[0].tipo === 'img' ? `<div class="foto-bio" style="width:${proporcion(media[0]) < 1 ? 230 : 320}px"><figure><button class="marco" type="button" data-full="${base}${media[0].m.tallas[media[0].m.tallas.length - 1].src}" data-txt="${esc(p.titulo)}" aria-label="Ampliar foto">${imagen(media[0].m, base, { sizes: '(max-width: 700px) 70vw, 320px', alt: media[0].alt || p.titulo })}</button>${etiquetas.map(e => `<span class="etiqueta">${sinHtml(e)}</span>`).join(' ')}</figure>
+      ${creditos.length ? `<ol class="creditos pie-foto">${creditos.map(c => `<li>${sinHtml(c)}</li>`).join('')}</ol>` : ''}</div>` : ''}
     </aside>
-  </section>
-  ${media.length && !bio ? `<div class="galeria-cab"><h2>Galería</h2><span>${resumen}</span></div>
-  <section class="galeria" aria-label="Galería de ${esc(p.titulo)}">
+  </section>`;
+
+  // Página de pieza: título · párrafo resaltado a todo lo ancho · fotos · resto del texto
+  // (con "Fotografía por…" al final) · participantes y herramientas
+  const esFoto = c => /^(FOTOGRAF|V[IÍ]DEO)/i.test(sinHtml(c));
+  const fotoPor = creditos.filter(esFoto).map(c => frase(sinHtml(c)));
+  const equipo = creditos.filter(c => !esFoto(c));
+  const resto = descs.slice(1).map((d, k) => parrafo(d, k + 1));
+  if (fotoPor.length) resto.push(`<p class="foto-por">${esc(fotoPor.join(' '))}</p>`);
+  return `${cabecera}
+  ${descs[0] ? `<section class="entrada"><p class="resalte"><span>${descs[0]}</span></p></section>` : ''}
+  ${media.length ? `<section class="galeria" aria-label="Fotos de ${esc(p.titulo)}">
     ${figuras}
+    <span class="relleno" aria-hidden="true"></span>
+  </section>` : ''}
+  ${resto.length ? `<section class="cuerpo"><div class="desc">
+      ${resto.join('\n      ')}
+  </div></section>` : ''}
+  ${equipo.length || p.tecnica || etiquetas.length ? `<section class="datos">
+    ${equipo.length ? `<div><h2>Participan</h2><ul>${equipo.map(c => `<li>${sinHtml(c).replace(/^PARTICIPAN\s*/i, '')}</li>`).join('')}</ul></div>` : ''}
+    ${p.tecnica ? `<div><h2>Herramientas</h2><p>${esc(p.tecnica)}</p></div>` : ''}
+    ${etiquetas.length ? `<div>${etiquetas.map(e => `<span class="etiqueta">${sinHtml(e)}</span>`).join(' ')}</div>` : ''}
   </section>` : ''}`;
+}
+
+// "FOTOGRAFÍA Y VÍDEO POR NACHO ERRANDO Y JESUS PONCE." -> "Fotografía y vídeo por Nacho Errando y Jesus Ponce."
+function frase(s) {
+  const t = s.toLowerCase();
+  const k = t.indexOf(' por ');
+  const nombres = k < 0 ? '' : t.slice(k + 5).replace(/(^|[\s(])([a-záéíóúñ])/g, (m, a, l) => a + l.toUpperCase()).replace(/ (Y|De|Del|La|Las|Los) /g, m => m.toLowerCase());
+  const inicio = k < 0 ? t : t.slice(0, k + 5);
+  return inicio.charAt(0).toUpperCase() + inicio.slice(1) + nombres;
 }
 
 // ---------------------------------------------------------------- páginas
@@ -458,24 +514,33 @@ function paginaIndice(lista, bios) {
   const attrs = p => `data-cats="${p.cats.join(' ')}"${p.enTodos ? '' : ' data-todos="no"'}`;
   const piezas = lista.map((p, i) => {
     const href = `proyectos/${p.slug}.html`;
-    return `<section class="pieza tema${i % 2 ? ' der' : ''}" id="${p.slug}" ${attrs(p)} style="${estiloTema(p.tema)}">
+    const enGaleria = p.cats.some(c => CATS_GALERIA.includes(c));
+    const abre = enGaleria ? ` data-abre="${p.slug}"` : '';
+    const fotos = conImagen(p.datos.media);
+    // una foto suelta debajo del texto cuando la pieza tiene más de 5
+    const extra = !enGaleria && fotos[5]
+      ? `<figure class="extra" style="width:${proporcion(fotos[5]) < 1 ? 38 : 58}%;margin-left:${[22, 8, 34][(p.n - 1) % 3]}%"><a href="${href}" tabindex="-1">${miniatura(fotos[5], base, { sizes: '(max-width: 600px) 50vw, 20vw', alt: `${p.titulo}, imagen 6` })}<span class="n">${p.n}-6</span></a></figure>`
+      : '';
+    return `<section class="pieza tema${i % 2 ? ' der' : ''}${enGaleria ? ' en-galeria' : ''}" id="${p.slug}" ${attrs(p)} style="${estiloTema(p.tema)}" data-estilo="${estiloTema(p.tema)}">
     <div class="texto">
       <p class="num">${p.n}.</p>
-      <h2 class="titular"><a href="${href}">${esc(p.titulo)}</a></h2>
+      <h2 class="titular"><a href="${href}"${abre}>${esc(p.titulo)}</a></h2>
       ${p.subtitulo ? `<p class="meta marca">${esc(p.subtitulo)}</p>` : ''}
-      <p class="resumen">${esc(resumir((p.descripciones || [])[0]))}</p>
-      <a class="ver" href="${href}" aria-label="Ver ${esc(p.titulo)}">→</a>
+      <p class="resumen resalte"><span>${esc(resumir((p.descripciones || [])[0]))}</span></p>
+      <a class="ver" href="${href}"${abre} aria-label="Ver ${esc(p.titulo)}">→</a>
+      ${extra}
     </div>
     <div class="mosaico">
-      ${mosaico(p, p.n, base, href)}
+      ${enGaleria ? fotoGrande(p, base, href) : mosaico(p, p.n, base, href)}
     </div>
+    ${enGaleria ? grupoOculto(p, base) : ''}
   </section>`;
   }).join('\n  ');
 
   const presentacion = WEB.presentacion || (bios[0] ? sinHtml(bios[0].descripciones[0]) : '');
   return head({ titulo: 'Sara Alastuey', desc: resumir(presentacion, 180), base, og: ogImagen(portada(lista[0].datos.media)) }) +
     barra(base, 'trabajos') + menu(base, lista, { enHome: true }) +
-    `<main>
+    `<main class="piezas" data-orden="${esc(JSON.stringify(WEB.orden || {}))}" data-temas="${esc(JSON.stringify(Object.fromEntries(Object.entries(TEMAS).map(([k, t]) => [k, estiloTema(t)]))))}">
   <h1 class="oculto">Sara Alastuey — instalación, vídeo e interactividad</h1>
   ${piezas}
 </main>
@@ -487,7 +552,7 @@ function paginaBio(bios, lista) {
   const bloques = bios.map((p, i) => `<section class="tema bio-bloque" id="${p.slug}" style="${estiloTema(p.tema)}">
   ${ficha(p, base, { nivel: i === 0 ? 'h1' : 'h2', bio: true })}
 </section>`).join('\n');
-  return head({ titulo: 'Bio — Sara Alastuey', desc: bios[0] ? resumir(bios[0].descripciones[0], 180) : '', base, og: bios[0] ? ogImagen(portada(bios[0].datos.media)) : '' }) +
+  return head({ titulo: 'Sobre mí — Sara Alastuey', desc: bios[0] ? resumir(bios[0].descripciones[0], 180) : '', base, og: bios[0] ? ogImagen(portada(bios[0].datos.media)) : '' }) +
     barra(base, 'bio') + menu(base, lista) + `<main>\n${bloques}\n</main>\n` + pie(base);
 }
 
