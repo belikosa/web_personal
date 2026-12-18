@@ -48,13 +48,15 @@ const secciones = [
   {
     id: "tercera-seccion",
     slug: "re-boot",
+    galeria: "assets/img/alicia/re-boot",   // fotos y vídeos de la página (los mismos que aliciaezpeleta.com)
     carpetas: ["assets/img/reboot"],
 
     tecnica: "Reproductores de DVD portátiles, consolas, proyección y sonido",   // herramientas (sale en la página de la pieza)
     categoria: "INSTALACION",
     subhead: "RE-BOOT<br> 2025",
     descripciones:[
-      "Re-boot es una instalación audiovisual que reflexiona sobre el patrimonio digital reciente a través de la reutilización de dispositivos domésticos aparentemente obsoletos. Reproductores de DVD portátiles y consolas se presentan como vestigios tecnológicos cargados de memoria cultural.<br><br>La obra propone un futurismo nostálgico como un espacio en el que lo obsoleto no es desecho, sino materia con la que imaginar otros futuros. Aquí, el reciclaje se convierte en un modo de resistir la lógica de consumo que acelera el olvido de cada dispositivo. El zumbido de los discos girando, el calor de las baterías y la vibración de los ventiladores conforman un ambiente envolvente que convierte al medio en un diálogo sensible.",
+      "Re-boot es una instalación audiovisual que reflexiona sobre el patrimonio digital reciente a través de la reutilización de dispositivos domésticos aparentemente obsoletos. Reproductores de DVD portátiles y consolas se presentan como vestigios tecnológicos cargados de memoria cultural.",
+      "La obra propone un futurismo nostálgico como un espacio en el que lo obsoleto no es desecho, sino materia con la que imaginar otros futuros. Aquí, el reciclaje se convierte en un modo de resistir la lógica de consumo que acelera el olvido de cada dispositivo. El zumbido de los discos girando, el calor de las baterías y la vibración de los ventiladores conforman un ambiente envolvente que convierte al medio en un diálogo sensible.",
       "Las imágenes y sonidos proyectados emergen de archivos casi olvidados, rescatados y reformulados mediante procesos digitales. Su fragilidad técnica genera accidentes visuales y sonoros que no se corrigen, sino que se incorporan como parte de la experiencia. Así, el error se vuelve lenguaje y la precariedad, un motor creativo.",
       "En este ecosistema audiovisual precario, Re-boot invita al espectador a habitar la tensión entre memoria y obsolescencia, a escuchar el murmullo de las máquinas pasadas y a reconocer en ellas un espejo de nuestra relación con la tecnología: frágil, afectiva y profundamente cultural.",
       "<br>Exposición en <a href=\"https://www.alumbrafest.es/alumbra-2025/exhibicion-muestra-artistica/\" target=\"_blank\">Alumbra 2025</a> <br> Exposición en <a href=\"https://www.instagram.com/p/DQosK7gArZj/?img_index=1\" target=\"_blank\"> @offbeat.gallery</a>"
@@ -70,16 +72,18 @@ const secciones = [
   {
     id: "cuarta-seccion",
     slug: "veo-veo",
+    galeria: "assets/img/alicia/veo-veo",   // fotos y vídeos de la página (los mismos que aliciaezpeleta.com)
     carpetas: ["assets/img/veoveo"],
 
     tecnica: "Cámaras de videovigilancia, transmisión de imagen por Internet",   // herramientas (sale en la página de la pieza)
     categoria: ["INSTALACION", "INTERACTIVIDAD"],
     subhead: "VEO VEO, ¿QUÉ VES?<br> OBRA GANADORA CERTAMEN PAM!26, 2026",
     descripciones: [
-      "Veo veo... ¿Qué ves? es una instalación descentralizada formada por dos piezas situadas en diferentes espacios de la muestra PAM26. Funciona como un único dispositivo cuyo funcionamiento se hace visible a medida que el espectador realiza el recorrido entre ambas piezas. Sin un orden específico ni una ruta recomendada, introduce al espectador en un circuito de vigilancia en el que no se sabe dónde comienza, dónde acaba ni qué papel ocupamos dentro de él.",
-      "La primera estancia, una habitación tapiada que solo puede observarse a través de un pequeño agujero, sitúa al espectador frente a un dispositivo de videovigilancia que recoge su mirada y registra lo que sucede dentro y fuera de la sala. Esta información se transmite a una segunda estancia, planteada como una garita de control, donde el espectador puede observar las imágenes recogidas. Sin embargo, desde este mismo espacio también está siendo monitorizado y su imagen es devuelta a la primera estancia.",
-      "De esta forma, observar y ser observado no aparecen como posiciones opuestas, sino como partes de una misma dinámica. La instalación busca reproducir algunas lógicas de los sistemas contemporáneos de vigilancia e hiperconectividad, donde los roles de observador y observado son intercambiables y los límites del dispositivo permanecen ocultos.<br><br>Aunque las piezas están físicamente separadas, funcionan como una única estructura gracias a la circulación de imágenes a través de Internet. El espectador entra voluntariamente en este sistema: participa por curiosidad, interactúa con otras personas y juega con el dispositivo. Esta participación, aparentemente inocente, es precisamente la que hace funcionar el sistema y permite experimentar estas dinámicas en primera persona."
-  ],
+      "Veo veo... ¿Qué ves? es una instalación descentralizada formada por dos piezas situadas en diferentes espacios de la muestra PAM26.Funciona como un único dispositivo cuyo funcionamiento se hace visible a medida que el espectador realiza el recorrido entre ambas piezas. Sin un orden específico ni una ruta recomendada, introduce al espectador en un circuito de vigilancia en el que no se sabe dónde comienza, dónde acaba ni qué papel ocupamos dentro de él.",
+      "La primera estancia, una habitación tapiada que solo puede observarse a través de un pequeño agujero, sitúa al espectador frente a un dispositivo de videovigilancia que recoge su mirada y registra lo que sucede dentro y fuera de la sala. Esta información se transmite a una segunda estancia, planteada como una garita de control, desde la que el espectador puede acceder a las imágenes captadas. Sin embargo, al mismo tiempo que observa, su propia presencia está siendo registrada y proyectada de nuevo en la primera estancia, cerrando así un circuito de vigilancia.",
+      "Observar y ser observado no aparecen como posiciones opuestas, sino como partes de una misma dinámica. La instalación busca reproducir algunas lógicas de los sistemas contemporáneos de vigilancia e hiperconectividad, donde los roles de observador y observado son intercambiables y los límites del dispositivo permanecen ocultos.",
+      "Aunque las piezas están físicamente separadas, funcionan como una única estructura gracias a la circulación de imágenes a través de Internet. El espectador entra voluntariamente en este sistema: participa por curiosidad, interactúa con otras personas y juega con el dispositivo. Esta participación, aparentemente inocente, es precisamente la que hace funcionar el sistema y permite experimentar estas dinámicas en primera persona."
+    ],
     elementos: [
       { tipo: "img", src: "assets/img/veoveo/img_2453.jpg", top: "5px", left: "3vw", width: "500px" },
       { tipo: "img", src: "assets/img/veoveo/img_2472.jpg", top: "20px", left: "35vw", width: "320px" },
@@ -93,6 +97,7 @@ const secciones = [
   {
     id: "quinta-seccion",
     slug: "residencia-pluto",
+    galeria: "assets/img/alicia/residencia-pluto",   // fotos y vídeos de la página (los mismos que aliciaezpeleta.com)
     carpetas: ["assets/img/herrando_pluto"],
 
     tecnica: "",   // herramientas (sale en la página de la pieza)
@@ -101,8 +106,8 @@ const secciones = [
     descripciones: [
       "Este proyecto se desarrolló en el marco de una residencia artística en el espacio independiente Pluto, en Valencia. La propuesta se planteó como una intervención escenográfica para los conciertos y DJ sets de Miss Espacial 24, evento de cierre en el que los artistas residentes presentaban los trabajos desarrollados durante el periodo de residencia.",
       "Se trata de una instalación compuesta por terrarios y mesas que configuran un entorno ficticio en el que se especulan formas de coexistencia y diálogo entre lo vegetal y lo tecnológico. Más que un sistema funcional, la propuesta juega con la estética de dispositivos y artefactos, sugiriendo un ecosistema donde plantas y máquinas se afectan mutuamente a través de señales visuales.",
-      "Este dispositivo especulativo no busca replicar dinámicas biotecnológicas reales, sino proponer una narrativa simbólica que permita repensar la relación entre tecnología y naturaleza. Desde este enfoque, las plantas aparecen como nodos de sensibilidad capaces de generar una narrativa propia y, en su interacción con las máquinas, permiten imaginar formas híbridas de coexistencia.<br><br>La instalación plantea así un ecosistema imaginado en el que plantas y máquinas funcionan como actores interdependientes, trazando nuevas posibilidades de relación con un entorno en transformación.",
-      'Con esta instalación, se posiciona a las plantas como nodos de sensibilidad capaces de generar una narrativa propia. En su interacción estética con las máquinas, invitan a imaginar posibilidades híbridas que responden a las complejidades de un planeta en transformación, trazando nuevas historias de coexistencia en un mundo emergente.<br><br><a href="https://www.instagram.com/p/DHIsj-oqoQX/?img_index=7" target="_blank">@pluto______________</a> en Instagram<br><a href="https://metalmagazine.eu/es/post/pluto-miss-espacial-24" target="_blank">Artículo en Metal Magazine</a> <br> <a href="https://castellonplaza.com/castellonplaza/plutoabrealpublicosucajadejuegosunanavedondelosnuevosartistasvanaexperimentar" target="_blank">Artículo en Castellón Plaza</a>'
+      "Este dispositivo especulativo no busca replicar dinámicas biotecnológicas reales, sino proponer una narrativa simbólica que permita repensar la relación entre tecnología y naturaleza. Desde este enfoque, las plantas aparecen como nodos de sensibilidad capaces de generar una narrativa propia y, en su interacción con las máquinas, permiten imaginar formas híbridas de coexistencia.",
+      "La instalación plantea así un ecosistema imaginado en el que plantas y máquinas funcionan como actores interdependientes, trazando nuevas posibilidades de relación con un entorno en transformación."
     ],
     elementos: [
       { tipo: "img", src: "assets/img/herrando_pluto/dsc02529.jpg", top: "5px", left: "6vw", width: "290px" },
@@ -115,6 +120,7 @@ const secciones = [
   {
     id: "sexta-seccion",
     slug: "tu-primer-millon",
+    galeria: "assets/img/alicia/tu-primer-millon",   // fotos y vídeos de la página (los mismos que aliciaezpeleta.com)
     carpetas: ["assets/img/tuprimermillon"],
 
     // solo las fotos publicadas en Instagram (@la.jeta): fuera las de la inauguración (DSC*) y las que no se publicaron
@@ -155,6 +161,7 @@ const secciones = [
   {
     id: "septima-seccion",
     slug: "digital-entities",
+    galeria: "assets/img/alicia/digital-entities",   // fotos y vídeos de la página (los mismos que aliciaezpeleta.com)
     carpetas: ["assets/img/digital_entities"],
 
     excluir: ["Inaguracion?.jpg"],   // fotos de la carpeta que NO salen (* = cualquier cosa, ? = un carácter)
@@ -163,8 +170,8 @@ const secciones = [
     categoria: "EXPOSICIONES",
     subhead: "DIGITAL ENTITIES<br> EXPOSICIÓNN EN FANTASTIK LAB, 2024",
     descripciones: [
-      "Digital Entities</strong> explora las posibilidades de nuevas realidades donde las fronteras digitales y físicas son cada vez más difusas. Las artistas invitan a los espectadores a reflexionar sobre cómo nuestros cuerpos y conceptos de identidad han trascendido su forma orgánica para habitar el ciberespacio. La exposición aborda temas como la conexión entre seres humanos y dispositivos, la formación de comunidades descentralizadas en la web y la redefinición de la identidad en un mundo híbrido de carne y máquina.",
-      "Las obras combinan técnicas digitales y analógicas, creando un diálogo entre lo físico y lo virtual. A través de esta hibridación de medios, ofrecen una perspectiva futurista y expansiva en la que lo humano y lo tecnológico coexisten en simbiosis.",
+      "La exposición “Digital Entities” sugiere una reevaluación de las formas en las que configuramos nuestra identidad en la actual era postdigital. A través de una visión futurista, permisiva e híbrida, propone un espacio en el que la tecnología y lo humano coexisten en una relación más simbiótica y expansiva. Las obras exploran la convergencia de disciplinas digitales y analógicas, así como la interacción entre conceptos como tecnología y biología, lo físico y lo virtual.",
+      "En un contexto en el que las fronteras ya no son únicamente físicas, la muestra reflexiona sobre las nuevas formas de entender lo humano y construir nuestra identidad a través de los dispositivos y el ciberespacio. El proyecto recoge el trabajo realizado por Alicia Ezpeleta en su último año en la Facultad de Bellas Artes de la Universitat Politècnica de València. Además, incluye una pieza de su compañera Sara Alastuey y una obra colaborativa realizada entre ambas, ampliando el diálogo entre sus prácticas artísticas y las ideas que atraviesan la exposición.",
       "<br>Exposición en <a href=\"https://www.fantastiklab.cc/2024/06/06/digital-entities/\" target=\"_blank\">Fantastik Lab</a>"
     ],
     elementos: [	
@@ -226,16 +233,17 @@ const secciones = [
   { 
     id: "novena-seccion",
     slug: "dosis",
+    galeria: "assets/img/alicia/dosis",   // fotos y vídeos de la página (los mismos que aliciaezpeleta.com)
     carpetas: ["assets/img/dosis"],
 
     tecnica: "Unity, CDJ-200",   // herramientas (sale en la página de la pieza)
     categoria: "INTERACTIVIDAD",
     subhead: "DOSIS <br> VIDEOJUEGO, 2025",
     descripciones: [
-      "DOSis es un videojuego de simulación interactiva que propone una experiencia inmersiva y sensorial durante una noche de fiesta en un club. El proyecto explora el club nocturno como un espacio de tránsito donde las identidades pueden alterarse, diluirse o amplificarse, y donde las lógicas habituales del yo quedan temporalmente suspendidas.",
-      "El juego se construye como una deriva por diferentes espacios del club, donde las decisiones del jugador modifican su estado emocional y sensorial. A nivel visual, combina una estética 8-bit y low-poly con fotografías y vídeos reales registrados durante noches de fiesta, posteriormente intervenidos mediante pixelado, glitch, datamoshing y distorsión. El diseño sonoro combina música de club con un paisaje construido a partir de efectos de animación y referencias sonoras de la cultura de internet.",
+      "DOSis es un videojuego “click and point” de simulación interactiva que propone una experiencia inmersiva y sensorial durante una noche de fiesta en un club. El proyecto explora el club nocturno como un espacio de tránsito donde las identidades pueden alterarse, diluirse o amplificarse, y donde las lógicas habituales del yo quedan temporalmente suspendidas.",
+      "El juego se construye como una deriva por diferentes espacios del club, donde las decisiones del jugador modifican su estado emocional y sensorial. A nivel visual, combina una estética 8-bit y low-poly con fotografías y vídeos reales registrados durante noches de fiesta, posteriormente intervenidos mediante pixelado, glitch y datamoshing. El diseño sonoro combina música de club con un paisaje construido a partir de efectos de animación y referencias sonoras de la cultura de internet.",
       "DOSis busca generar una experiencia sensorial que explore las relaciones entre percepción, identidad, tecnología y estados alterados de conciencia. A nivel técnico, el proyecto combina programación, diseño de entornos y contenidos audiovisuales, incorporando dispositivos de control como una CDJ-200 para ampliar la interacción y la sensación de presencia del usuario.",
-      "<br>Dentro del marco Valencia Game City, Presentación <a href=\"https://www.instagram.com/p/DZUv1IHtHY3/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==\" target=\"_blank\">Sweet Lobby</a>" 
+      "<br>Dentro del marco Valencia Game City, Presentación <a href=\"https://www.instagram.com/p/DZUv1IHtHY3/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==\" target=\"_blank\">Sweet Lobby</a>"
     ],
     elementos: [
       { tipo: "img", src: "assets/img/dosis/captura_de_pantalla_2025-06-07_105433.png", top: "65px", left: "2vw", width: "400px" },

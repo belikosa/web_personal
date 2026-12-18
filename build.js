@@ -269,7 +269,19 @@ async function reunirMedia(p) {
       media.push(b);
     }
   }
-  return { media, creditos, etiquetas };
+  // galería propia de la página de la pieza (misma selección que aliciaezpeleta.com)
+  let galeria = null;
+  if (p.galeria) {
+    galeria = [];
+    const dir = path.join(RAIZ, p.galeria);
+    if (!fs.existsSync(dir)) avisar(`[${p.slug}] no existe la carpeta ${p.galeria}`);
+    else for (const n of fs.readdirSync(dir).filter(n => EXT_IMG.test(n) || /\.(mp4|mov|webm)$/i.test(n)).sort(natural)) {
+      const abs = path.join(dir, n);
+      if (EXT_IMG.test(n)) { const m = await procesarImagen(abs, p.slug); if (m) galeria.push({ tipo: 'img', abs, m }); }
+      else { const m = await procesarVideo(abs, p.slug); if (m) galeria.push({ tipo: 'video', abs, m }); }
+    }
+  }
+  return { media, galeria, creditos, etiquetas };
 }
 
 // ---------------------------------------------------------------- piezas HTML
@@ -372,6 +384,26 @@ function pie(base) {
 // Colocaciones de hasta 5 fotos en un pliego de proporción 16:10 (toda la pieza se ve de un vistazo).
 // Cada foto se encaja SIN RECORTAR en su caja: [izquierda %, arriba %, ancho %, alto %] del pliego
 const PLIEGO = 16 / 10;
+// Portada colocada a mano (maqueta de Sara): [foto, izquierda %, arriba (% del ancho), ancho %].
+// Fuera de 0–100 la foto se sale del bloque de fotos y cae debajo del texto.
+const PORTADA = {
+  "veo-veo": [[3, 23.8, 0, 27.2], [1, 61.9, 4.7, 29], [0, 0.1, 21.6, 55.9], [2, 76, 37.5, 34.4]],
+  "residencia-pluto": [[0, 14, 3.2, 46.8], [1, 71.8, 9.4, 18.7], [2, -44.7, 54.1, 20.3], [3, -16.9, 43.8, 14.4]],
+  "tu-primer-millon": [[0, 0.1, 24.1, 46.5], [1, 63.8, 4.1, 24.4], [3, 64.4, 44.7, 40.6], [2, 117.5, 55.3, 30]],
+  "digital-entities": [[0, 22.3, 0.1, 23.4], [1, 60.1, 11.4, 31.5], [2, 6.7, 45.4, 31.9], [3, 52, 43.2, 30.3], [4, 91.6, 55.1, 31.2]],
+  "xenogenesis": [[3, -6, 0.1, 31.9], [1, 34.3, 10.1, 55], [2, -17.5, 45.4, 40.3]],
+  "plant-spectra": [[0, 9.3, 2.5, 37.5], [3, 61.1, 14, 44.8], [2, 40.1, 44.2, 34.1]],
+  "dosis": [[0, -9.7, 12.6, 39.8], [1, 37, 1.3, 58.4], [2, 0, 43, 36], [3, 42.9, 39.6, 30]],
+};
+function mosaicoAMano(p, n, base, href) {
+  const todas = conImagen(p.datos.media);
+  const items = PORTADA[p.slug].filter(([k]) => todas[k]).sort((a, b) => a[0] - b[0]);
+  // alto del bloque (en fracción del ancho): lo que pida la foto que más baje, mínimo 16:10
+  const alto = Math.max(1 / PLIEGO, ...items.map(([k, , y, w]) => (y + w / proporcion(todas[k])) / 100));
+  const r2 = x => Math.round(x * 100) / 100;
+  return { alto, html: items.map(([k, x, y, w]) => `<figure style="left:${x}%;top:${r2(y / 100 / alto * 100)}%;width:${w}%"><a href="${href}" tabindex="-1">${miniatura(todas[k], base, { sizes: '(max-width: 600px) 50vw, 30vw', alt: `${p.titulo}, imagen ${k + 1}` })}<span class="n">${n}-${k + 1}</span></a></figure>`).join('\n      ') };
+}
+
 // cuando una foto baja debajo del texto, las otras 4 se reparten así
 const MOSAICOS4 = [
   [[0, 0, 46, 54], [52, 6, 48, 58], [10, 62, 38, 38], [58, 70, 32, 30]],
@@ -396,11 +428,21 @@ function mosaico(p, n, base, href, fuera = -1) {
     const alto = ancho / r * PLIEGO;                     // % del alto del pliego
     const izq = x + (w - ancho) / 2, arriba = y + (h - alto) / 2;
     return `<figure style="left:${r2(izq)}%;top:${r2(arriba)}%;width:${r2(ancho)}%"><a href="${href}" tabindex="-1">${miniatura(it, base, { sizes: '(max-width: 600px) 50vw, 30vw', alt: `${p.titulo}, imagen ${k + 1}` })}<span class="n">${n}-${k + 1}</span></a></figure>`;
-  }).join('\n      ');
+  }).join('\n      ') + (fuera >= 0 ? (() => { const it = conImagen(p.datos.media)[fuera]; return `\n      <figure class="solo-movil"><a href="${href}" tabindex="-1">${miniatura(it, base, { sizes: '90vw', alt: `${p.titulo}, imagen ${fuera + 1}` })}<span class="n">${n}-${fuera + 1}</span></a></figure>`; })() : '');
 }
 
 // Diseño web y Para terceros: una sola foto grande que abre la galería
 function fotoGrande(p, base, href) {
+  // piezas de reels (vídeos en vertical): tres vídeos que se mueven, uno al lado del otro
+  const reels = p.datos.media.filter(it => it.tipo === 'video' && it.m.h > it.m.w).slice(0, 3);
+  if (reels.length === 3) {
+    const r2 = x => Math.round(x * 100) / 100;
+    const ancho = 31, hueco = 3.5;
+    return reels.map((it, k) => {
+      const alto = ancho * it.m.h / it.m.w * PLIEGO;   // % del alto del bloque
+      return `<figure class="grande reel" style="left:${r2(k * (ancho + hueco))}%;top:${r2(Math.max(0, (100 - alto) / 2))}%;width:${ancho}%"><a href="${href}" data-abre="${p.slug}" aria-label="Ver la galería de ${esc(p.titulo)}"><video data-src="${base}${it.m.mp4}" poster="${base}${it.m.poster}" width="${it.m.w}" height="${it.m.h}" muted loop playsinline preload="none"></video><span class="n">${p.n}-${k + 1}</span></a></figure>`;
+    }).join('\n      ');
+  }
   const it = conImagen(p.datos.media)[0];
   if (!it) return '';
   const r = it.tipo === 'externa' ? 16 / 9 : proporcion(it);
@@ -423,7 +465,8 @@ function grupoOculto(p, base) {
 
 // Ficha completa de una pieza: cabecera + todo el texto + galería
 function ficha(p, base, { navSup = '', nivel = 'h1', num = '', bio = false } = {}) {
-  const { media, creditos, etiquetas } = p.datos;
+  const { creditos, etiquetas } = p.datos;
+  const media = p.datos.galeria || p.datos.media;
   const nImg = media.filter(x => x.tipo === 'img').length;
   const nVid = media.filter(x => x.tipo === 'video').length;
   const pref = num ? `${num}-` : '';
@@ -455,10 +498,10 @@ function ficha(p, base, { navSup = '', nivel = 'h1', num = '', bio = false } = {
   if (bio) return `${cabecera}
   <section class="cuerpo">
     <div class="desc">
-      ${descs.map((t, k) => k === 0 ? `<p class="resalte"><span>${partir(t)}</span></p>` : `<p>${t}</p>`).join('\n      ')}
+      ${descs.map((t, k) => k % 2 ? `<p>${t}</p>` : `<p class="resalte"><span>${partir(t)}</span></p>`).join('\n      ')}
     </div>
     <aside class="lado">
-      ${media[0] && media[0].tipo === 'img' ? `<div class="foto-bio" style="width:${proporcion(media[0]) < 1 ? 230 : 320}px"><figure><button class="marco" type="button" data-full="${base}${media[0].m.tallas[media[0].m.tallas.length - 1].src}" data-txt="${esc(p.titulo)}" aria-label="Ampliar foto">${imagen(media[0].m, base, { sizes: '(max-width: 700px) 70vw, 320px', alt: media[0].alt || p.titulo })}</button>${num ? `<span class="n">${num}-1</span>` : ''}${etiquetas.map(e => `<span class="etiqueta">${sinHtml(e)}</span>`).join(' ')}</figure>
+      ${media[0] && media[0].tipo === 'img' ? `<div class="foto-bio" style="width:${proporcion(media[0]) < 1 ? 230 : 320}px"><figure><button class="marco" type="button" data-full="${base}${media[0].m.tallas[media[0].m.tallas.length - 1].src}" data-txt="${esc(p.titulo)}" aria-label="Ampliar foto">${imagen(media[0].m, base, { sizes: '(max-width: 700px) 70vw, 320px', alt: media[0].alt || p.titulo })}</button>${etiquetas.map(e => `<span class="etiqueta">${sinHtml(e)}</span>`).join(' ')}</figure>
       ${creditos.length ? `<ol class="creditos pie-foto">${creditos.map(c => `<li>${sinHtml(c)}</li>`).join('')}</ol>` : ''}</div>` : ''}
     </aside>
   </section>`;
@@ -533,7 +576,8 @@ function paginaIndice(lista, bios) {
     const abre = enGaleria ? ` data-abre="${p.slug}"` : '';
     const fotos = conImagen(p.datos.media);
     // a veces una de sus fotos baja debajo del texto, para que no quede todo tan ordenado
-    const fuera = !enGaleria && fotos.length >= 5 && BAJA_FOTO[i % BAJA_FOTO.length] >= 0 ? BAJA_FOTO[i % BAJA_FOTO.length] : -1;
+    const aMano = !enGaleria && PORTADA[p.slug] ? mosaicoAMano(p, p.n, base, href) : null;
+    const fuera = !aMano && !enGaleria && fotos.length >= 5 && BAJA_FOTO[i % BAJA_FOTO.length] >= 0 ? BAJA_FOTO[i % BAJA_FOTO.length] : -1;
     const extra = fuera >= 0
       ? `<figure class="extra" style="width:${proporcion(fotos[fuera]) < 1 ? 36 : 56}%;margin-left:${[22, 8, 34][(p.n - 1) % 3]}%"><a href="${href}" tabindex="-1">${miniatura(fotos[fuera], base, { sizes: '(max-width: 600px) 50vw, 20vw', alt: `${p.titulo}, imagen ${fuera + 1}` })}<span class="n">${p.n}-${fuera + 1}</span></a></figure>`
       : '';
@@ -546,8 +590,8 @@ function paginaIndice(lista, bios) {
       <a class="ver" href="${href}"${abre} aria-label="Ver ${esc(p.titulo)}">→</a>
       ${extra}
     </div>
-    <div class="mosaico">
-      ${enGaleria ? fotoGrande(p, base, href) : mosaico(p, p.n, base, href, fuera)}
+    <div class="mosaico"${aMano ? ` style="aspect-ratio:1 / ${Math.round(aMano.alto * 1000) / 1000}"` : ''}>
+      ${enGaleria ? fotoGrande(p, base, href) : aMano ? aMano.html : mosaico(p, p.n, base, href, fuera)}
     </div>
     ${enGaleria ? grupoOculto(p, base) : ''}
   </section>`;
