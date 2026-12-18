@@ -7,7 +7,7 @@
      2. Comprime las fotos (assets/img/...) a WebP en 3 tamaños
         y los vídeos (assets/video/...) a MP4 ligero + póster.
         Todo va a assets/web/. Solo procesa lo nuevo o cambiado.
-     3. Genera index.html, bio.html, curriculum.html y
+     3. Genera index.html, sobre-mi.html, curriculum.html y
         una página por proyecto en proyectos/<slug>.html.
 
    Uso (en esta carpeta):
@@ -335,14 +335,14 @@ function barra(base, actual) {
     ? `<span aria-hidden="true">▶</span><a class="ahora" href="${WEB.ahora.enlace ? base + esc(WEB.ahora.enlace) : '#'}">Último proyecto: ${esc(WEB.ahora.texto)}</a>`
     : '';
   return `<header class="barra">
-  <div class="a"><a href="${inicio}">Sara Alastuey</a><nav aria-label="Secciones"><a href="${inicio}"${cur('trabajos')}>Trabajos</a><a href="${base}bio.html"${cur('bio')}>Sobre mí</a><a href="${base}curriculum.html"${cur('cv')}>CV</a></nav></div>
+  <div class="a"><a href="${inicio}">Sara Alastuey</a><nav aria-label="Secciones"><a href="${inicio}"${cur('trabajos')}>Trabajos</a><a href="${base}sobre-mi.html"${cur('bio')}>Sobre mí</a><a href="${base}curriculum.html"${cur('cv')}>CV</a></nav></div>
   <div class="b">${ahora}<a class="mail" href="mailto:salastueysahun@gmail.com">salastueysahun@gmail.com</a></div>
 </header>
 `;
 }
 
 // menú de categorías: en la home filtra; en el resto de páginas lleva a la home filtrada
-function menu(base, lista, { enHome = false } = {}) {
+function menu(base, lista, { enHome = false, actual = "Categorías" } = {}) {
   const inicio = base || './';
   const cats = CATEGORIAS.filter(([k]) => lista.some(p => p.cats.includes(k)));
   const item = (k, t) => enHome
@@ -350,9 +350,9 @@ function menu(base, lista, { enHome = false } = {}) {
     : `<a class="m-${k}" href="${inicio}${k === 'todos' ? '' : '#' + k}">${t}</a>`;
   // en el móvil el menú se pliega en un desplegable vertical a la derecha (botón .menu-boton)
   return `<div class="menu-cont">
-<button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-cats"><span class="menu-actual">Categorías</span><span class="menu-icono" aria-hidden="true">☰</span></button>
+<button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-cats"><span class="menu-actual">${actual}</span><span class="menu-icono" aria-hidden="true">☰</span></button>
 <nav class="menu" id="menu-cats" aria-label="Categorías">
-  ${item('todos', 'Todos')}${cats.map(([k, t]) => item(k, t)).join('')}<a class="m-bio" href="${base}bio.html">Sobre mí</a><a class="m-cv" href="${base}curriculum.html">CV</a>
+  ${item('todos', 'Todos')}${cats.map(([k, t]) => item(k, t)).join('')}<a class="m-bio" href="${base}sobre-mi.html"${actual === "Sobre mí" ? ' aria-current="page"' : ''}>Sobre mí</a><a class="m-cv" href="${base}curriculum.html">CV</a>
 </nav>
 </div>
 `;
@@ -440,19 +440,19 @@ function ficha(p, base, { navSup = '', nivel = 'h1', num = '', bio = false } = {
   const resumen = [nImg && `${nImg} ${nImg === 1 ? 'imagen' : 'imágenes'}`, nVid && `${nVid} ${nVid === 1 ? 'vídeo' : 'vídeos'}`].filter(Boolean).join(' · ');
   const cabecera = `<header class="ficha">
     ${navSup}
-    <${nivel} class="titular">${num ? num + '. ' : ''}${esc(p.titulo)}</${nivel}>
+    <${nivel} class="titular">${num && !bio ? num + '. ' : ''}${esc(p.titulo)}</${nivel}>
     ${p.subtitulo ? `<p class="meta marca">${esc(p.subtitulo)}</p>` : ''}
   </header>`;
   const descs = p.descripciones || [];
-  const parrafo = (d, k) => k % 2 ? `<p>${d}</p>` : `<p class="resalte"><span>${d}</span></p>`;
+  const parrafo = (d, k) => k % 2 ? `<p>${d}</p>` : `<p class="resalte"><span>${partir(d)}</span></p>`;
 
   if (bio) return `${cabecera}
   <section class="cuerpo">
     <div class="desc">
-      ${descs.map((t, k) => k === 0 ? `<p class="resalte"><span>${t}</span></p>` : `<p>${t}</p>`).join('\n      ')}
+      ${descs.map((t, k) => k === 0 ? `<p class="resalte"><span>${partir(t)}</span></p>` : `<p>${t}</p>`).join('\n      ')}
     </div>
     <aside class="lado">
-      ${media[0] && media[0].tipo === 'img' ? `<div class="foto-bio" style="width:${proporcion(media[0]) < 1 ? 230 : 320}px"><figure><button class="marco" type="button" data-full="${base}${media[0].m.tallas[media[0].m.tallas.length - 1].src}" data-txt="${esc(p.titulo)}" aria-label="Ampliar foto">${imagen(media[0].m, base, { sizes: '(max-width: 700px) 70vw, 320px', alt: media[0].alt || p.titulo })}</button>${etiquetas.map(e => `<span class="etiqueta">${sinHtml(e)}</span>`).join(' ')}</figure>
+      ${media[0] && media[0].tipo === 'img' ? `<div class="foto-bio" style="width:${proporcion(media[0]) < 1 ? 230 : 320}px"><figure><button class="marco" type="button" data-full="${base}${media[0].m.tallas[media[0].m.tallas.length - 1].src}" data-txt="${esc(p.titulo)}" aria-label="Ampliar foto">${imagen(media[0].m, base, { sizes: '(max-width: 700px) 70vw, 320px', alt: media[0].alt || p.titulo })}</button>${num ? `<span class="n">${num}-1</span>` : ''}${etiquetas.map(e => `<span class="etiqueta">${sinHtml(e)}</span>`).join(' ')}</figure>
       ${creditos.length ? `<ol class="creditos pie-foto">${creditos.map(c => `<li>${sinHtml(c)}</li>`).join('')}</ol>` : ''}</div>` : ''}
     </aside>
   </section>`;
@@ -465,7 +465,7 @@ function ficha(p, base, { navSup = '', nivel = 'h1', num = '', bio = false } = {
   const resto = descs.slice(1).map((d, k) => parrafo(d, k + 1));
   if (fotoPor.length) resto.push(`<p class="foto-por">${esc(fotoPor.join(' '))}</p>`);
   return `${cabecera}
-  ${descs[0] ? `<section class="entrada"><p class="resalte"><span>${descs[0]}</span></p></section>` : ''}
+  ${descs[0] ? `<section class="entrada"><p class="resalte"><span>${partir(descs[0])}</span></p></section>` : ''}
   ${media.length ? `<section class="galeria" aria-label="Fotos de ${esc(p.titulo)}">
     ${figuras}
     <span class="relleno" aria-hidden="true"></span>
@@ -481,6 +481,9 @@ function ficha(p, base, { navSup = '', nivel = 'h1', num = '', bio = false } = {
 }
 
 // "FOTOGRAFÍA Y VÍDEO POR NACHO ERRANDO Y JESUS PONCE." -> "Fotografía y vídeo por Nacho Errando y Jesus Ponce."
+// un salto doble dentro de un párrafo resaltado deja una línea vacía resaltada: se parte en dos párrafos
+const partir = s => String(s).replace(/(\s*<br\s*\/?>\s*){2,}/gi, '</span></p><p class="resalte"><span>');
+
 function frase(s) {
   const t = s.toLowerCase();
   const k = t.indexOf(' por ');
@@ -553,10 +556,10 @@ function paginaIndice(lista, bios) {
 function paginaBio(bios, lista) {
   const base = '';
   const bloques = bios.map((p, i) => `<section class="tema bio-bloque" id="${p.slug}" style="${estiloTema(p.tema)}">
-  ${ficha(p, base, { nivel: i === 0 ? 'h1' : 'h2', bio: true })}
+  ${ficha(p, base, { nivel: i === 0 ? 'h1' : 'h2', bio: true, num: i + 1 })}
 </section>`).join('\n');
   return head({ titulo: 'Sobre mí — Sara Alastuey', desc: bios[0] ? resumir(bios[0].descripciones[0], 180) : '', base, og: bios[0] ? ogImagen(portada(bios[0].datos.media)) : '' }) +
-    barra(base, 'bio') + menu(base, lista) + `<main>\n${bloques}\n</main>\n` + pie(base);
+    barra(base, 'bio') + menu(base, lista, { actual: "Sobre mí" }) + `<main>\n${bloques}\n</main>\n` + pie(base);
 }
 
 function paginaCV(lista) {
@@ -622,7 +625,9 @@ function limpiarHuerfanos() {
   }
   lista.forEach((p, i) => escribir(`proyectos/${p.slug}.html`, paginaProyecto(p, i, lista)));
   escribir('index.html', paginaIndice(lista, bios));
-  escribir('bio.html', paginaBio(bios, lista));
+  escribir('sobre-mi.html', paginaBio(bios, lista));
+  // la dirección antigua lleva a la nueva
+  escribir('bio.html', `<!DOCTYPE html>\n<html lang="es"><head><meta charset="utf-8"><title>Sobre mí — Sara Alastuey</title><link rel="canonical" href="${DOMINIO}/sobre-mi.html"><meta http-equiv="refresh" content="0; url=sobre-mi.html"></head><body><a href="sobre-mi.html">Sobre mí</a></body></html>\n`);
   escribir('curriculum.html', paginaCV(lista));
 
   const borrados = limpiarHuerfanos();

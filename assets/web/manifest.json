@@ -3,31 +3,31 @@
   "tipo": "img",
   "size": 594567,
   "mtime": 1791421237991,
-  "base": "assets/web/img/statement/dsc-0355-333967",
+  "base": "assets/web/img/sobre-mi/dsc-0355-333967",
   "tallas": [
    {
     "w": 640,
     "h": 426,
-    "src": "assets/web/img/statement/dsc-0355-333967-640.webp"
+    "src": "assets/web/img/sobre-mi/dsc-0355-333967-640.webp"
    },
    {
     "w": 1280,
     "h": 851,
-    "src": "assets/web/img/statement/dsc-0355-333967-1280.webp"
+    "src": "assets/web/img/sobre-mi/dsc-0355-333967-1280.webp"
    },
    {
     "w": 2048,
     "h": 1362,
-    "src": "assets/web/img/statement/dsc-0355-333967-2048.webp"
+    "src": "assets/web/img/sobre-mi/dsc-0355-333967-2048.webp"
    }
   ],
   "w": 2048,
   "h": 1362,
   "huella": "0011000100110001001100010011001110110011111000110110001101101010",
   "files": [
-   "assets/web/img/statement/dsc-0355-333967-640.webp",
-   "assets/web/img/statement/dsc-0355-333967-1280.webp",
-   "assets/web/img/statement/dsc-0355-333967-2048.webp"
+   "assets/web/img/sobre-mi/dsc-0355-333967-640.webp",
+   "assets/web/img/sobre-mi/dsc-0355-333967-1280.webp",
+   "assets/web/img/sobre-mi/dsc-0355-333967-2048.webp"
   ]
  },
  "assets/img/herrando_la_jeta/dsc01159.jpg": {

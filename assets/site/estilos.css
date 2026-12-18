@@ -268,19 +268,19 @@ img, video { display: block; max-width: 100%; }
 
 .visor {
   position: fixed; inset: 0; z-index: 100;
-  display: none; grid-template-rows: auto minmax(0, 1fr) auto;
+  display: none; grid-template-rows: auto minmax(0, 1fr);
   background: var(--blanco); color: var(--azul);
 }
 .visor.abierto { display: grid; }
-.visor-top, .visor-pie { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px var(--margen); }
+.visor-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px var(--margen); }
 .visor-cont { font-weight: 700; font-size: 14px; }
 .visor .cerrar { font: inherit; font-size: 26px; line-height: 1; background: none; color: var(--azul); border: 0; padding: 0 4px; cursor: pointer; }
 .visor .cerrar:hover { opacity: .6; }
 .visor-escena { position: relative; display: grid; place-items: center; padding: 0 70px; min-height: 0; }
 .visor-medio { display: grid; place-items: center; width: 100%; height: 100%; min-height: 0; }
-.visor-medio video { max-width: 100%; max-height: calc(100dvh - 110px); }
+.visor-medio video { max-width: 100%; max-height: calc(100dvh - 80px); }
 .visor-medio iframe { width: min(100%, calc((100dvh - 110px) * 16 / 9)); aspect-ratio: 16 / 9; border: 0; }
-.visor-escena img { max-width: 100%; width: auto; height: auto; max-height: calc(100vh - 110px); max-height: calc(100dvh - 110px); object-fit: contain; user-select: none; }
+.visor-escena img { max-width: 100%; width: auto; height: auto; max-height: calc(100vh - 80px); max-height: calc(100dvh - 80px); object-fit: contain; user-select: none; }
 .visor .nav {
   position: absolute; top: 50%; transform: translateY(-50%);
   font: inherit; font-size: 22px; font-weight: 700; color: var(--azul);
@@ -289,7 +289,6 @@ img, video { display: block; max-width: 100%; }
 .visor .nav:hover { opacity: .6; }
 .visor .ant { left: 14px; }
 .visor .sig { right: 14px; }
-.visor-pie { font-size: 10.5px; text-transform: uppercase; letter-spacing: .08em; }
 
 /* ---------- RESPONSIVE ---------- */
 
@@ -306,7 +305,7 @@ img, video { display: block; max-width: 100%; }
     display: flex; align-items: center; justify-content: space-between; gap: 14px;
     width: min(72vw, 280px); min-height: 40px; padding: 6px 14px;
     font-family: var(--mono-barra); font-size: 12px; text-transform: uppercase;
-    background: var(--negro); color: var(--blanco); border: 0; cursor: pointer;
+    background: var(--azul); color: var(--blanco); border: 0; cursor: pointer;
   }
   .menu-boton .menu-icono { font-size: 16px; line-height: 1; }
   .menu-cont .menu {
@@ -373,3 +372,7 @@ main.piezas > .oculto { order: -1; }
 .datos li + li { margin-top: 4px; }
 .datos .etiqueta { margin-top: 0; }
 .pieza .texto .extra .n, .mosaico .n { white-space: nowrap; }
+
+/* Sobre mí: número de la foto, como en las piezas */
+.foto-bio .n { position: absolute; left: calc(100% + 6px); top: -2px; font-size: 9px; font-weight: 700; white-space: nowrap; }
+@media (max-width: 600px) { .foto-bio .n { left: 0; top: calc(100% + 3px); } }

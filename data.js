@@ -14,7 +14,7 @@ const web = {
 const secciones = [
   { 
     id: "primera-seccion",
-    slug: "statement",
+    slug: "sobre-mi",
     carpetas: [],
     categoria: "BIO",
     subhead: "SOBRE MÍ",
@@ -209,7 +209,7 @@ const secciones = [
 
     tecnica: "Sensores, hidroponía automatizada, visualización de datos web",   // herramientas (sale en la página de la pieza)
     categoria: "INTERACTIVIDAD",
-    subhead: "PANT SPECTRA <br> SISTEMA AUTOMATIZADO DE HIDROPONÍA Y VISUALIZACIÓN DE DATOS, 2025",
+    subhead: "PLANT SPECTRA <br> SISTEMA AUTOMATIZADO DE HIDROPONÍA Y VISUALIZACIÓN DE DATOS, 2025",
     descripciones: [
       "El proyecto presenta un sistema en desarrollo que explora la interacción flora-machina, con el objetivo de eliminar la intervención humana directa. Se centra en la sensibilidad de las plantas, capturada a través de sensores que detectan sus estados y permiten visualizar estos datos en una web de forma interactiva.",
       "Estamos hablando por lo tanto de un sistema de hidroponía automatizada en el que los sensores gestionan de manera autónoma la nutrición y el ambiente de las plantas sin necesidad de intervención humana.",

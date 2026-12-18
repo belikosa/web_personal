@@ -96,13 +96,11 @@
         <div class="visor-medio"></div>
         <button class="nav ant" type="button" aria-label="Anterior">←</button>
         <button class="nav sig" type="button" aria-label="Siguiente">→</button>
-      </div>
-      <div class="visor-pie"><span class="visor-txt"></span><span>← → para navegar · ESC para cerrar</span></div>`;
+      </div>`;
     document.body.appendChild(visor);
 
     const medio = visor.querySelector('.visor-medio');
     const contador = visor.querySelector('.visor-cont');
-    const txt = visor.querySelector('.visor-txt');
     let grupo = [], actual = 0, ultimoFoco = null;
     const dos = n => String(n).padStart(2, '0');
     const de = g => items.filter(x => (x.dataset.grupo || '') === g);
@@ -121,7 +119,6 @@
         img.alt = f.querySelector('img')?.alt || d.txt || '';
       }
       contador.textContent = `${dos(actual + 1)} / ${dos(grupo.length)}`;
-      txt.textContent = d.txt || '';
       const sig = grupo[(actual + 1) % grupo.length];
       if (sig && sig.dataset.full) { const pre = new Image(); pre.src = sig.dataset.full; }
     }
