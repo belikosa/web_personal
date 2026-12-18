@@ -449,7 +449,7 @@ function ficha(p, base, { navSup = '', nivel = 'h1', num = '', bio = false } = {
   if (bio) return `${cabecera}
   <section class="cuerpo">
     <div class="desc">
-      ${descs.map(parrafo).join('\n      ')}
+      ${descs.map((t, k) => k === 0 ? `<p class="resalte"><span>${t}</span></p>` : `<p>${t}</p>`).join('\n      ')}
     </div>
     <aside class="lado">
       ${media[0] && media[0].tipo === 'img' ? `<div class="foto-bio" style="width:${proporcion(media[0]) < 1 ? 230 : 320}px"><figure><button class="marco" type="button" data-full="${base}${media[0].m.tallas[media[0].m.tallas.length - 1].src}" data-txt="${esc(p.titulo)}" aria-label="Ampliar foto">${imagen(media[0].m, base, { sizes: '(max-width: 700px) 70vw, 320px', alt: media[0].alt || p.titulo })}</button>${etiquetas.map(e => `<span class="etiqueta">${sinHtml(e)}</span>`).join(' ')}</figure>
@@ -509,6 +509,9 @@ function paginaProyecto(p, i, lista) {
 ` + pie(base);
 }
 
+// Resumen resaltado en la portada: alternando a saltos (sí, no, no, sí, no…)
+const RESALTE_PORTADA = [1, 0, 0, 1, 0, 1, 0, 0, 1, 0];
+
 function paginaIndice(lista, bios) {
   const base = '';
   const attrs = p => `data-cats="${p.cats.join(' ')}"${p.enTodos ? '' : ' data-todos="no"'}`;
@@ -526,7 +529,7 @@ function paginaIndice(lista, bios) {
       <p class="num">${p.n}.</p>
       <h2 class="titular"><a href="${href}"${abre}>${esc(p.titulo)}</a></h2>
       ${p.subtitulo ? `<p class="meta marca">${esc(p.subtitulo)}</p>` : ''}
-      <p class="resumen resalte"><span>${esc(resumir((p.descripciones || [])[0]))}</span></p>
+      ${RESALTE_PORTADA[i % RESALTE_PORTADA.length] ? `<p class="resumen resalte"><span>${esc(resumir((p.descripciones || [])[0]))}</span></p>` : `<p class="resumen">${esc(resumir((p.descripciones || [])[0]))}</p>`}
       <a class="ver" href="${href}"${abre} aria-label="Ver ${esc(p.titulo)}">→</a>
       ${extra}
     </div>
