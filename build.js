@@ -58,8 +58,8 @@ const CATEGORIAS = [
   ['instalacion', 'Instalación'],
   ['video', 'Vídeo'],
   ['interactividad', 'Interactividad'],
-  ['contenido-para-terceros', 'Para terceros'],
   ['diseno-web', 'Diseño web'],   // sale en el menú en cuanto una pieza tenga categoria: "DISEÑO WEB"
+  ['contenido-para-terceros', 'Para terceros'],
 ];
 
 // ---------------------------------------------------------------- utilidades
