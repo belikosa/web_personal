@@ -376,3 +376,8 @@ main.piezas > .oculto { order: -1; }
 /* Sobre mí: número de la foto, como en las piezas */
 .foto-bio .n { position: absolute; left: calc(100% + 6px); top: -2px; font-size: 9px; font-weight: 700; white-space: nowrap; }
 @media (max-width: 600px) { .foto-bio .n { left: 0; top: calc(100% + 3px); } }
+
+/* páginas de pieza: sin resaltado y todo el texto del mismo tamaño */
+.entrada, .ficha ~ .cuerpo .desc, .foto-por, .datos { font-size: 13px; }
+.entrada p { max-width: none; line-height: 1.6; }
+.datos h2 { font-size: 11px; }

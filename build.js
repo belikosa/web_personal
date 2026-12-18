@@ -462,10 +462,10 @@ function ficha(p, base, { navSup = '', nivel = 'h1', num = '', bio = false } = {
   const esFoto = c => /^(FOTOGRAF|V[IÍ]DEO)/i.test(sinHtml(c));
   const fotoPor = creditos.filter(esFoto).map(c => frase(sinHtml(c)));
   const equipo = creditos.filter(c => !esFoto(c));
-  const resto = descs.slice(1).map((d, k) => parrafo(d, k + 1));
+  const resto = descs.slice(1).map(d => `<p>${d}</p>`);
   if (fotoPor.length) resto.push(`<p class="foto-por">${esc(fotoPor.join(' '))}</p>`);
   return `${cabecera}
-  ${descs[0] ? `<section class="entrada"><p class="resalte"><span>${partir(descs[0])}</span></p></section>` : ''}
+  ${descs[0] ? `<section class="entrada"><p>${descs[0]}</p></section>` : ''}
   ${media.length ? `<section class="galeria" aria-label="Fotos de ${esc(p.titulo)}">
     ${figuras}
     <span class="relleno" aria-hidden="true"></span>
