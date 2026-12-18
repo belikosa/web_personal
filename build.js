@@ -372,6 +372,12 @@ function pie(base) {
 // Colocaciones de hasta 5 fotos en un pliego de proporción 16:10 (toda la pieza se ve de un vistazo).
 // Cada foto se encaja SIN RECORTAR en su caja: [izquierda %, arriba %, ancho %, alto %] del pliego
 const PLIEGO = 16 / 10;
+// cuando una foto baja debajo del texto, las otras 4 se reparten así
+const MOSAICOS4 = [
+  [[0, 0, 46, 54], [52, 6, 48, 58], [10, 62, 38, 38], [58, 70, 32, 30]],
+  [[0, 8, 58, 62], [64, 0, 36, 46], [62, 54, 38, 46], [8, 76, 32, 24]],
+  [[14, 0, 40, 56], [60, 12, 40, 54], [0, 64, 36, 36], [44, 68, 30, 32]],
+];
 const MOSAICOS = [
   [[0, 0, 40, 46], [46, 0, 54, 62], [4, 54, 32, 46], [42, 68, 30, 32], [76, 70, 24, 30]],
   [[0, 4, 56, 60], [62, 0, 38, 44], [64, 52, 34, 48], [2, 70, 30, 30], [36, 70, 24, 30]],
@@ -379,12 +385,12 @@ const MOSAICOS = [
 ];
 const proporcion = it => (it.m && it.m.w && it.m.h) ? it.m.w / it.m.h : 4 / 3;
 
-function mosaico(p, n, base, href) {
-  const fotos = conImagen(p.datos.media).slice(0, 5);
-  const plan = MOSAICOS[(n - 1) % MOSAICOS.length];
+function mosaico(p, n, base, href, fuera = -1) {
+  const fotos = conImagen(p.datos.media).slice(0, 5).map((it, k) => [it, k]).filter(([, k]) => k !== fuera);
+  const plan = (fotos.length === 4 ? MOSAICOS4 : MOSAICOS)[(n - 1) % MOSAICOS.length];
   const r2 = x => Math.round(x * 100) / 100;
-  return fotos.map((it, k) => {
-    const [x, y, w, h] = plan[k];
+  return fotos.map(([it, k], j) => {
+    const [x, y, w, h] = plan[j];
     const r = proporcion(it);
     const ancho = Math.min(w, h / PLIEGO * r);          // % del ancho del pliego
     const alto = ancho / r * PLIEGO;                     // % del alto del pliego
@@ -512,6 +518,9 @@ function paginaProyecto(p, i, lista) {
 ` + pie(base);
 }
 
+// Qué foto (índice) baja debajo del texto en cada pieza; -1 = ninguna
+const BAJA_FOTO = [4, -1, 2, 3, -1, 4, 2, -1, 3];
+
 // Resumen resaltado en la portada: alternando a saltos (sí, no, no, sí, no…)
 const RESALTE_PORTADA = [1, 0, 0, 1, 0, 1, 0, 0, 1, 0];
 
@@ -523,9 +532,10 @@ function paginaIndice(lista, bios) {
     const enGaleria = p.cats.some(c => CATS_GALERIA.includes(c));
     const abre = enGaleria ? ` data-abre="${p.slug}"` : '';
     const fotos = conImagen(p.datos.media);
-    // una foto suelta debajo del texto cuando la pieza tiene más de 5
-    const extra = !enGaleria && fotos[5]
-      ? `<figure class="extra" style="width:${proporcion(fotos[5]) < 1 ? 38 : 58}%;margin-left:${[22, 8, 34][(p.n - 1) % 3]}%"><a href="${href}" tabindex="-1">${miniatura(fotos[5], base, { sizes: '(max-width: 600px) 50vw, 20vw', alt: `${p.titulo}, imagen 6` })}<span class="n">${p.n}-6</span></a></figure>`
+    // a veces una de sus fotos baja debajo del texto, para que no quede todo tan ordenado
+    const fuera = !enGaleria && fotos.length >= 5 && BAJA_FOTO[i % BAJA_FOTO.length] >= 0 ? BAJA_FOTO[i % BAJA_FOTO.length] : -1;
+    const extra = fuera >= 0
+      ? `<figure class="extra" style="width:${proporcion(fotos[fuera]) < 1 ? 36 : 56}%;margin-left:${[22, 8, 34][(p.n - 1) % 3]}%"><a href="${href}" tabindex="-1">${miniatura(fotos[fuera], base, { sizes: '(max-width: 600px) 50vw, 20vw', alt: `${p.titulo}, imagen ${fuera + 1}` })}<span class="n">${p.n}-${fuera + 1}</span></a></figure>`
       : '';
     return `<section class="pieza tema${i % 2 ? ' der' : ''}${enGaleria ? ' en-galeria' : ''}" id="${p.slug}" ${attrs(p)} style="${estiloTema(p.tema)}" data-estilo="${estiloTema(p.tema)}">
     <div class="texto">
@@ -537,7 +547,7 @@ function paginaIndice(lista, bios) {
       ${extra}
     </div>
     <div class="mosaico">
-      ${enGaleria ? fotoGrande(p, base, href) : mosaico(p, p.n, base, href)}
+      ${enGaleria ? fotoGrande(p, base, href) : mosaico(p, p.n, base, href, fuera)}
     </div>
     ${enGaleria ? grupoOculto(p, base) : ''}
   </section>`;

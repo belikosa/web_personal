@@ -381,3 +381,6 @@ main.piezas > .oculto { order: -1; }
 .entrada, .ficha ~ .cuerpo .desc, .foto-por, .datos { font-size: 13px; }
 .entrada p { max-width: none; line-height: 1.6; }
 .datos h2 { font-size: 11px; }
+
+/* página de pieza: el texto de debajo de las fotos ocupa todo el ancho */
+.ficha ~ .cuerpo .desc { grid-column: 1 / -1; }
