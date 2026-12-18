@@ -46,8 +46,8 @@ const TEMAS = {
 const ROTACION = ["azul", "blanco", "rosa", "amarillo"];
 
 const CATEGORIAS = [
-  ['instalacion', 'Instalación'],
   ['exposiciones', 'Exposiciones'],
+  ['instalacion', 'Instalación'],
   ['video', 'Vídeo'],
   ['interactividad', 'Interactividad'],
   ['contenido-para-terceros', 'Para terceros'],
@@ -111,7 +111,7 @@ function cargarDatos() {
       titulo,
       subtitulo: partes.slice(1).join(' · '),
       anio: anios[anios.length - 1] || '',
-      enTodos: !OCULTAS_EN_TODOS.includes(p.id),
+      enTodos: p.enTodos !== false && !OCULTAS_EN_TODOS.includes(p.id),
     };
   });
 }
@@ -338,8 +338,8 @@ function menu(base, lista, { enHome = false } = {}) {
   const inicio = base || './';
   const cats = CATEGORIAS.filter(([k]) => lista.some(p => p.cats.includes(k)));
   const item = (k, t) => enHome
-    ? `<button type="button" data-filtro="${k}"${k === 'todos' ? ' class="on"' : ''}>${t}</button>`
-    : `<a href="${inicio}${k === 'todos' ? '' : '#' + k}">${t}</a>`;
+    ? `<button type="button" class="m-${k}${k === 'todos' ? ' on' : ''}" data-filtro="${k}">${t}</button>`
+    : `<a class="m-${k}" href="${inicio}${k === 'todos' ? '' : '#' + k}">${t}</a>`;
   // en el móvil el menú se pliega en un desplegable vertical a la derecha (botón .menu-boton)
   return `<div class="menu-cont">
 <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-cats"><span class="menu-actual">Categorías</span><span class="menu-icono" aria-hidden="true">☰</span></button>
@@ -361,20 +361,27 @@ function pie(base) {
 `;
 }
 
-// Colocaciones de hasta 5 fotos, de dos en dos por fila, sin recortar:
-// [ancho %, margen izquierdo %, margen superior px]
+// Colocaciones de hasta 5 fotos en un pliego de proporción 16:10 (toda la pieza se ve de un vistazo).
+// Cada foto se encaja SIN RECORTAR en su caja: [izquierda %, arriba %, ancho %, alto %] del pliego
+const PLIEGO = 16 / 10;
 const MOSAICOS = [
-  [[46, 0, 0], [30, 14, 48], [28, 8, 36], [38, 14, 0], [26, 24, 30]],
-  [[34, 18, 0], [32, 8, 70], [44, 0, 30], [26, 16, 0], [30, 30, 40]],
-  [[30, 0, 40], [50, 10, 0], [26, 12, 30], [34, 18, 60], [28, 0, 30]],
+  [[0, 0, 40, 46], [46, 0, 54, 62], [4, 54, 32, 46], [42, 68, 30, 32], [76, 70, 24, 30]],
+  [[0, 4, 56, 60], [62, 0, 38, 44], [64, 52, 34, 48], [2, 70, 30, 30], [36, 70, 24, 30]],
+  [[10, 0, 38, 50], [54, 8, 46, 54], [0, 58, 30, 42], [34, 60, 32, 40], [70, 70, 30, 30]],
 ];
+const proporcion = it => (it.m && it.m.w && it.m.h) ? it.m.w / it.m.h : 4 / 3;
 
 function mosaico(p, n, base, href) {
   const fotos = conImagen(p.datos.media).slice(0, 5);
   const plan = MOSAICOS[(n - 1) % MOSAICOS.length];
+  const r2 = x => Math.round(x * 100) / 100;
   return fotos.map((it, k) => {
-    const [w, ml, mt] = plan[k];
-    return `<figure style="width:${w}%;margin-left:${ml}%;margin-top:${mt}px"><a href="${href}" tabindex="-1">${miniatura(it, base, { sizes: '(max-width: 600px) 50vw, 26vw', alt: `${p.titulo}, imagen ${k + 1}` })}<span class="n">${n}-${k + 1}</span></a></figure>`;
+    const [x, y, w, h] = plan[k];
+    const r = proporcion(it);
+    const ancho = Math.min(w, h / PLIEGO * r);          // % del ancho del pliego
+    const alto = ancho / r * PLIEGO;                     // % del alto del pliego
+    const izq = x + (w - ancho) / 2, arriba = y + (h - alto) / 2;
+    return `<figure style="left:${r2(izq)}%;top:${r2(arriba)}%;width:${r2(ancho)}%"><a href="${href}" tabindex="-1">${miniatura(it, base, { sizes: '(max-width: 600px) 50vw, 30vw', alt: `${p.titulo}, imagen ${k + 1}` })}<span class="n">${n}-${k + 1}</span></a></figure>`;
   }).join('\n      ');
 }
 

@@ -3,7 +3,7 @@ const web = {
   // Texto de presentación: no se ve en la web, es la descripción que muestran Google y las redes al compartir el enlace
   presentacion: "¡Hola! Soy Sara y soy artista licenciada en Bellas Artes y Artes Multimedia, es decir, que hago escenografía, videoarte y esculturas pero con muchos cables. Me gusta buscar los portales entre el mundo físico y el digital e invitar a reflexionar los límites y tensiones entre la vida cotidiana y la tecnología.",
   // Barra rosa de arriba: tu último proyecto. Bórralo (texto: "") para que no salga.
-  ahora: { texto: "Sex is Glitching", enlace: "proyectos/sex-is-glitching.html" }
+  ahora: { texto: "Diseño web para la ilustradora Sabrina Atanasiu", enlace: "proyectos/sabrina-atanasiu.html" }
 };
 
 const secciones = [
@@ -315,7 +315,8 @@ const secciones = [
     slug: "web-la-jeta",
     carpetas: ["assets/img/web/lajeta"],
     tecnica: "HTML, CSS, JavaScript",   // herramientas (sale en la página de la pieza)
-    categoria: ["DISEÑO WEB"],
+    categoria: ["CONTENIDO PARA TERCEROS", "DISEÑO WEB"],
+    enTodos: false,   // no sale en "Todos", solo en sus categorías
     subhead: "LA JETA · LAJETA.COM<br>DISEÑO WEB",
     descripciones: [
       "Web del colectivo artístico La Jeta. Proyectos filtrables por categoría (instalación, vídeo, interactividad, exposiciones), con el contenido cargado desde un archivo de datos y una identidad tipográfica propia.",
@@ -329,7 +330,8 @@ const secciones = [
     slug: "sabrina-atanasiu",
     carpetas: ["assets/img/web/sabrina"],
     tecnica: "HTML, CSS, JavaScript",   // herramientas (sale en la página de la pieza)
-    categoria: ["DISEÑO WEB"],
+    categoria: ["CONTENIDO PARA TERCEROS", "DISEÑO WEB"],
+    enTodos: false,   // no sale en "Todos", solo en sus categorías
     subhead: "SABRINA ATANASIU<br>PORTFOLIO DE ILUSTRACIÓN · POR PUBLICAR",
     descripciones: [
       "Portfolio para una ilustradora de Barcelona, en catalán. Estética de cartel: bandas de color plano, etiquetas tipográficas, cinta animada y menú lateral plegable.",
