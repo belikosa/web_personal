@@ -545,19 +545,12 @@ function frase(s) {
 
 function paginaProyecto(p, i, lista) {
   const base = '../';
-  const ant = lista[(i - 1 + lista.length) % lista.length];
-  const sig = lista[(i + 1) % lista.length];
-  const vecino = (q, cls, txt) => `<a class="vecino tema ${cls}" href="${q.slug}.html" style="${estiloTema(q.tema)}"><span class="marca">${txt}</span><span class="titular">${q.n}. ${esc(q.titulo)}</span></a>`;
   const navSup = `<div class="nav-sup marca"><a href="../#${p.slug}">← Trabajos</a><span>${dos(p.n)} / ${dos(lista.length)}</span></div>`;
   return head({ titulo: `${p.titulo} — Sara Alastuey`, desc: resumir((p.descripciones || [])[0], 180), base, og: ogImagen(portada(p.datos.media)) }) +
     barra(base, 'trabajos') + menu(base, lista) +
     `<main class="tema" style="${estiloTema(p.tema)}">
   ${ficha(p, base, { navSup, num: p.n })}
 </main>
-<nav class="vecinos" aria-label="Más piezas">
-  ${vecino(ant, 'ant', '← Anterior')}
-  ${vecino(sig, 'sig', 'Siguiente →')}
-</nav>
 ` + pie(base);
 }
 

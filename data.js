@@ -7,7 +7,7 @@ const web = {
   // Orden de las piezas dentro de una categoría (las que no estén en la lista van detrás, en su orden normal)
   orden: {
     "diseno-web": ["sabrina-atanasiu", "web-la-jeta", "sex-is-glitching"],
-    "contenido-para-terceros": ["volver-gazella", "sabrina-atanasiu", "contenido-redes", "live-visuals"]
+    "contenido-para-terceros": ["volver-gazella", "sabrina-atanasiu", "web-la-jeta", "contenido-redes", "live-visuals"]
   }
 };
 
@@ -328,7 +328,7 @@ const secciones = [
     slug: "web-la-jeta",
     carpetas: ["assets/img/web/lajeta"],
     tecnica: "HTML, CSS, JavaScript",   // herramientas (sale en la página de la pieza)
-    categoria: ["DISEÑO WEB"],
+    categoria: ["CONTENIDO PARA TERCEROS", "DISEÑO WEB"],
     enTodos: false,   // no sale en "Todos", solo en sus categorías
     subhead: "LA JETA · LAJETA.COM<br>DISEÑO WEB",
     descripciones: [

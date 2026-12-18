@@ -400,3 +400,7 @@ main.piezas > .oculto { order: -1; }
 .mosaico .reel .n { left: 0; top: calc(100% + 4px); }
 .ficha ~ .cuerpo .desc p { max-width: none; line-height: 1.6; }
 .bio-bloque .cuerpo .desc p { max-width: 68ch; }
+
+/* Sobre mí: texto en negro */
+#sobre-mi .desc, #sobre-mi .desc p, #sobre-mi .pie-foto { color: var(--negro); }
+#sobre-mi .creditos.pie-foto { border-color: var(--negro); }
